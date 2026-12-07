@@ -1,0 +1,23 @@
+meta {
+  name: TC-PAY-01 Webhook sai chữ ký → 401
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseUrl}}/payments/mockpay/webhook
+  body: json
+}
+
+headers {
+  X-MockPay-Signature: deadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeef
+}
+
+body:json {
+  { "paymentRef": "MP-TEST", "orderCode": "DH0001", "amount": 100000, "status": "SUCCEEDED", "timestamp": "2026-10-18T00:00:00Z", "nonce": "n-bad" }
+}
+
+assert {
+  res.status: eq 401
+  res.body.code: eq BAD_SIGNATURE
+}

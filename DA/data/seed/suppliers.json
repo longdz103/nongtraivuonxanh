@@ -1,0 +1,92 @@
+[
+ {
+  "id": 1,
+  "code": "S1",
+  "name": "HTX Rau sạch Lâm Đồng",
+  "address": "Lâm Đồng",
+  "isImporter": false,
+  "leadTimeDays": 2,
+  "phone": "0398344417",
+  "status": "ACTIVE"
+ },
+ {
+  "id": 2,
+  "code": "S2",
+  "name": "HTX Nông nghiệp Văn Đức",
+  "address": "Gia Lâm, Hà Nội",
+  "isImporter": false,
+  "leadTimeDays": 1,
+  "phone": "0776614355",
+  "status": "ACTIVE"
+ },
+ {
+  "id": 3,
+  "code": "S3",
+  "name": "Công ty Gạo Sóc Trăng",
+  "address": "Sóc Trăng",
+  "isImporter": false,
+  "leadTimeDays": 3,
+  "phone": "0758228420",
+  "status": "ACTIVE"
+ },
+ {
+  "id": 4,
+  "code": "S4",
+  "name": "Công ty TNHH Nhập khẩu Trái cây Phương Nam",
+  "address": "TP. Hồ Chí Minh",
+  "isImporter": true,
+  "leadTimeDays": 3,
+  "phone": "0319501436",
+  "status": "ACTIVE"
+ },
+ {
+  "id": 5,
+  "code": "S5",
+  "name": "Cơ sở Gia vị Đất Việt",
+  "address": "Hưng Yên",
+  "isImporter": false,
+  "leadTimeDays": 4,
+  "phone": "0897911995",
+  "status": "ACTIVE"
+ },
+ {
+  "id": 6,
+  "code": "S6",
+  "name": "HTX Trái cây Miền Tây",
+  "address": "Tiền Giang",
+  "isImporter": false,
+  "leadTimeDays": 2,
+  "phone": "0517834793",
+  "status": "ACTIVE"
+ },
+ {
+  "id": 7,
+  "code": "S7",
+  "name": "Trang trại Nấm Hưng Yên",
+  "address": "Hưng Yên",
+  "isImporter": false,
+  "leadTimeDays": 1,
+  "phone": "0848411144",
+  "status": "ACTIVE"
+ },
+ {
+  "id": 8,
+  "code": "S8",
+  "name": "Cơ sở Đậu phụ & Đồ chay Làng Mơ",
+  "address": "Hà Nội",
+  "isImporter": false,
+  "leadTimeDays": 1,
+  "phone": "0302618916",
+  "status": "ACTIVE"
+ },
+ {
+  "id": 9,
+  "code": "S9",
+  "name": "HTX Nông sản Mộc Châu",
+  "address": "Sơn La",
+  "isImporter": false,
+  "leadTimeDays": 2,
+  "phone": "0828674776",
+  "status": "ACTIVE"
+ }
+]

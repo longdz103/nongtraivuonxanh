@@ -1,0 +1,17 @@
+meta {
+  name: Dashboard (admin)
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/admin/dashboard?days=14
+}
+
+headers {
+  Authorization: Bearer {{adminToken}}
+}
+
+assert {
+  res.status: in [200, 501]
+}

@@ -1,0 +1,272 @@
+[
+ {
+  "id": 101,
+  "email": "khach@demo",
+  "fullName": "Khách Demo",
+  "role": "customer",
+  "status": "active",
+  "phone": "0776379719",
+  "createdAt": "2026-09-20T07:00:00+07:00"
+ },
+ {
+  "id": 102,
+  "email": "khach02@demo.local",
+  "fullName": "Đặng Gia Hoa",
+  "role": "customer",
+  "status": "active",
+  "phone": "0970660595",
+  "createdAt": "2026-08-09T07:00:00+07:00"
+ },
+ {
+  "id": 103,
+  "email": "khach03@demo.local",
+  "fullName": "Hoàng Đức Huy",
+  "role": "customer",
+  "status": "active",
+  "phone": "0930874161",
+  "createdAt": "2026-10-04T07:00:00+07:00"
+ },
+ {
+  "id": 104,
+  "email": "khach04@demo.local",
+  "fullName": "Phạm Ngọc An",
+  "role": "customer",
+  "status": "active",
+  "phone": "0398485410",
+  "createdAt": "2026-09-20T07:00:00+07:00"
+ },
+ {
+  "id": 105,
+  "email": "khach05@demo.local",
+  "fullName": "Dương Thu An",
+  "role": "customer",
+  "status": "active",
+  "phone": "0548423395",
+  "createdAt": "2026-09-01T07:00:00+07:00"
+ },
+ {
+  "id": 106,
+  "email": "khach06@demo.local",
+  "fullName": "Ngô Đức Bình",
+  "role": "customer",
+  "status": "active",
+  "phone": "0992835763",
+  "createdAt": "2026-08-20T07:00:00+07:00"
+ },
+ {
+  "id": 107,
+  "email": "khach07@demo.local",
+  "fullName": "Bùi Quang Vy",
+  "role": "customer",
+  "status": "active",
+  "phone": "0779036751",
+  "createdAt": "2026-09-05T07:00:00+07:00"
+ },
+ {
+  "id": 108,
+  "email": "khach08@demo.local",
+  "fullName": "Dương Văn Giang",
+  "role": "customer",
+  "status": "active",
+  "phone": "0502347728",
+  "createdAt": "2026-08-21T07:00:00+07:00"
+ },
+ {
+  "id": 109,
+  "email": "khach09@demo.local",
+  "fullName": "Nguyễn Văn Hoa",
+  "role": "customer",
+  "status": "active",
+  "phone": "0786627312",
+  "createdAt": "2026-06-27T07:00:00+07:00"
+ },
+ {
+  "id": 110,
+  "email": "khach10@demo.local",
+  "fullName": "Ngô Minh Giang",
+  "role": "customer",
+  "status": "active",
+  "phone": "0335980967",
+  "createdAt": "2026-09-04T07:00:00+07:00"
+ },
+ {
+  "id": 111,
+  "email": "khach11@demo.local",
+  "fullName": "Đặng Đức Châu",
+  "role": "customer",
+  "status": "active",
+  "phone": "0708116102",
+  "createdAt": "2026-09-30T07:00:00+07:00"
+ },
+ {
+  "id": 112,
+  "email": "khach12@demo.local",
+  "fullName": "Nguyễn Hải Huy",
+  "role": "customer",
+  "status": "active",
+  "phone": "0326920777",
+  "createdAt": "2026-07-09T07:00:00+07:00"
+ },
+ {
+  "id": 113,
+  "email": "khach13@demo.local",
+  "fullName": "Bùi Thị Huy",
+  "role": "customer",
+  "status": "active",
+  "phone": "0343498083",
+  "createdAt": "2026-07-08T07:00:00+07:00"
+ },
+ {
+  "id": 114,
+  "email": "khach14@demo.local",
+  "fullName": "Nguyễn Đức Dung",
+  "role": "customer",
+  "status": "active",
+  "phone": "0366745504",
+  "createdAt": "2026-09-21T07:00:00+07:00"
+ },
+ {
+  "id": 115,
+  "email": "khach15@demo.local",
+  "fullName": "Hoàng Phương Yến",
+  "role": "customer",
+  "status": "active",
+  "phone": "0738970175",
+  "createdAt": "2026-07-27T07:00:00+07:00"
+ },
+ {
+  "id": 116,
+  "email": "khach16@demo.local",
+  "fullName": "Vũ Phương Mai",
+  "role": "customer",
+  "status": "active",
+  "phone": "0763067368",
+  "createdAt": "2026-09-23T07:00:00+07:00"
+ },
+ {
+  "id": 117,
+  "email": "khach17@demo.local",
+  "fullName": "Dương Thu Hiếu",
+  "role": "customer",
+  "status": "active",
+  "phone": "0541317800",
+  "createdAt": "2026-09-14T07:00:00+07:00"
+ },
+ {
+  "id": 118,
+  "email": "khach18@demo.local",
+  "fullName": "Hồ Hải Tâm",
+  "role": "customer",
+  "status": "active",
+  "phone": "0767311257",
+  "createdAt": "2026-07-12T07:00:00+07:00"
+ },
+ {
+  "id": 119,
+  "email": "khach19@demo.local",
+  "fullName": "Phạm Hồng Dung",
+  "role": "customer",
+  "status": "active",
+  "phone": "0957355784",
+  "createdAt": "2026-10-02T07:00:00+07:00"
+ },
+ {
+  "id": 120,
+  "email": "khach20@demo.local",
+  "fullName": "Lê Phương Thảo",
+  "role": "customer",
+  "status": "active",
+  "phone": "0824748020",
+  "createdAt": "2026-08-03T07:00:00+07:00"
+ },
+ {
+  "id": 121,
+  "email": "khach21@demo.local",
+  "fullName": "Nguyễn Hải Huy",
+  "role": "customer",
+  "status": "active",
+  "phone": "0854522038",
+  "createdAt": "2026-07-02T07:00:00+07:00"
+ },
+ {
+  "id": 122,
+  "email": "khach22@demo.local",
+  "fullName": "Trần Minh Sơn",
+  "role": "customer",
+  "status": "active",
+  "phone": "0546979525",
+  "createdAt": "2026-09-07T07:00:00+07:00"
+ },
+ {
+  "id": 123,
+  "email": "khach23@demo.local",
+  "fullName": "Lý Quang Thảo",
+  "role": "customer",
+  "status": "active",
+  "phone": "0758610044",
+  "createdAt": "2026-09-17T07:00:00+07:00"
+ },
+ {
+  "id": 124,
+  "email": "khach24@demo.local",
+  "fullName": "Hoàng Thu Yến",
+  "role": "customer",
+  "status": "active",
+  "phone": "0518364971",
+  "createdAt": "2026-08-20T07:00:00+07:00"
+ },
+ {
+  "id": 125,
+  "email": "khach25@demo.local",
+  "fullName": "Dương Văn Nam",
+  "role": "customer",
+  "status": "active",
+  "phone": "0918309838",
+  "createdAt": "2026-08-01T07:00:00+07:00"
+ },
+ {
+  "id": 126,
+  "email": "khach26@demo.local",
+  "fullName": "Dương Phương Linh",
+  "role": "customer",
+  "status": "active",
+  "phone": "0581257111",
+  "createdAt": "2026-07-29T07:00:00+07:00"
+ },
+ {
+  "id": 127,
+  "email": "khach27@demo.local",
+  "fullName": "Đỗ Thu Hiếu",
+  "role": "customer",
+  "status": "active",
+  "phone": "0327875681",
+  "createdAt": "2026-07-18T07:00:00+07:00"
+ },
+ {
+  "id": 128,
+  "email": "khach28@demo.local",
+  "fullName": "Hồ Đức Dung",
+  "role": "customer",
+  "status": "active",
+  "phone": "0954277150",
+  "createdAt": "2026-08-01T07:00:00+07:00"
+ },
+ {
+  "id": 129,
+  "email": "khach29@demo.local",
+  "fullName": "Đặng Đức An",
+  "role": "customer",
+  "status": "active",
+  "phone": "0386338158",
+  "createdAt": "2026-07-11T07:00:00+07:00"
+ },
+ {
+  "id": 130,
+  "email": "khach30@demo.local",
+  "fullName": "Dương Minh Hoa",
+  "role": "customer",
+  "status": "active",
+  "phone": "0802165738",
+  "createdAt": "2026-07-11T07:00:00+07:00"
+ }
+]

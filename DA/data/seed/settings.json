@@ -1,0 +1,27 @@
+{
+ "storeName": "Vườn Xanh",
+ "brand": [
+  "Vườn",
+  "Xanh"
+ ],
+ "hotline": "0900 000 000",
+ "zaloUrl": "https://zalo.me/0900000000",
+ "messengerUrl": "https://m.me/vuonxanh.vn",
+ "email": "hotro@vuonxanh.vn",
+ "address": "12 Trần Thái Tông, phường Cầu Giấy, Hà Nội (địa chỉ ví dụ)",
+ "supportHours": "7:00–21:00",
+ "openHours": {
+  "open": "07:00",
+  "close": "21:00"
+ },
+ "taxProfile": "HO_KD_DUOI_NGUONG",
+ "map": {
+  "lat": 21.0362,
+  "lng": 105.7906
+ },
+ "bank": {
+  "bin": "970436",
+  "accountNo": "0000000000",
+  "accountName": "VUON XANH DEMO - KHONG CHUYEN TIEN"
+ }
+}

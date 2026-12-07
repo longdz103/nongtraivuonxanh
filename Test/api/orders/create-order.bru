@@ -1,0 +1,42 @@
+meta {
+  name: TC-ORD-01 Tạo đơn COD (Idempotency-Key)
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseUrl}}/orders
+  body: json
+}
+
+headers {
+  Idempotency-Key: {{idemKey}}
+}
+
+body:json {
+  {
+    "receiverName": "Nguyễn Kiểm Thử",
+    "phone": "0912345678",
+    "provinceCode": "HN",
+    "wardCode": "cau-giay",
+    "street": "12 Trần Thái Tông",
+    "deliveryType": "SLOT",
+    "slotId": "08-10",
+    "outOfStockOption": "REPLACE",
+    "paymentMethod": "COD",
+    "items": [{ "productId": 1, "qty": 1 }],
+    "consent": true,
+    "turnstileToken": "demo"
+  }
+}
+
+script:pre-request {
+  if (!bru.getVar("idemKey")) bru.setVar("idemKey", require("crypto").randomUUID());
+}
+
+tests {
+  test("201/200 khi đã hiện thực; 501 khi còn khung sườn", function () {
+    expect([200, 201, 501]).to.include(res.status);
+  });
+  if (res.status < 300) bru.setVar("orderCode", res.body.order.code);
+}

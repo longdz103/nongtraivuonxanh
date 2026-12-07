@@ -1,0 +1,16 @@
+meta {
+  name: TC-SEC-03 SQL injection ở tìm kiếm
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/search/suggest?q=' OR 1=1 --
+}
+
+tests {
+  test("không lỗi 500, không lộ lỗi DB", function () {
+    expect(res.status).to.not.equal(500);
+    expect(JSON.stringify(res.body)).to.not.match(/SQL|syntax|pymysql/i);
+  });
+}

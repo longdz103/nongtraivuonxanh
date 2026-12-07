@@ -1,0 +1,37 @@
+meta {
+  name: TC-ORD-01 Gửi lại cùng key → cùng đơn
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/orders
+  body: json
+}
+
+headers {
+  Idempotency-Key: {{idemKey}}
+}
+
+body:json {
+  {
+    "receiverName": "Nguyễn Kiểm Thử",
+    "phone": "0912345678",
+    "provinceCode": "HN",
+    "wardCode": "cau-giay",
+    "street": "12 Trần Thái Tông",
+    "deliveryType": "SLOT",
+    "slotId": "08-10",
+    "outOfStockOption": "REPLACE",
+    "paymentMethod": "COD",
+    "items": [{ "productId": 1, "qty": 1 }],
+    "consent": true,
+    "turnstileToken": "demo"
+  }
+}
+
+tests {
+  test("trả lại đúng mã đơn cũ", function () {
+    if (res.status < 300) expect(res.body.order.code).to.equal(bru.getVar("orderCode"));
+  });
+}

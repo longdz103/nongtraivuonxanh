@@ -1,0 +1,25 @@
+{
+ "generatedFrom": "DA/scripts/build_seed.py",
+ "profile": "nong-san",
+ "anchor": "2026-10-18T07:00:00+07:00",
+ "counts": {
+  "categories": 34,
+  "suppliers": 9,
+  "products": 1112,
+  "recipes": 36,
+  "customers": 30,
+  "staff": 4,
+  "orders": 300,
+  "batches": 2223,
+  "goods_receipts": 2223,
+  "stock_movements": 3028,
+  "cash_transactions": 2305,
+  "cod_settlements": 8,
+  "reviews": 36,
+  "settings": 1,
+  "delivery": 1,
+  "tax": 1,
+  "flash_sale_template": 1,
+  "content": 1
+ }
+}

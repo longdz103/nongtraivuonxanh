@@ -1,0 +1,41 @@
+# Môi trường cục bộ dùng chung cho BE, FE, Tester (mục 27.7)
+#   docker compose -f DevOps/docker-compose.yml up -d mysql adminer     # chỉ DB
+#   docker compose -f DevOps/docker-compose.yml --profile full up -d    # DB + BE
+# MySQL: 127.0.0.1:3306 chosom/chosom · Adminer: http://127.0.0.1:8081
+name: chosom
+services:
+  mysql:
+    image: mysql:8.4
+    command: ["--character-set-server=utf8mb4", "--collation-server=utf8mb4_0900_ai_ci", "--default-time-zone=+00:00"]
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: chosom
+      MYSQL_USER: chosom
+      MYSQL_PASSWORD: chosom
+    ports: ["3306:3306"]
+    volumes: ["mysql-data:/var/lib/mysql"]
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-uroot", "-proot"]
+      interval: 5s
+      retries: 20
+
+  adminer:
+    image: adminer:4
+    ports: ["8081:8080"]
+    depends_on: [mysql]
+
+  be:
+    profiles: ["full"]
+    build:
+      context: ..
+      dockerfile: BE/Dockerfile
+    env_file: ../BE/.env
+    environment:
+      DATABASE_URL: mysql+pymysql://chosom:chosom@mysql:3306/chosom?charset=utf8mb4
+      CORS_ORIGINS: '["http://localhost:5173","http://127.0.0.1:5173"]'
+    ports: ["8000:8000"]
+    depends_on:
+      mysql: { condition: service_healthy }
+
+volumes:
+  mysql-data:

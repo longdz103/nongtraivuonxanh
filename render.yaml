@@ -1,0 +1,39 @@
+# Render Blueprint (free) — BE FastAPI cho Vườn Xanh. Hướng dẫn: DevOps/deploy-guide.md
+# Khởi động: alembic upgrade head → scripts.bootstrap (seed khi DB trống + tạo admin từ BOOTSTRAP_ADMIN_*) → uvicorn
+services:
+  - type: web
+    name: vuon-xanh-api
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: BE/Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/v1/health/live
+    autoDeploy: true
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: DATABASE_URL          # Aiven: mysql+pymysql://avnadmin:<pass>@<host>:<port>/defaultdb?charset=utf8mb4
+        sync: false
+      - key: DB_SSL_CA_PEM         # dán nguyên nội dung file ca.pem của Aiven
+        sync: false
+      - key: CORS_ORIGINS
+        value: '["https://nongtrai-self.vercel.app","http://localhost:5173"]'
+      - key: JWT_SECRET
+        generateValue: true
+      - key: DEMO_ACCOUNTS         # admin/banhang/kho/khach mật khẩu Demo@1234 (nút đăng nhập nhanh). Chạy thật → "false"
+        value: "true"
+      - key: ALLOW_DEMO_TOKENS
+        value: "false"
+      - key: GOOGLE_CLIENT_ID      # để trống nếu chưa bật đăng nhập Google
+        sync: false
+      - key: BOOTSTRAP_ADMIN_USERNAME
+        sync: false
+      - key: BOOTSTRAP_ADMIN_PASSWORD
+        sync: false
+      - key: BOOTSTRAP_ADMIN_PHONE
+        sync: false
+      - key: MOCKPAY_WEBHOOK_SECRET
+        generateValue: true
+      - key: PHONE_HASH_PEPPER
+        generateValue: true

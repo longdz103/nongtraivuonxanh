@@ -1,0 +1,14 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "▶ Chạy toàn bộ dự án", "type": "shell", "command": "${workspaceFolder}/run.bat", "options": { "cwd": "${workspaceFolder}" }, "isBackground": true, "problemMatcher": [], "group": { "kind": "build", "isDefault": true } },
+    { "label": "FE: dev (mock)", "type": "shell", "command": "npm run dev", "options": { "cwd": "${workspaceFolder}/FE" }, "isBackground": true, "problemMatcher": [] },
+    { "label": "FE: kiểm tra (lint + typecheck + test)", "type": "shell", "command": "npm run lint && npm run typecheck && npm test", "options": { "cwd": "${workspaceFolder}/FE" }, "problemMatcher": ["$tsc"] },
+    { "label": "BE: chạy API", "type": "shell", "command": "uvicorn app.main:app --reload", "options": { "cwd": "${workspaceFolder}/BE" }, "isBackground": true, "problemMatcher": [] },
+    { "label": "BE: pytest", "type": "shell", "command": "pytest", "options": { "cwd": "${workspaceFolder}/BE" }, "problemMatcher": [] },
+    { "label": "DB: bật MySQL (docker)", "type": "shell", "command": "docker compose -f DevOps/docker-compose.yml up -d mysql adminer", "problemMatcher": [] },
+    { "label": "Test: E2E", "type": "shell", "command": "npm run e2e", "options": { "cwd": "${workspaceFolder}/Test" }, "problemMatcher": [] },
+    { "label": "DA: sinh lại seed + đồng bộ FE", "type": "shell", "command": "python DA/scripts/build_seed.py && npm --prefix FE run sync-seed", "problemMatcher": [] },
+    { "label": "BA: trích FR/BR/TC từ tài liệu", "type": "shell", "command": "python BA/scripts/extract_from_spec.py", "problemMatcher": [] }
+  ]
+}

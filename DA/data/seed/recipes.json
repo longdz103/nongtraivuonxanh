@@ -1,0 +1,5213 @@
+[
+ {
+  "id": 1,
+  "slug": "trung-sot-ca-chua",
+  "name": "Trứng sốt cà chua",
+  "description": "Món cơm nhà quen thuộc, chua ngọt, 15 phút là xong.",
+  "dishType": "xao",
+  "isVegetarian": false,
+  "region": "Bắc",
+  "cookMinutes": 18,
+  "difficulty": "Dễ",
+  "defaultServings": 2,
+  "tags": [
+   "nhanh",
+   "trẻ em",
+   "rau-trứng"
+  ],
+  "tone": "#e9432a",
+  "steps": [
+   {
+    "text": "Rửa sạch cà chua và hành lá. Cà chua bổ múi cau (mỗi quả 6–8 miếng), hành lá tách riêng phần trắng và phần lá, cắt khúc 3 cm.",
+    "minutes": 5,
+    "tip": null,
+    "action": "rua-rau",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Washing_vegetables.jpg/500px-Washing_vegetables.jpg",
+    "imageCredit": {
+     "artist": "Jagaesar",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Washing_vegetables.jpg"
+    }
+   },
+   {
+    "text": "Đập trứng vào bát, thêm ½ thìa cà phê nước mắm chay, đánh đều bằng đũa khoảng 30 giây cho lòng trắng và lòng đỏ hoà vào nhau.",
+    "minutes": 2,
+    "tip": "Không đánh quá lâu để trứng không bị dai.",
+    "action": "danh-trung",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Mixing_eggs_in_a_bowl_with_a_whisk_during_meal_preparation_in_a_kitchen_environment.jpg/500px-Mixing_eggs_in_a_bowl_with_a_whisk_during_meal_preparation_in_a_kitchen_environment.jpg",
+    "imageCredit": {
+     "artist": "Shixart1985",
+     "license": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Mixing_eggs_in_a_bowl_with_a_whisk_during_meal_preparation_in_a_kitchen_environment.jpg"
+    }
+   },
+   {
+    "text": "Đun chảo với 1 thìa canh dầu ở lửa vừa. Đổ trứng vào, láng mỏng, chiên đến khi mặt dưới vàng nhẹ thì lật, để chín tới rồi cắt miếng vuông 3 cm, gắp ra đĩa.",
+    "minutes": 4,
+    "tip": "Trứng chỉ cần chín tới — lát nữa còn đảo với sốt.",
+    "action": "chien",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Portable_gas_stove_and_frying_pan.jpg/500px-Portable_gas_stove_and_frying_pan.jpg",
+    "imageCredit": {
+     "artist": "Itai",
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Portable_gas_stove_and_frying_pan.jpg"
+    }
+   },
+   {
+    "text": "Cho thêm 1 thìa cà phê dầu vào chảo, phi thơm phần trắng của hành lá khoảng 30 giây.",
+    "minutes": 1,
+    "tip": null,
+    "action": "phi-toi",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%EB%A7%A4%EB%93%9C%ED%8F%AC%EA%B0%88%EB%A6%AD_%EA%B0%88%EB%A6%AD_%EC%8B%9C%EC%A6%90%EB%A7%81_%EB%9D%BC%EC%9D%B4%EC%8A%A4_1.jpg/500px-%EB%A7%A4%EB%93%9C%ED%8F%AC%EA%B0%88%EB%A6%AD_%EA%B0%88%EB%A6%AD_%EC%8B%9C%EC%A6%90%EB%A7%81_%EB%9D%BC%EC%9D%B4%EC%8A%A4_1.jpg",
+    "imageCredit": {
+     "artist": "울타리야",
+     "license": "CC BY 2.0 kr",
+     "source": "https://commons.wikimedia.org/wiki/File:%EB%A7%A4%EB%93%9C%ED%8F%AC%EA%B0%88%EB%A6%AD_%EA%B0%88%EB%A6%AD_%EC%8B%9C%EC%A6%90%EB%A7%81_%EB%9D%BC%EC%9D%B4%EC%8A%A4_1.jpg"
+    }
+   },
+   {
+    "text": "Cho cà chua vào đảo ở lửa vừa 3–4 phút, dùng vá ấn nhẹ cho cà chua nát và ra nước sốt sánh. Nêm 1 thìa cà phê nước mắm chay, ½ thìa cà phê đường.",
+    "minutes": 4,
+    "tip": "Thêm 2 thìa canh nước lọc nếu sốt quá đặc.",
+    "action": "xao",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Stir_Fry_Wok_-_Free_For_Commercial_Use_-_FFCU_%2827159057131%29.jpg/500px-Stir_Fry_Wok_-_Free_For_Commercial_Use_-_FFCU_%2827159057131%29.jpg",
+    "imageCredit": {
+     "artist": "Free for Commercial Use",
+     "license": "CC BY-SA 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Stir_Fry_Wok_-_Free_For_Commercial_Use_-_FFCU_(27159057131).jpg"
+    }
+   },
+   {
+    "text": "Thả trứng vào chảo, đảo nhẹ tay 1 phút cho trứng thấm sốt. Nếm lại, thêm chút tiêu nếu thích.",
+    "minutes": 1,
+    "tip": null,
+    "action": "xao",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Jamaican_stir_fry_veg.jpg/500px-Jamaican_stir_fry_veg.jpg",
+    "imageCredit": {
+     "artist": "Xaymacan",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Jamaican_stir_fry_veg.jpg"
+    }
+   },
+   {
+    "text": "Tắt bếp, rắc hành lá, múc ra đĩa. Ăn nóng với cơm trắng.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/trung-sot-ca-chua.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 101,
+    "productId": 632,
+    "displayName": "Trứng gà ta",
+    "qtyPerServing": 2,
+    "baseUnit": "quả",
+    "displayText": "2 quả",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": [
+     640
+    ]
+   },
+   {
+    "id": 102,
+    "productId": 256,
+    "displayName": "Cà chua Đà Lạt",
+    "qtyPerServing": 150,
+    "baseUnit": "g",
+    "displayText": "150 g",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": [
+     259
+    ]
+   },
+   {
+    "id": 103,
+    "productId": 94,
+    "displayName": "Hành lá",
+    "qtyPerServing": 10,
+    "baseUnit": "g",
+    "displayText": "vài cọng",
+    "role": "SIDE",
+    "isOptional": true,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 104,
+    "productId": 884,
+    "displayName": "Nước mắm chay Quê Nhà",
+    "qtyPerServing": 5,
+    "baseUnit": "ml",
+    "displayText": "1 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   },
+   {
+    "id": 105,
+    "productId": 912,
+    "displayName": "Dầu ăn đậu nành Quê Nhà",
+    "qtyPerServing": 10,
+    "baseUnit": "ml",
+    "displayText": "2 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/trung-sot-ca-chua.webp"
+ },
+ {
+  "id": 2,
+  "slug": "canh-chua-ca-loc",
+  "name": "Canh chua cá lóc",
+  "description": "Vị chua thanh của thơm và me, thêm giá và ngò om. Cá lóc mua ở quầy thịt cá.",
+  "dishType": "canh",
+  "isVegetarian": false,
+  "region": "Nam",
+  "cookMinutes": 35,
+  "difficulty": "Vừa",
+  "defaultServings": 4,
+  "tags": [
+   "mùa hè"
+  ],
+  "tone": "#f0a21f",
+  "steps": [
+   {
+    "text": "Dầm 1 viên me với 100 ml nước ấm khoảng 5 phút, lọc lấy nước, bỏ hạt.",
+    "minutes": 5,
+    "tip": null,
+    "action": "ngam",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Soaked_and_Drained_Fava_Beans.JPG/500px-Soaked_and_Drained_Fava_Beans.JPG",
+    "imageCredit": {
+     "artist": "Miansari66",
+     "license": "CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Soaked_and_Drained_Fava_Beans.JPG"
+    }
+   },
+   {
+    "text": "Cá lóc làm sạch, cắt khúc 2 cm, ướp với chút muối và tiêu 10 phút. Rửa sạch giá, ngò om.",
+    "minutes": 10,
+    "tip": "Chà cá với muối hột rồi rửa lại để hết nhớt và mùi tanh.",
+    "action": "rua-rau",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/CSIRO_ScienceImage_2709_Cleaning_Vegies_in_Running_Water.jpg/500px-CSIRO_ScienceImage_2709_Cleaning_Vegies_in_Running_Water.jpg",
+    "imageCredit": {
+     "artist": "Tracey Nicholls, CSIRO",
+     "license": "CC BY 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2709_Cleaning_Vegies_in_Running_Water.jpg"
+    }
+   },
+   {
+    "text": "Thơm gọt bỏ mắt, cắt lát mỏng; cà chua bổ múi cau; ngò om cắt khúc 2 cm.",
+    "minutes": 5,
+    "tip": null,
+    "action": "thai",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Veggies_on_a_cutting_board.jpg/500px-Veggies_on_a_cutting_board.jpg",
+    "imageCredit": {
+     "artist": "Robert Loescher",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Veggies_on_a_cutting_board.jpg"
+    }
+   },
+   {
+    "text": "Đun sôi 1 lít nước, cho nước me, thơm và cà chua vào nấu 3 phút cho ra vị chua ngọt.",
+    "minutes": 4,
+    "tip": null,
+    "action": "nau-canh",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Mercimek_or_Turkish_lentil_soup.jpg/500px-Mercimek_or_Turkish_lentil_soup.jpg",
+    "imageCredit": {
+     "artist": "E4024",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Mercimek_or_Turkish_lentil_soup.jpg"
+    }
+   },
+   {
+    "text": "Thả từng khúc cá vào, hạ lửa vừa, nấu 6–7 phút đến khi cá chín trắng, vớt bọt.",
+    "minutes": 7,
+    "tip": "Không khuấy mạnh để cá giữ nguyên miếng.",
+    "action": "nau-canh",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/HK_Sweet_Fruit_%E7%BE%85%E6%BC%A2%E6%9E%9C_Luo_Han_Guo_%E7%85%B2%E6%B0%B4_cooking_water_Fructus_Momordicae_001.JPG/500px-HK_Sweet_Fruit_%E7%BE%85%E6%BC%A2%E6%9E%9C_Luo_Han_Guo_%E7%85%B2%E6%B0%B4_cooking_water_Fructus_Momordicae_001.JPG",
+    "imageCredit": {
+     "artist": "LawHONGUOshui",
+     "license": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:HK_Sweet_Fruit_%E7%BE%85%E6%BC%A2%E6%9E%9C_Luo_Han_Guo_%E7%85%B2%E6%B0%B4_cooking_water_Fructus_Momordicae_001.JPG"
+    }
+   },
+   {
+    "text": "Nêm 1 thìa canh nước mắm, ½ thìa cà phê đường, nếm cho vị chua – ngọt – mặn hài hoà.",
+    "minutes": 1,
+    "tip": null,
+    "action": "nem",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Cac%C4%B1k_%28wooden_spoon%29.jpg/500px-Cac%C4%B1k_%28wooden_spoon%29.jpg",
+    "imageCredit": {
+     "artist": "E4024",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Cac%C4%B1k_(wooden_spoon).jpg"
+    }
+   },
+   {
+    "text": "Cho giá vào, tắt bếp ngay, rắc ngò om. Múc ra tô dùng nóng.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/canh-chua-ca-loc.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 201,
+    "productId": null,
+    "displayName": "Cá lóc",
+    "qtyPerServing": 150,
+    "baseUnit": "g",
+    "displayText": "150 g",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 202,
+    "productId": 256,
+    "displayName": "Cà chua Đà Lạt",
+    "qtyPerServing": 50,
+    "baseUnit": "g",
+    "displayText": "1/2 quả",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": [
+     259
+    ]
+   },
+   {
+    "id": 203,
+    "productId": 473,
+    "displayName": "Thơm (dứa)",
+    "qtyPerServing": 60,
+    "baseUnit": "g",
+    "displayText": "1 lát dày",
+    "role": "SIDE",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 204,
+    "productId": 160,
+    "displayName": "Giá đỗ",
+    "qtyPerServing": 30,
+    "baseUnit": "g",
+    "displayText": "1 nắm nhỏ",
+    "role": "SIDE",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 205,
+    "productId": 1003,
+    "displayName": "Me chua vắt Vườn Xanh",
+    "qtyPerServing": 10,
+    "baseUnit": "g",
+    "displayText": "1 viên nhỏ",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 206,
+    "productId": 118,
+    "displayName": "Ngò om (rau om)",
+    "qtyPerServing": 5,
+    "baseUnit": "g",
+    "displayText": "vài nhánh",
+    "role": "SIDE",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 207,
+    "productId": 884,
+    "displayName": "Nước mắm chay Quê Nhà",
+    "qtyPerServing": 8,
+    "baseUnit": "ml",
+    "displayText": "1/2 thìa canh",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/canh-chua-ca-loc.webp"
+ },
+ {
+  "id": 3,
+  "slug": "rau-muong-xao-toi",
+  "name": "Rau muống xào tỏi",
+  "description": "Xào lửa lớn để rau giữ màu xanh, giòn.",
+  "dishType": "xao",
+  "isVegetarian": true,
+  "region": "Bắc",
+  "cookMinutes": 16,
+  "difficulty": "Dễ",
+  "defaultServings": 2,
+  "tags": [
+   "nhanh",
+   "chay"
+  ],
+  "tone": "#78c447",
+  "steps": [
+   {
+    "text": "Nhặt rau muống lấy ngọn non, bỏ lá úa, cắt khúc 6–7 cm, rửa sạch 2–3 lần nước và để ráo.",
+    "minutes": 8,
+    "tip": "Ngâm rau với nước muối loãng 5 phút cho sạch.",
+    "action": "rua-rau",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Washing_waterleave.jpg/500px-Washing_waterleave.jpg",
+    "imageCredit": {
+     "artist": "Daniel Paullll",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Washing_waterleave.jpg"
+    }
+   },
+   {
+    "text": "Bóc 3 tép tỏi, đập dập rồi băm nhỏ.",
+    "minutes": 2,
+    "tip": null,
+    "action": "bam-toi",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Garlic_bulbs_and_cloves.jpg/500px-Garlic_bulbs_and_cloves.jpg",
+    "imageCredit": {
+     "artist": "Ivar Leidus",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Garlic_bulbs_and_cloves.jpg"
+    }
+   },
+   {
+    "text": "Đun sôi nồi nước với chút muối, chần rau muống 30 giây rồi vớt ra thả vào nước lạnh.",
+    "minutes": 2,
+    "tip": "Bước chần giúp rau xanh giòn và xào nhanh chín.",
+    "action": "luoc",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Eumnamusun_%28Kalopanax_septemlobus%29_blanched_prickly_castor_oil_tree_shoots.jpg/500px-Eumnamusun_%28Kalopanax_septemlobus%29_blanched_prickly_castor_oil_tree_shoots.jpg",
+    "imageCredit": {
+     "artist": "경빈마마",
+     "license": "CC BY 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Eumnamusun_(Kalopanax_septemlobus)_blanched_prickly_castor_oil_tree_shoots.jpg"
+    }
+   },
+   {
+    "text": "Đun nóng 1 thìa canh dầu ở lửa lớn, phi một nửa lượng tỏi đến khi vàng thơm.",
+    "minutes": 1,
+    "tip": null,
+    "action": "phi-toi",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Garlic_Mushroom_with_chorizo_and_peppers_-_Flickr_-_rovingI.jpg/500px-Garlic_Mushroom_with_chorizo_and_peppers_-_Flickr_-_rovingI.jpg",
+    "imageCredit": {
+     "artist": "rovingI",
+     "license": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Garlic_Mushroom_with_chorizo_and_peppers_-_Flickr_-_rovingI.jpg"
+    }
+   },
+   {
+    "text": "Cho rau vào đảo nhanh tay ở lửa lớn 1–2 phút, nêm ½ thìa cà phê hạt nêm.",
+    "minutes": 2,
+    "tip": "Xào lửa to, đảo liên tục để rau không ra nước.",
+    "action": "xao",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Stir_Fry_Wok_-_Free_For_Commercial_Use_-_FFCU_%2827159057131%29.jpg/500px-Stir_Fry_Wok_-_Free_For_Commercial_Use_-_FFCU_%2827159057131%29.jpg",
+    "imageCredit": {
+     "artist": "Free for Commercial Use",
+     "license": "CC BY-SA 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Stir_Fry_Wok_-_Free_For_Commercial_Use_-_FFCU_(27159057131).jpg"
+    }
+   },
+   {
+    "text": "Tắt bếp, cho nốt phần tỏi sống còn lại, đảo đều và múc ra đĩa.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/rau-muong-xao-toi.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 301,
+    "productId": 4,
+    "displayName": "Rau muống",
+    "qtyPerServing": 200,
+    "baseUnit": "g",
+    "displayText": "1/2 bó",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 302,
+    "productId": 232,
+    "displayName": "Tỏi Lý Sơn",
+    "qtyPerServing": 5,
+    "baseUnit": "g",
+    "displayText": "2 tép",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 303,
+    "productId": 967,
+    "displayName": "Hạt nêm rau củ Quê Nhà",
+    "qtyPerServing": 2,
+    "baseUnit": "g",
+    "displayText": "1/2 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   },
+   {
+    "id": 304,
+    "productId": 912,
+    "displayName": "Dầu ăn đậu nành Quê Nhà",
+    "qtyPerServing": 10,
+    "baseUnit": "ml",
+    "displayText": "2 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/rau-muong-xao-toi.webp"
+ },
+ {
+  "id": 4,
+  "slug": "canh-cai-thit-bam",
+  "name": "Canh cải ngọt thịt băm",
+  "description": "Canh rau ngọt mát cho bữa tối. Thịt băm mua ở quầy thịt.",
+  "dishType": "canh",
+  "isVegetarian": false,
+  "region": "Bắc",
+  "cookMinutes": 29,
+  "difficulty": "Dễ",
+  "defaultServings": 4,
+  "tags": [
+   "trẻ em"
+  ],
+  "tone": "#4fae34",
+  "steps": [
+   {
+    "text": "Cải ngọt nhặt bỏ lá già, rửa sạch, cắt khúc 4 cm. Hành tím bóc vỏ, băm nhỏ.",
+    "minutes": 6,
+    "tip": null,
+    "action": "rua-rau",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Washed_pots_and_pans.jpg/500px-Washed_pots_and_pans.jpg",
+    "imageCredit": {
+     "artist": "NatalieMaynor",
+     "license": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Washed_pots_and_pans.jpg"
+    }
+   },
+   {
+    "text": "Ướp thịt băm với ½ thìa cà phê nước mắm, chút tiêu và nửa phần hành tím trong 10 phút.",
+    "minutes": 10,
+    "tip": null,
+    "action": "tron",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Salad_Tosser_-_Flickr_-_pinemikey.jpg/500px-Salad_Tosser_-_Flickr_-_pinemikey.jpg",
+    "imageCredit": {
+     "artist": "Michael Martin from Cypress, Texas",
+     "license": "CC BY-SA 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Salad_Tosser_-_Flickr_-_pinemikey.jpg"
+    }
+   },
+   {
+    "text": "Phi thơm phần hành tím còn lại với 1 thìa cà phê dầu, cho thịt vào xào săn 2 phút.",
+    "minutes": 3,
+    "tip": null,
+    "action": "phi-toi",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Onion_garlic_butter.jpg/500px-Onion_garlic_butter.jpg",
+    "imageCredit": {
+     "artist": "gran",
+     "license": "CC BY 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Onion_garlic_butter.jpg"
+    }
+   },
+   {
+    "text": "Đổ 800 ml nước, đun sôi rồi vớt bọt cho nước canh trong.",
+    "minutes": 5,
+    "tip": null,
+    "action": "nau-canh",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/HK_Sweet_Fruit_%E7%BE%85%E6%BC%A2%E6%9E%9C_Luo_Han_Guo_%E7%85%B2%E6%B0%B4_cooking_water_Fructus_Momordicae_001.JPG/500px-HK_Sweet_Fruit_%E7%BE%85%E6%BC%A2%E6%9E%9C_Luo_Han_Guo_%E7%85%B2%E6%B0%B4_cooking_water_Fructus_Momordicae_001.JPG",
+    "imageCredit": {
+     "artist": "LawHONGUOshui",
+     "license": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:HK_Sweet_Fruit_%E7%BE%85%E6%BC%A2%E6%9E%9C_Luo_Han_Guo_%E7%85%B2%E6%B0%B4_cooking_water_Fructus_Momordicae_001.JPG"
+    }
+   },
+   {
+    "text": "Cho cải ngọt vào, nấu thêm 2–3 phút đến khi cải vừa chín, còn màu xanh.",
+    "minutes": 3,
+    "tip": "Không đậy vung khi nấu rau để rau giữ màu.",
+    "action": "nau-canh",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Mercimek_or_Turkish_lentil_soup.jpg/500px-Mercimek_or_Turkish_lentil_soup.jpg",
+    "imageCredit": {
+     "artist": "E4024",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Mercimek_or_Turkish_lentil_soup.jpg"
+    }
+   },
+   {
+    "text": "Nêm 1 thìa cà phê nước mắm, chút hạt nêm cho vừa miệng.",
+    "minutes": 1,
+    "tip": null,
+    "action": "nem",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Soto_kemiri.jpg/500px-Soto_kemiri.jpg",
+    "imageCredit": {
+     "artist": "Wiwik P",
+     "license": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Soto_kemiri.jpg"
+    }
+   },
+   {
+    "text": "Múc canh ra tô, rắc thêm tiêu.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/canh-cai-thit-bam.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 401,
+    "productId": 1,
+    "displayName": "Cải ngọt",
+    "qtyPerServing": 100,
+    "baseUnit": "g",
+    "displayText": "1/5 bó",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": [
+     19
+    ]
+   },
+   {
+    "id": 402,
+    "productId": null,
+    "displayName": "Thịt lợn băm",
+    "qtyPerServing": 40,
+    "baseUnit": "g",
+    "displayText": "40 g",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 403,
+    "productId": 229,
+    "displayName": "Hành tím",
+    "qtyPerServing": 5,
+    "baseUnit": "g",
+    "displayText": "1 củ",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 404,
+    "productId": 884,
+    "displayName": "Nước mắm chay Quê Nhà",
+    "qtyPerServing": 5,
+    "baseUnit": "ml",
+    "displayText": "1 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/canh-cai-thit-bam.webp"
+ },
+ {
+  "id": 5,
+  "slug": "dau-phu-sot-ca-chua",
+  "name": "Đậu phụ sốt cà chua",
+  "description": "Đậu rán vàng, sốt cà chua sệt, ăn với cơm nóng.",
+  "dishType": "kho",
+  "isVegetarian": true,
+  "region": "Bắc",
+  "cookMinutes": 25,
+  "difficulty": "Dễ",
+  "defaultServings": 2,
+  "tags": [
+   "chay",
+   "trẻ em"
+  ],
+  "tone": "#f2e8c9",
+  "steps": [
+   {
+    "text": "Đậu phụ cắt miếng vuông 3 cm, thấm khô bằng khăn giấy. Cà chua bổ múi cau, hành lá cắt nhỏ.",
+    "minutes": 5,
+    "tip": null,
+    "action": "thai",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Onion_and_a_group_of_vegetables_on_a_cutting_board.jpg/500px-Onion_and_a_group_of_vegetables_on_a_cutting_board.jpg",
+    "imageCredit": {
+     "artist": "Webvilla on Unsplash",
+     "license": "CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Onion_and_a_group_of_vegetables_on_a_cutting_board.jpg"
+    }
+   },
+   {
+    "text": "Chiên đậu với 2 thìa canh dầu ở lửa vừa đến khi vàng đều các mặt, khoảng 6–8 phút, gắp ra.",
+    "minutes": 8,
+    "tip": "Đậu khô mặt sẽ ít bắn dầu và vàng đẹp hơn.",
+    "action": "chien",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Fried_blini.jpg/500px-Fried_blini.jpg",
+    "imageCredit": {
+     "artist": "Andrevan",
+     "license": "CC BY-SA 2.5",
+     "source": "https://commons.wikimedia.org/wiki/File:Fried_blini.jpg"
+    }
+   },
+   {
+    "text": "Giữ lại 1 thìa dầu trong chảo, phi thơm hành lá phần gốc.",
+    "minutes": 1,
+    "tip": null,
+    "action": "phi-toi",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Onion_garlic_butter.jpg/500px-Onion_garlic_butter.jpg",
+    "imageCredit": {
+     "artist": "gran",
+     "license": "CC BY 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Onion_garlic_butter.jpg"
+    }
+   },
+   {
+    "text": "Cho cà chua vào xào 3 phút đến khi mềm, thêm 50 ml nước để có sốt sánh.",
+    "minutes": 4,
+    "tip": null,
+    "action": "xao",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Stir_fried_mixed_vegetables.jpg/500px-Stir_fried_mixed_vegetables.jpg",
+    "imageCredit": {
+     "artist": "CNEcija12345",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Stir_fried_mixed_vegetables.jpg"
+    }
+   },
+   {
+    "text": "Nêm 1 thìa canh xì dầu, ½ thìa cà phê đường, nếm vừa ăn.",
+    "minutes": 1,
+    "tip": null,
+    "action": "nem",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Cac%C4%B1k_with_olive_oil.jpg/500px-Cac%C4%B1k_with_olive_oil.jpg",
+    "imageCredit": {
+     "artist": "E4024",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Cac%C4%B1k_with_olive_oil.jpg"
+    }
+   },
+   {
+    "text": "Thả đậu vào, hạ lửa nhỏ, rim 4–5 phút cho đậu ngấm sốt, thỉnh thoảng trở mặt.",
+    "minutes": 5,
+    "tip": null,
+    "action": "kho",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Cebu_Clay_pot_3.jpg/500px-Cebu_Clay_pot_3.jpg",
+    "imageCredit": {
+     "artist": "QueenCityCebu",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Cebu_Clay_pot_3.jpg"
+    }
+   },
+   {
+    "text": "Rắc hành lá, tắt bếp, múc ra đĩa ăn cùng cơm nóng.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/dau-phu-sot-ca-chua.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 501,
+    "productId": 648,
+    "displayName": "Đậu phụ trắng",
+    "qtyPerServing": 200,
+    "baseUnit": "g",
+    "displayText": "2 bìa",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": [
+     650
+    ]
+   },
+   {
+    "id": 502,
+    "productId": 256,
+    "displayName": "Cà chua Đà Lạt",
+    "qtyPerServing": 120,
+    "baseUnit": "g",
+    "displayText": "1 quả to",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": [
+     259
+    ]
+   },
+   {
+    "id": 503,
+    "productId": 94,
+    "displayName": "Hành lá",
+    "qtyPerServing": 10,
+    "baseUnit": "g",
+    "displayText": "vài cọng",
+    "role": "SIDE",
+    "isOptional": true,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 504,
+    "productId": 888,
+    "displayName": "Xì dầu (nước tương) Quê Nhà",
+    "qtyPerServing": 5,
+    "baseUnit": "ml",
+    "displayText": "1 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   },
+   {
+    "id": 505,
+    "productId": 912,
+    "displayName": "Dầu ăn đậu nành Quê Nhà",
+    "qtyPerServing": 20,
+    "baseUnit": "ml",
+    "displayText": "1 thìa canh",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/dau-phu-sot-ca-chua.webp"
+ },
+ {
+  "id": 6,
+  "slug": "canh-bi-do-dau-xanh",
+  "name": "Canh bí đỏ đậu xanh",
+  "description": "Bí đỏ bở ngọt, đậu xanh bùi; ninh nhừ là ngon.",
+  "dishType": "canh",
+  "isVegetarian": true,
+  "region": "Bắc",
+  "cookMinutes": 60,
+  "difficulty": "Dễ",
+  "defaultServings": 4,
+  "tags": [
+   "chay",
+   "mùa đông"
+  ],
+  "tone": "#f2961a",
+  "steps": [
+   {
+    "text": "Vo sạch đậu xanh, ngâm nước ấm 30 phút cho nở mềm.",
+    "minutes": 30,
+    "tip": null,
+    "action": "ngam",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Mung_beans_soaked.jpg/500px-Mung_beans_soaked.jpg",
+    "imageCredit": {
+     "artist": "Tiia Monto",
+     "license": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Mung_beans_soaked.jpg"
+    }
+   },
+   {
+    "text": "Bí đỏ gọt vỏ, bỏ ruột, cắt miếng vuông 2 cm; hành lá cắt nhỏ.",
+    "minutes": 6,
+    "tip": null,
+    "action": "thai",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/11._place_vegetables_on_cutting_board.jpg/500px-11._place_vegetables_on_cutting_board.jpg",
+    "imageCredit": {
+     "artist": "Datariumrex",
+     "license": "CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:11._place_vegetables_on_cutting_board.jpg"
+    }
+   },
+   {
+    "text": "Cho đậu xanh vào 1 lít nước, đun sôi rồi hạ lửa vừa nấu 10 phút đến khi đậu mềm.",
+    "minutes": 12,
+    "tip": null,
+    "action": "nau-canh",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Pre%C5%BEgana_juha_z_jajcima.jpg/500px-Pre%C5%BEgana_juha_z_jajcima.jpg",
+    "imageCredit": {
+     "artist": "Silverije",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Pre%C5%BEgana_juha_z_jajcima.jpg"
+    }
+   },
+   {
+    "text": "Thêm bí đỏ, nấu tiếp 10 phút đến khi bí chín bở, dùng thìa ấn nhẹ thấy mềm là được.",
+    "minutes": 10,
+    "tip": "Bí chín vừa tới sẽ ngọt; nấu quá lâu bí nát làm canh đục.",
+    "action": "nau-canh",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/HK_TWD_%E8%8D%83%E7%81%A3_Tsuen_Wan_%E6%B5%B7%E4%B9%8B%E6%88%80_Ocean_Pride_%E5%95%86%E5%A0%B4_OP_Mall_shop_%E7%89%9B%E7%89%9B%E6%97%A5%E5%BC%8F%E7%81%AB%E9%8D%8B%E6%94%BE%E9%A1%8C_Gyu_Gyu_Shabu_Shabu_Restaurant_October_2022_Px3_15.jpg/500px-HK_TWD_%E8%8D%83%E7%81%A3_Tsuen_Wan_%E6%B5%B7%E4%B9%8B%E6%88%80_Ocean_Pride_%E5%95%86%E5%A0%B4_OP_Mall_shop_%E7%89%9B%E7%89%9B%E6%97%A5%E5%BC%8F%E7%81%AB%E9%8D%8B%E6%94%BE%E9%A1%8C_Gyu_Gyu_Shabu_Shabu_Restaurant_October_2022_Px3_15.jpg",
+    "imageCredit": {
+     "artist": "Paihwa Yimsahi YAMO Haimaziu",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:HK_TWD_%E8%8D%83%E7%81%A3_Tsuen_Wan_%E6%B5%B7%E4%B9%8B%E6%88%80_Ocean_Pride_%E5%95%86%E5%A0%B4_OP_Mall_shop_%E7%89%9B%E7%89%9B%E6%97%A5%E5%BC%8F%E7%81%AB%E9%8D%8B%E6%94%BE%E9%A1%8C_Gyu_Gyu_Shabu_Shabu_Restaurant_October_2022_Px3_15.jpg"
+    }
+   },
+   {
+    "text": "Nêm 1 thìa cà phê hạt nêm, chút muối, nếm lại.",
+    "minutes": 1,
+    "tip": null,
+    "action": "nem",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Cac%C4%B1k_%28wooden_spoon%29.jpg/500px-Cac%C4%B1k_%28wooden_spoon%29.jpg",
+    "imageCredit": {
+     "artist": "E4024",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Cac%C4%B1k_(wooden_spoon).jpg"
+    }
+   },
+   {
+    "text": "Rắc hành lá, múc ra tô.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/canh-bi-do-dau-xanh.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 601,
+    "productId": 280,
+    "displayName": "Bí đỏ hồ lô",
+    "qtyPerServing": 120,
+    "baseUnit": "g",
+    "displayText": "1 miếng",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 602,
+    "productId": 788,
+    "displayName": "Đậu xanh cà vỏ Mộc Sơn",
+    "qtyPerServing": 20,
+    "baseUnit": "g",
+    "displayText": "1 thìa canh",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 603,
+    "productId": 94,
+    "displayName": "Hành lá",
+    "qtyPerServing": 5,
+    "baseUnit": "g",
+    "displayText": "vài cọng",
+    "role": "SIDE",
+    "isOptional": true,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 604,
+    "productId": 967,
+    "displayName": "Hạt nêm rau củ Quê Nhà",
+    "qtyPerServing": 2,
+    "baseUnit": "g",
+    "displayText": "1/2 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/canh-bi-do-dau-xanh.webp"
+ },
+ {
+  "id": 7,
+  "slug": "su-hao-xao-ca-rot",
+  "name": "Su hào xào cà rốt",
+  "description": "Giòn ngọt, màu sắc đẹp, làm nhanh.",
+  "dishType": "xao",
+  "isVegetarian": true,
+  "region": "Bắc",
+  "cookMinutes": 18,
+  "difficulty": "Dễ",
+  "defaultServings": 2,
+  "tags": [
+   "chay",
+   "nhanh"
+  ],
+  "tone": "#a7cf7b",
+  "steps": [
+   {
+    "text": "Su hào và cà rốt gọt vỏ, rửa sạch.",
+    "minutes": 3,
+    "tip": null,
+    "action": "rua-rau",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/CSIRO_ScienceImage_2709_Cleaning_Vegies_in_Running_Water.jpg/500px-CSIRO_ScienceImage_2709_Cleaning_Vegies_in_Running_Water.jpg",
+    "imageCredit": {
+     "artist": "Tracey Nicholls, CSIRO",
+     "license": "CC BY 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2709_Cleaning_Vegies_in_Running_Water.jpg"
+    }
+   },
+   {
+    "text": "Thái su hào và cà rốt thành sợi dài 5 cm, dày khoảng 3 mm; tỏi băm nhỏ.",
+    "minutes": 8,
+    "tip": "Thái đều sợi để rau chín cùng lúc.",
+    "action": "thai",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/11._place_vegetables_on_cutting_board.jpg/500px-11._place_vegetables_on_cutting_board.jpg",
+    "imageCredit": {
+     "artist": "Datariumrex",
+     "license": "CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:11._place_vegetables_on_cutting_board.jpg"
+    }
+   },
+   {
+    "text": "Phi tỏi với 1 thìa canh dầu ở lửa lớn đến khi thơm.",
+    "minutes": 1,
+    "tip": null,
+    "action": "phi-toi",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Onion_garlic_butter.jpg/500px-Onion_garlic_butter.jpg",
+    "imageCredit": {
+     "artist": "gran",
+     "license": "CC BY 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Onion_garlic_butter.jpg"
+    }
+   },
+   {
+    "text": "Cho cà rốt vào xào trước 1 phút, sau đó thêm su hào, đảo đều 3 phút.",
+    "minutes": 4,
+    "tip": null,
+    "action": "xao",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Stir_Fry_Wok_-_Free_For_Commercial_Use_-_FFCU_%2827159057131%29.jpg/500px-Stir_Fry_Wok_-_Free_For_Commercial_Use_-_FFCU_%2827159057131%29.jpg",
+    "imageCredit": {
+     "artist": "Free for Commercial Use",
+     "license": "CC BY-SA 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Stir_Fry_Wok_-_Free_For_Commercial_Use_-_FFCU_(27159057131).jpg"
+    }
+   },
+   {
+    "text": "Nêm ½ thìa cà phê hạt nêm, thêm 1 thìa canh nước để rau mềm hơn, đảo thêm 1 phút.",
+    "minutes": 1,
+    "tip": null,
+    "action": "nem",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Soto_kemiri.jpg/500px-Soto_kemiri.jpg",
+    "imageCredit": {
+     "artist": "Wiwik P",
+     "license": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Soto_kemiri.jpg"
+    }
+   },
+   {
+    "text": "Rau còn giòn là tắt bếp, múc ra đĩa.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/su-hao-xao-ca-rot.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 701,
+    "productId": 214,
+    "displayName": "Su hào",
+    "qtyPerServing": 120,
+    "baseUnit": "g",
+    "displayText": "1/2 củ",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 702,
+    "productId": 205,
+    "displayName": "Cà rốt",
+    "qtyPerServing": 60,
+    "baseUnit": "g",
+    "displayText": "1/2 củ",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 703,
+    "productId": 232,
+    "displayName": "Tỏi Lý Sơn",
+    "qtyPerServing": 4,
+    "baseUnit": "g",
+    "displayText": "1 tép",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 704,
+    "productId": 967,
+    "displayName": "Hạt nêm rau củ Quê Nhà",
+    "qtyPerServing": 2,
+    "baseUnit": "g",
+    "displayText": "1/2 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   },
+   {
+    "id": 705,
+    "productId": 912,
+    "displayName": "Dầu ăn đậu nành Quê Nhà",
+    "qtyPerServing": 10,
+    "baseUnit": "ml",
+    "displayText": "2 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/su-hao-xao-ca-rot.webp"
+ },
+ {
+  "id": 8,
+  "slug": "canh-rau-den-tom-kho",
+  "name": "Canh rau dền mồng tơi",
+  "description": "Canh rau mát ngày nóng, ngọt nước từ tôm khô.",
+  "dishType": "canh",
+  "isVegetarian": false,
+  "region": "Bắc",
+  "cookMinutes": 29,
+  "difficulty": "Dễ",
+  "defaultServings": 4,
+  "tags": [
+   "mùa hè",
+   "nhanh"
+  ],
+  "tone": "#b0335a",
+  "steps": [
+   {
+    "text": "Tôm khô rửa sạch, ngâm nước ấm 10 phút rồi giã dập.",
+    "minutes": 10,
+    "tip": null,
+    "action": "ngam",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Billa_kolakattai.jpg/500px-Billa_kolakattai.jpg",
+    "imageCredit": {
+     "artist": "Bhargavi.aravind",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Billa_kolakattai.jpg"
+    }
+   },
+   {
+    "text": "Rau dền, mồng tơi nhặt lấy lá và ngọn non, rửa sạch, để ráo.",
+    "minutes": 8,
+    "tip": null,
+    "action": "rua-rau",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/CSIRO_ScienceImage_2709_Cleaning_Vegies_in_Running_Water.jpg/500px-CSIRO_ScienceImage_2709_Cleaning_Vegies_in_Running_Water.jpg",
+    "imageCredit": {
+     "artist": "Tracey Nicholls, CSIRO",
+     "license": "CC BY 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2709_Cleaning_Vegies_in_Running_Water.jpg"
+    }
+   },
+   {
+    "text": "Đun 900 ml nước cùng tôm khô, nấu 5 phút cho nước ngọt.",
+    "minutes": 6,
+    "tip": null,
+    "action": "nau-canh",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Tomato_soup_in_an_individual_pot.jpg/500px-Tomato_soup_in_an_individual_pot.jpg",
+    "imageCredit": {
+     "artist": "E4024",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Tomato_soup_in_an_individual_pot.jpg"
+    }
+   },
+   {
+    "text": "Cho rau dền vào trước, 1 phút sau cho mồng tơi, nấu thêm 2 phút.",
+    "minutes": 3,
+    "tip": "Rau dền lâu chín hơn mồng tơi nên cho vào trước.",
+    "action": "nau-canh",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/HK_TWD_%E8%8D%83%E7%81%A3_Tsuen_Wan_%E6%B5%B7%E4%B9%8B%E6%88%80_Ocean_Pride_%E5%95%86%E5%A0%B4_OP_Mall_shop_%E7%89%9B%E7%89%9B%E6%97%A5%E5%BC%8F%E7%81%AB%E9%8D%8B%E6%94%BE%E9%A1%8C_Gyu_Gyu_Shabu_Shabu_Restaurant_October_2022_Px3_15.jpg/500px-HK_TWD_%E8%8D%83%E7%81%A3_Tsuen_Wan_%E6%B5%B7%E4%B9%8B%E6%88%80_Ocean_Pride_%E5%95%86%E5%A0%B4_OP_Mall_shop_%E7%89%9B%E7%89%9B%E6%97%A5%E5%BC%8F%E7%81%AB%E9%8D%8B%E6%94%BE%E9%A1%8C_Gyu_Gyu_Shabu_Shabu_Restaurant_October_2022_Px3_15.jpg",
+    "imageCredit": {
+     "artist": "Paihwa Yimsahi YAMO Haimaziu",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:HK_TWD_%E8%8D%83%E7%81%A3_Tsuen_Wan_%E6%B5%B7%E4%B9%8B%E6%88%80_Ocean_Pride_%E5%95%86%E5%A0%B4_OP_Mall_shop_%E7%89%9B%E7%89%9B%E6%97%A5%E5%BC%8F%E7%81%AB%E9%8D%8B%E6%94%BE%E9%A1%8C_Gyu_Gyu_Shabu_Shabu_Restaurant_October_2022_Px3_15.jpg"
+    }
+   },
+   {
+    "text": "Nêm 1 thìa cà phê nước mắm, chút muối, nếm vừa.",
+    "minutes": 1,
+    "tip": null,
+    "action": "nem",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Cac%C4%B1k_%28wooden_spoon%29.jpg/500px-Cac%C4%B1k_%28wooden_spoon%29.jpg",
+    "imageCredit": {
+     "artist": "E4024",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Cac%C4%B1k_(wooden_spoon).jpg"
+    }
+   },
+   {
+    "text": "Tắt bếp ngay khi rau chín, múc ra tô.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/canh-rau-den-tom-kho.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 801,
+    "productId": 22,
+    "displayName": "Rau dền đỏ",
+    "qtyPerServing": 60,
+    "baseUnit": "g",
+    "displayText": "vài ngọn",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 802,
+    "productId": 28,
+    "displayName": "Mồng tơi",
+    "qtyPerServing": 60,
+    "baseUnit": "g",
+    "displayText": "vài ngọn",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 803,
+    "productId": null,
+    "displayName": "Tôm khô",
+    "qtyPerServing": 8,
+    "baseUnit": "g",
+    "displayText": "1 thìa canh",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 804,
+    "productId": 884,
+    "displayName": "Nước mắm chay Quê Nhà",
+    "qtyPerServing": 5,
+    "baseUnit": "ml",
+    "displayText": "1 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/canh-rau-den-tom-kho.webp"
+ },
+ {
+  "id": 9,
+  "slug": "bap-cai-luoc-cham-trung",
+  "name": "Bắp cải luộc chấm trứng",
+  "description": "Bắp cải luộc vừa chín, chấm nước mắm dầm trứng.",
+  "dishType": "luoc",
+  "isVegetarian": false,
+  "region": "Bắc",
+  "cookMinutes": 22,
+  "difficulty": "Dễ",
+  "defaultServings": 4,
+  "tags": [
+   "rau-trứng",
+   "nhanh"
+  ],
+  "tone": "#b9dd8a",
+  "steps": [
+   {
+    "text": "Tách bắp cải thành từng lá, rửa sạch, cắt miếng vừa ăn.",
+    "minutes": 5,
+    "tip": null,
+    "action": "rua-rau",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Washing_waterleave.jpg/500px-Washing_waterleave.jpg",
+    "imageCredit": {
+     "artist": "Daniel Paullll",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Washing_waterleave.jpg"
+    }
+   },
+   {
+    "text": "Luộc trứng trong nước sôi 9 phút, vớt ra ngâm nước lạnh rồi bóc vỏ.",
+    "minutes": 10,
+    "tip": null,
+    "action": "luoc",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Eumnamusun_%28Kalopanax_septemlobus%29_blanched_prickly_castor_oil_tree_shoots.jpg/500px-Eumnamusun_%28Kalopanax_septemlobus%29_blanched_prickly_castor_oil_tree_shoots.jpg",
+    "imageCredit": {
+     "artist": "경빈마마",
+     "license": "CC BY 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Eumnamusun_(Kalopanax_septemlobus)_blanched_prickly_castor_oil_tree_shoots.jpg"
+    }
+   },
+   {
+    "text": "Đun sôi nồi nước với chút muối, cho bắp cải vào luộc 3–4 phút đến khi vừa mềm, vớt ra.",
+    "minutes": 4,
+    "tip": "Giữ lại nước luộc, vắt ít chanh vào làm canh.",
+    "action": "luoc",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Mboum_Traditional_sauce_with_n%C3%A9b%C3%A9day_leaf_%28Moringa_oleifera%29_-_leaf_detail.jpg/500px-Mboum_Traditional_sauce_with_n%C3%A9b%C3%A9day_leaf_%28Moringa_oleifera%29_-_leaf_detail.jpg",
+    "imageCredit": {
+     "artist": "T.K. Naliaka",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Mboum_Traditional_sauce_with_n%C3%A9b%C3%A9day_leaf_(Moringa_oleifera)_-_leaf_detail.jpg"
+    }
+   },
+   {
+    "text": "Dầm trứng với 2 thìa canh nước mắm chay, vài giọt chanh và ít tiêu thành nước chấm.",
+    "minutes": 2,
+    "tip": null,
+    "action": "tron",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Slacentrifuge.jpg/500px-Slacentrifuge.jpg",
+    "imageCredit": {
+     "artist": "Lymantria",
+     "license": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Slacentrifuge.jpg"
+    }
+   },
+   {
+    "text": "Xếp bắp cải ra đĩa, dọn kèm bát nước chấm trứng.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/bap-cai-luoc-cham-trung.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 901,
+    "productId": 67,
+    "displayName": "Bắp cải",
+    "qtyPerServing": 200,
+    "baseUnit": "g",
+    "displayText": "1/5 bắp",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 902,
+    "productId": 632,
+    "displayName": "Trứng gà ta",
+    "qtyPerServing": 1,
+    "baseUnit": "quả",
+    "displayText": "1 quả",
+    "role": "SIDE",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": [
+     640
+    ]
+   },
+   {
+    "id": 903,
+    "productId": 884,
+    "displayName": "Nước mắm chay Quê Nhà",
+    "qtyPerServing": 10,
+    "baseUnit": "ml",
+    "displayText": "2 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   },
+   {
+    "id": 904,
+    "productId": 476,
+    "displayName": "Chanh không hạt",
+    "qtyPerServing": 5,
+    "baseUnit": "g",
+    "displayText": "vài giọt",
+    "role": "SEASONING",
+    "isOptional": true,
+    "isPantry": false,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/bap-cai-luoc-cham-trung.webp"
+ },
+ {
+  "id": 10,
+  "slug": "canh-bi-xanh",
+  "name": "Canh bí xanh nấu nấm",
+  "description": "Canh thanh mát, nấm rơm cho vị ngọt tự nhiên.",
+  "dishType": "canh",
+  "isVegetarian": true,
+  "region": "Bắc",
+  "cookMinutes": 22,
+  "difficulty": "Dễ",
+  "defaultServings": 4,
+  "tags": [
+   "chay"
+  ],
+  "tone": "#6f9e52",
+  "steps": [
+   {
+    "text": "Nấm rơm cắt chân, ngâm nước muối loãng 5 phút, rửa sạch, bổ đôi.",
+    "minutes": 6,
+    "tip": null,
+    "action": "rua-rau",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Washing_Leafy_Vegetables_in_Northern_Ghana.jpg/500px-Washing_Leafy_Vegetables_in_Northern_Ghana.jpg",
+    "imageCredit": {
+     "artist": "Ibn Shiraz",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Washing_Leafy_Vegetables_in_Northern_Ghana.jpg"
+    }
+   },
+   {
+    "text": "Bí xanh gọt vỏ, bỏ ruột, cắt miếng dày 1 cm; hành lá thái nhỏ.",
+    "minutes": 5,
+    "tip": null,
+    "action": "thai",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Chopped_Veggies_on_Cutting_Board.jpg/500px-Chopped_Veggies_on_Cutting_Board.jpg",
+    "imageCredit": {
+     "artist": "Robert Loescher",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Chopped_Veggies_on_Cutting_Board.jpg"
+    }
+   },
+   {
+    "text": "Đun sôi 900 ml nước, cho bí xanh vào nấu 5 phút.",
+    "minutes": 6,
+    "tip": null,
+    "action": "nau-canh",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/HK_TWD_%E8%8D%83%E7%81%A3_Tsuen_Wan_%E6%B5%B7%E4%B9%8B%E6%88%80_Ocean_Pride_%E5%95%86%E5%A0%B4_OP_Mall_shop_%E7%89%9B%E7%89%9B%E6%97%A5%E5%BC%8F%E7%81%AB%E9%8D%8B%E6%94%BE%E9%A1%8C_Gyu_Gyu_Shabu_Shabu_Restaurant_October_2022_Px3_15.jpg/500px-HK_TWD_%E8%8D%83%E7%81%A3_Tsuen_Wan_%E6%B5%B7%E4%B9%8B%E6%88%80_Ocean_Pride_%E5%95%86%E5%A0%B4_OP_Mall_shop_%E7%89%9B%E7%89%9B%E6%97%A5%E5%BC%8F%E7%81%AB%E9%8D%8B%E6%94%BE%E9%A1%8C_Gyu_Gyu_Shabu_Shabu_Restaurant_October_2022_Px3_15.jpg",
+    "imageCredit": {
+     "artist": "Paihwa Yimsahi YAMO Haimaziu",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:HK_TWD_%E8%8D%83%E7%81%A3_Tsuen_Wan_%E6%B5%B7%E4%B9%8B%E6%88%80_Ocean_Pride_%E5%95%86%E5%A0%B4_OP_Mall_shop_%E7%89%9B%E7%89%9B%E6%97%A5%E5%BC%8F%E7%81%AB%E9%8D%8B%E6%94%BE%E9%A1%8C_Gyu_Gyu_Shabu_Shabu_Restaurant_October_2022_Px3_15.jpg"
+    }
+   },
+   {
+    "text": "Thêm nấm rơm, nấu tiếp 3 phút đến khi bí trong và mềm.",
+    "minutes": 3,
+    "tip": null,
+    "action": "nau-canh",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/HK_TWD_%E8%8D%83%E7%81%A3_Tsuen_Wan_%E6%B5%B7%E4%B9%8B%E6%88%80_Ocean_Pride_%E5%95%86%E5%A0%B4_OP_Mall_shop_%E7%89%9B%E7%89%9B%E6%97%A5%E5%BC%8F%E7%81%AB%E9%8D%8B%E6%94%BE%E9%A1%8C_Gyu_Gyu_Shabu_Shabu_Restaurant_October_2022_Px3_15.jpg/500px-HK_TWD_%E8%8D%83%E7%81%A3_Tsuen_Wan_%E6%B5%B7%E4%B9%8B%E6%88%80_Ocean_Pride_%E5%95%86%E5%A0%B4_OP_Mall_shop_%E7%89%9B%E7%89%9B%E6%97%A5%E5%BC%8F%E7%81%AB%E9%8D%8B%E6%94%BE%E9%A1%8C_Gyu_Gyu_Shabu_Shabu_Restaurant_October_2022_Px3_15.jpg",
+    "imageCredit": {
+     "artist": "Paihwa Yimsahi YAMO Haimaziu",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:HK_TWD_%E8%8D%83%E7%81%A3_Tsuen_Wan_%E6%B5%B7%E4%B9%8B%E6%88%80_Ocean_Pride_%E5%95%86%E5%A0%B4_OP_Mall_shop_%E7%89%9B%E7%89%9B%E6%97%A5%E5%BC%8F%E7%81%AB%E9%8D%8B%E6%94%BE%E9%A1%8C_Gyu_Gyu_Shabu_Shabu_Restaurant_October_2022_Px3_15.jpg"
+    }
+   },
+   {
+    "text": "Nêm 1 thìa cà phê hạt nêm, nếm lại.",
+    "minutes": 1,
+    "tip": null,
+    "action": "nem",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Soto_kemiri.jpg/500px-Soto_kemiri.jpg",
+    "imageCredit": {
+     "artist": "Wiwik P",
+     "license": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Soto_kemiri.jpg"
+    }
+   },
+   {
+    "text": "Rắc hành lá, tắt bếp, múc ra tô.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/canh-bi-xanh.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 1001,
+    "productId": 283,
+    "displayName": "Bí xanh",
+    "qtyPerServing": 120,
+    "baseUnit": "g",
+    "displayText": "1 khúc",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1002,
+    "productId": 365,
+    "displayName": "Nấm rơm",
+    "qtyPerServing": 40,
+    "baseUnit": "g",
+    "displayText": "4–5 cây nấm",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1003,
+    "productId": 94,
+    "displayName": "Hành lá",
+    "qtyPerServing": 5,
+    "baseUnit": "g",
+    "displayText": "vài cọng",
+    "role": "SIDE",
+    "isOptional": true,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1004,
+    "productId": 967,
+    "displayName": "Hạt nêm rau củ Quê Nhà",
+    "qtyPerServing": 2,
+    "baseUnit": "g",
+    "displayText": "1/2 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/canh-bi-xanh.webp"
+ },
+ {
+  "id": 11,
+  "slug": "dau-cove-xao-toi",
+  "name": "Đậu cô-ve xào tỏi",
+  "description": "Đậu giòn xanh, thơm tỏi.",
+  "dishType": "xao",
+  "isVegetarian": true,
+  "region": "Bắc",
+  "cookMinutes": 15,
+  "difficulty": "Dễ",
+  "defaultServings": 2,
+  "tags": [
+   "chay",
+   "nhanh"
+  ],
+  "tone": "#4f9a36",
+  "steps": [
+   {
+    "text": "Đậu cô-ve tước xơ hai bên, rửa sạch, cắt khúc 4 cm.",
+    "minutes": 6,
+    "tip": null,
+    "action": "rua-rau",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Washing_vegetables.jpg/500px-Washing_vegetables.jpg",
+    "imageCredit": {
+     "artist": "Jagaesar",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Washing_vegetables.jpg"
+    }
+   },
+   {
+    "text": "Chần đậu trong nước sôi có chút muối 2 phút, vớt ra thả vào nước lạnh.",
+    "minutes": 3,
+    "tip": "Chần trước giúp đậu xanh và giòn.",
+    "action": "luoc",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Mboum_Traditional_sauce_with_n%C3%A9b%C3%A9day_leaf_%28Moringa_oleifera%29_-_leaf_detail.jpg/500px-Mboum_Traditional_sauce_with_n%C3%A9b%C3%A9day_leaf_%28Moringa_oleifera%29_-_leaf_detail.jpg",
+    "imageCredit": {
+     "artist": "T.K. Naliaka",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Mboum_Traditional_sauce_with_n%C3%A9b%C3%A9day_leaf_(Moringa_oleifera)_-_leaf_detail.jpg"
+    }
+   },
+   {
+    "text": "Băm nhỏ 3 tép tỏi.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bam-toi",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Crustacean_Beverly_Hills_Garlic_Noodles.jpg/500px-Crustacean_Beverly_Hills_Garlic_Noodles.jpg",
+    "imageCredit": {
+     "artist": "Crustacean Beverly Hills",
+     "license": "CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Crustacean_Beverly_Hills_Garlic_Noodles.jpg"
+    }
+   },
+   {
+    "text": "Phi tỏi với 1 thìa canh dầu đến khi vàng thơm.",
+    "minutes": 1,
+    "tip": null,
+    "action": "phi-toi",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/-2021-05-30_Pan_fried_sauteed_new_potatoes_in_butter_and_garlic%2C_Trimingham%2C_Norfolk.JPG/500px--2021-05-30_Pan_fried_sauteed_new_potatoes_in_butter_and_garlic%2C_Trimingham%2C_Norfolk.JPG",
+    "imageCredit": {
+     "artist": "Kolforn (Kolforn)\nI'd appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out of the Wik",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:-2021-05-30_Pan_fried_sauteed_new_potatoes_in_butter_and_garlic,_Trimingham,_Norfolk.JPG"
+    }
+   },
+   {
+    "text": "Cho đậu vào xào lửa lớn 2–3 phút, nêm ½ thìa cà phê hạt nêm.",
+    "minutes": 3,
+    "tip": null,
+    "action": "xao",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Stir_Fry_Wok_-_Free_For_Commercial_Use_-_FFCU_%2827159057131%29.jpg/500px-Stir_Fry_Wok_-_Free_For_Commercial_Use_-_FFCU_%2827159057131%29.jpg",
+    "imageCredit": {
+     "artist": "Free for Commercial Use",
+     "license": "CC BY-SA 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Stir_Fry_Wok_-_Free_For_Commercial_Use_-_FFCU_(27159057131).jpg"
+    }
+   },
+   {
+    "text": "Múc ra đĩa khi đậu vừa chín tới.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/dau-cove-xao-toi.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 1101,
+    "productId": 319,
+    "displayName": "Đậu cô-ve",
+    "qtyPerServing": 120,
+    "baseUnit": "g",
+    "displayText": "1 nắm",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1102,
+    "productId": 232,
+    "displayName": "Tỏi Lý Sơn",
+    "qtyPerServing": 5,
+    "baseUnit": "g",
+    "displayText": "2 tép",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1103,
+    "productId": 967,
+    "displayName": "Hạt nêm rau củ Quê Nhà",
+    "qtyPerServing": 2,
+    "baseUnit": "g",
+    "displayText": "1/2 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1104,
+    "productId": 912,
+    "displayName": "Dầu ăn đậu nành Quê Nhà",
+    "qtyPerServing": 10,
+    "baseUnit": "ml",
+    "displayText": "2 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/dau-cove-xao-toi.webp"
+ },
+ {
+  "id": 12,
+  "slug": "kho-qua-nhoi-thit",
+  "name": "Khổ qua nhồi thịt",
+  "description": "Canh khổ qua nhồi thịt, đắng nhẹ, thanh nhiệt.",
+  "dishType": "canh",
+  "isVegetarian": false,
+  "region": "Nam",
+  "cookMinutes": 53,
+  "difficulty": "Vừa",
+  "defaultServings": 4,
+  "tags": [],
+  "tone": "#3f8a3a",
+  "steps": [
+   {
+    "text": "Mộc nhĩ ngâm nước ấm 15 phút cho nở, rửa sạch, thái nhỏ.",
+    "minutes": 15,
+    "tip": null,
+    "action": "ngam",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Rajma_Red_Kidney_Bean_dish_India.jpg/500px-Rajma_Red_Kidney_Bean_dish_India.jpg",
+    "imageCredit": {
+     "artist": "Scott Veg",
+     "license": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Rajma_Red_Kidney_Bean_dish_India.jpg"
+    }
+   },
+   {
+    "text": "Khổ qua cắt khúc 4 cm, dùng thìa khoét bỏ ruột và hạt.",
+    "minutes": 6,
+    "tip": "Ngâm khổ qua với nước muối 10 phút để bớt đắng.",
+    "action": "thai",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Chopping_Welsh_onion_%28Allium_fistulosum%29_on_a_wooden_cutting_board.jpg/500px-Chopping_Welsh_onion_%28Allium_fistulosum%29_on_a_wooden_cutting_board.jpg",
+    "imageCredit": {
+     "artist": "Sarah5252",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Chopping_Welsh_onion_(Allium_fistulosum)_on_a_wooden_cutting_board.jpg"
+    }
+   },
+   {
+    "text": "Trộn thịt xay với mộc nhĩ, hành lá băm, ½ thìa cà phê nước mắm và chút tiêu.",
+    "minutes": 4,
+    "tip": null,
+    "action": "tron",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Fresh_dill%2C_washed.jpg/500px-Fresh_dill%2C_washed.jpg",
+    "imageCredit": {
+     "artist": "E4024",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Fresh_dill,_washed.jpg"
+    }
+   },
+   {
+    "text": "Nhồi nhân thịt vào từng khúc khổ qua, ấn chặt cho nhân không rơi ra khi nấu.",
+    "minutes": 6,
+    "tip": null,
+    "action": "nhoi",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Soup_made_from_stuffed_bitter_melon%2C_Canh_Kho_Qua.jpg/500px-Soup_made_from_stuffed_bitter_melon%2C_Canh_Kho_Qua.jpg",
+    "imageCredit": {
+     "artist": "HungryHuy",
+     "license": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Soup_made_from_stuffed_bitter_melon,_Canh_Kho_Qua.jpg"
+    }
+   },
+   {
+    "text": "Đun sôi 1 lít nước, thả khổ qua vào, hạ lửa nhỏ nấu 20 phút đến khi khổ qua mềm.",
+    "minutes": 20,
+    "tip": null,
+    "action": "nau-canh",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/HK_Sweet_Fruit_%E7%BE%85%E6%BC%A2%E6%9E%9C_Luo_Han_Guo_%E7%85%B2%E6%B0%B4_cooking_water_Fructus_Momordicae_001.JPG/500px-HK_Sweet_Fruit_%E7%BE%85%E6%BC%A2%E6%9E%9C_Luo_Han_Guo_%E7%85%B2%E6%B0%B4_cooking_water_Fructus_Momordicae_001.JPG",
+    "imageCredit": {
+     "artist": "LawHONGUOshui",
+     "license": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:HK_Sweet_Fruit_%E7%BE%85%E6%BC%A2%E6%9E%9C_Luo_Han_Guo_%E7%85%B2%E6%B0%B4_cooking_water_Fructus_Momordicae_001.JPG"
+    }
+   },
+   {
+    "text": "Nêm 1 thìa cà phê nước mắm, chút hạt nêm.",
+    "minutes": 1,
+    "tip": null,
+    "action": "nem",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Slow_cooked_stew_tips%2C_with_daikon_radish_and_browned_onions_%2821810934002%29.jpg/500px-Slow_cooked_stew_tips%2C_with_daikon_radish_and_browned_onions_%2821810934002%29.jpg",
+    "imageCredit": {
+     "artist": "Yanping Soong from New York City, United States",
+     "license": "CC BY-SA 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Slow_cooked_stew_tips,_with_daikon_radish_and_browned_onions_(21810934002).jpg"
+    }
+   },
+   {
+    "text": "Múc canh ra tô, rắc hành lá và tiêu.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/kho-qua-nhoi-thit.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 1201,
+    "productId": 298,
+    "displayName": "Khổ qua (mướp đắng)",
+    "qtyPerServing": 125,
+    "baseUnit": "g",
+    "displayText": "1/4 túi",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1202,
+    "productId": null,
+    "displayName": "Thịt lợn xay",
+    "qtyPerServing": 60,
+    "baseUnit": "g",
+    "displayText": "60 g",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1203,
+    "productId": 410,
+    "displayName": "Mộc nhĩ (nấm mèo) Quê Nhà",
+    "qtyPerServing": 3,
+    "baseUnit": "g",
+    "displayText": "vài tai",
+    "role": "SIDE",
+    "isOptional": true,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1204,
+    "productId": 94,
+    "displayName": "Hành lá",
+    "qtyPerServing": 5,
+    "baseUnit": "g",
+    "displayText": "vài cọng",
+    "role": "SIDE",
+    "isOptional": true,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1205,
+    "productId": 884,
+    "displayName": "Nước mắm chay Quê Nhà",
+    "qtyPerServing": 5,
+    "baseUnit": "ml",
+    "displayText": "1 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1206,
+    "productId": 946,
+    "displayName": "Tiêu đen hạt Mộc Sơn",
+    "qtyPerServing": 1,
+    "baseUnit": "g",
+    "displayText": "1 chút",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/kho-qua-nhoi-thit.webp"
+ },
+ {
+  "id": 13,
+  "slug": "kho-qua-xao-trung",
+  "name": "Khổ qua xào trứng",
+  "description": "Khổ qua thái mỏng xào với trứng, đắng dịu.",
+  "dishType": "xao",
+  "isVegetarian": false,
+  "region": "Nam",
+  "cookMinutes": 21,
+  "difficulty": "Dễ",
+  "defaultServings": 2,
+  "tags": [
+   "rau-trứng",
+   "nhanh"
+  ],
+  "tone": "#3f8a3a",
+  "steps": [
+   {
+    "text": "Khổ qua bổ đôi, bỏ ruột, thái lát mỏng 2 mm; ngâm nước muối loãng 10 phút rồi vớt ra để ráo.",
+    "minutes": 12,
+    "tip": "Thái càng mỏng càng ít đắng.",
+    "action": "thai",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Onion_and_a_group_of_vegetables_on_a_cutting_board.jpg/500px-Onion_and_a_group_of_vegetables_on_a_cutting_board.jpg",
+    "imageCredit": {
+     "artist": "Webvilla on Unsplash",
+     "license": "CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Onion_and_a_group_of_vegetables_on_a_cutting_board.jpg"
+    }
+   },
+   {
+    "text": "Đánh tan 2 quả trứng với ½ thìa cà phê nước mắm chay.",
+    "minutes": 2,
+    "tip": null,
+    "action": "danh-trung",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Action_de_fouettage.jpg/500px-Action_de_fouettage.jpg",
+    "imageCredit": {
+     "artist": "NIHEREWENIMANA Richard",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Action_de_fouettage.jpg"
+    }
+   },
+   {
+    "text": "Đun nóng 1 thìa canh dầu, xào khổ qua lửa lớn 2–3 phút đến khi chuyển xanh trong.",
+    "minutes": 3,
+    "tip": null,
+    "action": "xao",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Stir_Fry_Vegetables_in_Pan_-_49825787163.jpg/500px-Stir_Fry_Vegetables_in_Pan_-_49825787163.jpg",
+    "imageCredit": {
+     "artist": "Alabama Extension",
+     "license": "CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Stir_Fry_Vegetables_in_Pan_-_49825787163.jpg"
+    }
+   },
+   {
+    "text": "Đổ trứng vào, đợi 20 giây cho trứng hơi se rồi đảo đều đến khi trứng chín.",
+    "minutes": 2,
+    "tip": null,
+    "action": "xao",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Stir_Fry_Vegetables_in_Pan_-_49825787163.jpg/500px-Stir_Fry_Vegetables_in_Pan_-_49825787163.jpg",
+    "imageCredit": {
+     "artist": "Alabama Extension",
+     "license": "CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Stir_Fry_Vegetables_in_Pan_-_49825787163.jpg"
+    }
+   },
+   {
+    "text": "Nêm thêm chút hạt nêm và tiêu.",
+    "minutes": 1,
+    "tip": null,
+    "action": "nem",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Cac%C4%B1k_%28wooden_spoon%29.jpg/500px-Cac%C4%B1k_%28wooden_spoon%29.jpg",
+    "imageCredit": {
+     "artist": "E4024",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Cac%C4%B1k_(wooden_spoon).jpg"
+    }
+   },
+   {
+    "text": "Múc ra đĩa ăn nóng.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/kho-qua-xao-trung.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 1301,
+    "productId": 298,
+    "displayName": "Khổ qua (mướp đắng)",
+    "qtyPerServing": 125,
+    "baseUnit": "g",
+    "displayText": "1/4 túi",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1302,
+    "productId": 632,
+    "displayName": "Trứng gà ta",
+    "qtyPerServing": 1,
+    "baseUnit": "quả",
+    "displayText": "1 quả",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": [
+     640
+    ]
+   },
+   {
+    "id": 1303,
+    "productId": 884,
+    "displayName": "Nước mắm chay Quê Nhà",
+    "qtyPerServing": 5,
+    "baseUnit": "ml",
+    "displayText": "1 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1304,
+    "productId": 912,
+    "displayName": "Dầu ăn đậu nành Quê Nhà",
+    "qtyPerServing": 10,
+    "baseUnit": "ml",
+    "displayText": "2 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/kho-qua-xao-trung.webp"
+ },
+ {
+  "id": 14,
+  "slug": "nam-rom-xao-cai",
+  "name": "Nấm rơm xào cải thảo",
+  "description": "Nấm giòn ngọt, cải thảo mềm, sốt dầu hào nhẹ.",
+  "dishType": "xao",
+  "isVegetarian": true,
+  "region": "Nam",
+  "cookMinutes": 15,
+  "difficulty": "Dễ",
+  "defaultServings": 2,
+  "tags": [
+   "chay",
+   "nhanh"
+  ],
+  "tone": "#8f7a64",
+  "steps": [
+   {
+    "text": "Nấm rơm cắt chân, rửa sạch, bổ đôi; cải thảo tách lá, rửa sạch, cắt miếng 4 cm.",
+    "minutes": 6,
+    "tip": null,
+    "action": "rua-rau",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/CSIRO_ScienceImage_2709_Cleaning_Vegies_in_Running_Water.jpg/500px-CSIRO_ScienceImage_2709_Cleaning_Vegies_in_Running_Water.jpg",
+    "imageCredit": {
+     "artist": "Tracey Nicholls, CSIRO",
+     "license": "CC BY 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2709_Cleaning_Vegies_in_Running_Water.jpg"
+    }
+   },
+   {
+    "text": "Băm nhỏ 2 tép tỏi.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bam-toi",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Garlic_on_sale_at_the_Monday_Market_in_Kakuri%2C_Kaduna_04.jpg/500px-Garlic_on_sale_at_the_Monday_Market_in_Kakuri%2C_Kaduna_04.jpg",
+    "imageCredit": {
+     "artist": "Kambai Akau",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Garlic_on_sale_at_the_Monday_Market_in_Kakuri,_Kaduna_04.jpg"
+    }
+   },
+   {
+    "text": "Phi tỏi với 1 thìa canh dầu đến khi thơm.",
+    "minutes": 1,
+    "tip": null,
+    "action": "phi-toi",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/-2021-05-30_Pan_fried_sauteed_new_potatoes_in_butter_and_garlic%2C_Trimingham%2C_Norfolk.JPG/500px--2021-05-30_Pan_fried_sauteed_new_potatoes_in_butter_and_garlic%2C_Trimingham%2C_Norfolk.JPG",
+    "imageCredit": {
+     "artist": "Kolforn (Kolforn)\nI'd appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out of the Wik",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:-2021-05-30_Pan_fried_sauteed_new_potatoes_in_butter_and_garlic,_Trimingham,_Norfolk.JPG"
+    }
+   },
+   {
+    "text": "Cho nấm vào xào lửa lớn 2 phút, thêm phần cuống cải thảo xào 1 phút rồi mới cho phần lá.",
+    "minutes": 3,
+    "tip": "Cuống cải dày hơn lá nên cho vào trước.",
+    "action": "xao",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Stir_Fry_Vegetables_in_Pan_-_49825787163.jpg/500px-Stir_Fry_Vegetables_in_Pan_-_49825787163.jpg",
+    "imageCredit": {
+     "artist": "Alabama Extension",
+     "license": "CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Stir_Fry_Vegetables_in_Pan_-_49825787163.jpg"
+    }
+   },
+   {
+    "text": "Nêm 1 thìa canh dầu hào chay, đảo đều thêm 1 phút.",
+    "minutes": 1,
+    "tip": null,
+    "action": "nem",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Soto_kemiri.jpg/500px-Soto_kemiri.jpg",
+    "imageCredit": {
+     "artist": "Wiwik P",
+     "license": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Soto_kemiri.jpg"
+    }
+   },
+   {
+    "text": "Múc ra đĩa khi cải vừa mềm.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/nam-rom-xao-cai.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 1401,
+    "productId": 365,
+    "displayName": "Nấm rơm",
+    "qtyPerServing": 80,
+    "baseUnit": "g",
+    "displayText": "1/2 hộp",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1402,
+    "productId": 64,
+    "displayName": "Cải thảo",
+    "qtyPerServing": 150,
+    "baseUnit": "g",
+    "displayText": "vài lá to",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1403,
+    "productId": 232,
+    "displayName": "Tỏi Lý Sơn",
+    "qtyPerServing": 4,
+    "baseUnit": "g",
+    "displayText": "1 tép",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1404,
+    "productId": 896,
+    "displayName": "Dầu hào chay Mộc Sơn",
+    "qtyPerServing": 8,
+    "baseUnit": "ml",
+    "displayText": "1/2 thìa canh",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1405,
+    "productId": 912,
+    "displayName": "Dầu ăn đậu nành Quê Nhà",
+    "qtyPerServing": 10,
+    "baseUnit": "ml",
+    "displayText": "2 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/nam-rom-xao-cai.webp"
+ },
+ {
+  "id": 15,
+  "slug": "lau-nam-rau-chay",
+  "name": "Lẩu nấm rau chay",
+  "description": "Nồi lẩu thanh, nhúng rau và đậu hũ non.",
+  "dishType": "lau",
+  "isVegetarian": true,
+  "region": "Nam",
+  "cookMinutes": 56,
+  "difficulty": "Vừa",
+  "defaultServings": 4,
+  "tags": [
+   "chay",
+   "mùa đông"
+  ],
+  "tone": "#6db34a",
+  "steps": [
+   {
+    "text": "Nấm hương khô ngâm nước ấm 20 phút, giữ lại nước ngâm để nấu nước dùng.",
+    "minutes": 20,
+    "tip": null,
+    "action": "ngam",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Mung_beans_soaked.jpg/500px-Mung_beans_soaked.jpg",
+    "imageCredit": {
+     "artist": "Tiia Monto",
+     "license": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Mung_beans_soaked.jpg"
+    }
+   },
+   {
+    "text": "Rửa sạch rau, nấm trong bộ lẩu, để ráo; đậu hũ non cắt miếng vừa ăn.",
+    "minutes": 8,
+    "tip": null,
+    "action": "rua-rau",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Washing_vegetables.jpg/500px-Washing_vegetables.jpg",
+    "imageCredit": {
+     "artist": "Jagaesar",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Washing_vegetables.jpg"
+    }
+   },
+   {
+    "text": "Cà chua bổ múi cau, nấm hương cắt bỏ chân.",
+    "minutes": 3,
+    "tip": null,
+    "action": "thai",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/11._place_vegetables_on_cutting_board.jpg/500px-11._place_vegetables_on_cutting_board.jpg",
+    "imageCredit": {
+     "artist": "Datariumrex",
+     "license": "CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:11._place_vegetables_on_cutting_board.jpg"
+    }
+   },
+   {
+    "text": "Phi thơm cà chua với 1 thìa dầu, đổ 1,5 lít nước cùng nước ngâm nấm, cho nấm hương vào nấu 15 phút.",
+    "minutes": 18,
+    "tip": null,
+    "action": "nau-canh",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Pre%C5%BEgana_juha_z_jajcima.jpg/500px-Pre%C5%BEgana_juha_z_jajcima.jpg",
+    "imageCredit": {
+     "artist": "Silverije",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Pre%C5%BEgana_juha_z_jajcima.jpg"
+    }
+   },
+   {
+    "text": "Nêm 2 thìa cà phê hạt nêm, chút muối cho nước lẩu đậm vừa.",
+    "minutes": 1,
+    "tip": null,
+    "action": "nem",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Soto_kemiri.jpg/500px-Soto_kemiri.jpg",
+    "imageCredit": {
+     "artist": "Wiwik P",
+     "license": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Soto_kemiri.jpg"
+    }
+   },
+   {
+    "text": "Chuyển nồi lẩu lên bếp, nhúng rau, nấm, đậu hũ non tới đâu ăn tới đó.",
+    "minutes": 5,
+    "tip": "Ăn kèm bún hoặc mì để no lâu.",
+    "action": "lau",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/%E6%96%B0%E5%8C%97-%E5%A9%A7_Shabu_%2830228712744%29.jpg/500px-%E6%96%B0%E5%8C%97-%E5%A9%A7_Shabu_%2830228712744%29.jpg",
+    "imageCredit": {
+     "artist": "fullfen666",
+     "license": "CC BY-SA 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%8C%97-%E5%A9%A7_Shabu_(30228712744).jpg"
+    }
+   },
+   {
+    "text": "Dọn kèm chén nước chấm xì dầu ớt.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/lau-nam-rau-chay.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 1501,
+    "productId": 356,
+    "displayName": "Bộ lẩu rau",
+    "qtyPerServing": 200,
+    "baseUnit": "g",
+    "displayText": "1/4 khay",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1502,
+    "productId": 407,
+    "displayName": "Nấm hương khô Đất Việt",
+    "qtyPerServing": 5,
+    "baseUnit": "g",
+    "displayText": "2–3 tai",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1503,
+    "productId": 650,
+    "displayName": "Đậu hũ non",
+    "qtyPerServing": 75,
+    "baseUnit": "g",
+    "displayText": "1/4 hộp",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1504,
+    "productId": 256,
+    "displayName": "Cà chua Đà Lạt",
+    "qtyPerServing": 50,
+    "baseUnit": "g",
+    "displayText": "1/2 quả",
+    "role": "SIDE",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": [
+     259
+    ]
+   },
+   {
+    "id": 1505,
+    "productId": 967,
+    "displayName": "Hạt nêm rau củ Quê Nhà",
+    "qtyPerServing": 4,
+    "baseUnit": "g",
+    "displayText": "1 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/lau-nam-rau-chay.webp"
+ },
+ {
+  "id": 16,
+  "slug": "xoi-dau-xanh",
+  "name": "Xôi đậu xanh",
+  "description": "Xôi dẻo thơm, đồ bằng chõ hoặc nồi cơm điện.",
+  "dishType": "khac",
+  "isVegetarian": true,
+  "region": "Bắc",
+  "cookMinutes": 60,
+  "difficulty": "Vừa",
+  "defaultServings": 4,
+  "tags": [
+   "chay",
+   "bữa sáng"
+  ],
+  "tone": "#e3c45e",
+  "steps": [
+   {
+    "text": "Vo sạch nếp và đậu xanh, ngâm riêng với nước 6–8 tiếng (hoặc qua đêm).",
+    "minutes": 360,
+    "tip": null,
+    "action": "ngam",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Billa_kolakattai.jpg/500px-Billa_kolakattai.jpg",
+    "imageCredit": {
+     "artist": "Bhargavi.aravind",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Billa_kolakattai.jpg"
+    }
+   },
+   {
+    "text": "Để ráo, trộn nếp với đậu xanh và ½ thìa cà phê muối.",
+    "minutes": 2,
+    "tip": null,
+    "action": "tron",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Rujak_Buah_%28Indonesian_Fruit_Salad%29.JPG/500px-Rujak_Buah_%28Indonesian_Fruit_Salad%29.JPG",
+    "imageCredit": {
+     "artist": "Sofiah Budiastuti",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Rujak_Buah_(Indonesian_Fruit_Salad).JPG"
+    }
+   },
+   {
+    "text": "Cho vào chõ hấp cách thuỷ 25 phút.",
+    "minutes": 25,
+    "tip": null,
+    "action": "hap",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Dim_sum_steamer.jpg/500px-Dim_sum_steamer.jpg",
+    "imageCredit": {
+     "artist": "Alpha from Melbourne, Australia",
+     "license": "CC BY-SA 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Dim_sum_steamer.jpg"
+    }
+   },
+   {
+    "text": "Mở vung, rưới 3 thìa canh nước, đảo đều rồi hấp thêm 10 phút đến khi xôi dẻo.",
+    "minutes": 10,
+    "tip": "Rưới nước giúp hạt nếp chín đều, không bị cứng.",
+    "action": "hap",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Steaming_rice_for_mochitsuki.jpg/500px-Steaming_rice_for_mochitsuki.jpg",
+    "imageCredit": {
+     "artist": "Bytemarks",
+     "license": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Steaming_rice_for_mochitsuki.jpg"
+    }
+   },
+   {
+    "text": "Xới xôi ra đĩa, rắc thêm muối vừng nếu thích.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/xoi-dau-xanh.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 1601,
+    "productId": 713,
+    "displayName": "Nếp cái hoa vàng",
+    "qtyPerServing": 100,
+    "baseUnit": "g",
+    "displayText": "1/2 bát",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1602,
+    "productId": 788,
+    "displayName": "Đậu xanh cà vỏ Mộc Sơn",
+    "qtyPerServing": 30,
+    "baseUnit": "g",
+    "displayText": "2 thìa canh",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1603,
+    "productId": 952,
+    "displayName": "Muối biển An Lạc",
+    "qtyPerServing": 1,
+    "baseUnit": "g",
+    "displayText": "1 chút",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/xoi-dau-xanh.webp"
+ },
+ {
+  "id": 17,
+  "slug": "chao-yen-mach-rau-cu",
+  "name": "Cháo yến mạch rau củ",
+  "description": "Bữa sáng nhẹ, nấu trong 15 phút.",
+  "dishType": "khac",
+  "isVegetarian": true,
+  "region": "Khác",
+  "cookMinutes": 21,
+  "difficulty": "Dễ",
+  "defaultServings": 2,
+  "tags": [
+   "chay",
+   "bữa sáng",
+   "nhanh",
+   "trẻ em"
+  ],
+  "tone": "#d6c29a",
+  "steps": [
+   {
+    "text": "Cà rốt và bí đỏ gọt vỏ, cắt hạt lựu 1 cm.",
+    "minutes": 6,
+    "tip": null,
+    "action": "thai",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/11._place_vegetables_on_cutting_board.jpg/500px-11._place_vegetables_on_cutting_board.jpg",
+    "imageCredit": {
+     "artist": "Datariumrex",
+     "license": "CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:11._place_vegetables_on_cutting_board.jpg"
+    }
+   },
+   {
+    "text": "Đun 600 ml nước, cho cà rốt và bí đỏ vào nấu 8 phút đến khi mềm.",
+    "minutes": 8,
+    "tip": null,
+    "action": "nau-canh",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Tomato_soup_in_an_individual_pot.jpg/500px-Tomato_soup_in_an_individual_pot.jpg",
+    "imageCredit": {
+     "artist": "E4024",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Tomato_soup_in_an_individual_pot.jpg"
+    }
+   },
+   {
+    "text": "Cho yến mạch vào, khuấy đều, nấu lửa nhỏ 4–5 phút đến khi cháo sánh.",
+    "minutes": 5,
+    "tip": "Khuấy liên tục để yến mạch không dính đáy nồi.",
+    "action": "nau-canh",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Mercimek_or_Turkish_lentil_soup.jpg/500px-Mercimek_or_Turkish_lentil_soup.jpg",
+    "imageCredit": {
+     "artist": "E4024",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Mercimek_or_Turkish_lentil_soup.jpg"
+    }
+   },
+   {
+    "text": "Nêm ½ thìa cà phê hạt nêm.",
+    "minutes": 1,
+    "tip": null,
+    "action": "nem",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Slow_cooked_stew_tips%2C_with_daikon_radish_and_browned_onions_%2821810934002%29.jpg/500px-Slow_cooked_stew_tips%2C_with_daikon_radish_and_browned_onions_%2821810934002%29.jpg",
+    "imageCredit": {
+     "artist": "Yanping Soong from New York City, United States",
+     "license": "CC BY-SA 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Slow_cooked_stew_tips,_with_daikon_radish_and_browned_onions_(21810934002).jpg"
+    }
+   },
+   {
+    "text": "Múc ra bát, ăn nóng.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/chao-yen-mach-rau-cu.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 1701,
+    "productId": 722,
+    "displayName": "Yến mạch cán dẹt Vườn Xanh",
+    "qtyPerServing": 40,
+    "baseUnit": "g",
+    "displayText": "4 thìa canh",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1702,
+    "productId": 205,
+    "displayName": "Cà rốt",
+    "qtyPerServing": 30,
+    "baseUnit": "g",
+    "displayText": "1/4 củ",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1703,
+    "productId": 280,
+    "displayName": "Bí đỏ hồ lô",
+    "qtyPerServing": 40,
+    "baseUnit": "g",
+    "displayText": "1 miếng nhỏ",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1704,
+    "productId": 967,
+    "displayName": "Hạt nêm rau củ Quê Nhà",
+    "qtyPerServing": 1,
+    "baseUnit": "g",
+    "displayText": "1 chút",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/chao-yen-mach-rau-cu.webp"
+ },
+ {
+  "id": 18,
+  "slug": "salad-dua-leo-ca-chua",
+  "name": "Salad dưa leo cà chua bi",
+  "description": "Trộn nhanh, giòn mát, dùng kèm món nướng.",
+  "dishType": "goi",
+  "isVegetarian": true,
+  "region": "Khác",
+  "cookMinutes": 16,
+  "difficulty": "Dễ",
+  "defaultServings": 2,
+  "tags": [
+   "chay",
+   "nhanh",
+   "mùa hè"
+  ],
+  "tone": "#5aa843",
+  "steps": [
+   {
+    "text": "Rửa sạch xà lách, dưa leo, cà chua bi; ngâm nước muối loãng 5 phút rồi để thật ráo.",
+    "minutes": 7,
+    "tip": "Rau ráo nước thì sốt mới bám.",
+    "action": "rua-rau",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Washed_pots_and_pans.jpg/500px-Washed_pots_and_pans.jpg",
+    "imageCredit": {
+     "artist": "NatalieMaynor",
+     "license": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Washed_pots_and_pans.jpg"
+    }
+   },
+   {
+    "text": "Dưa leo thái lát mỏng, cà chua bi bổ đôi, xà lách xé miếng vừa ăn.",
+    "minutes": 5,
+    "tip": null,
+    "action": "thai",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Chopped_Veggies_on_Cutting_Board.jpg/500px-Chopped_Veggies_on_Cutting_Board.jpg",
+    "imageCredit": {
+     "artist": "Robert Loescher",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Chopped_Veggies_on_Cutting_Board.jpg"
+    }
+   },
+   {
+    "text": "Pha sốt: 2 thìa canh nước cốt chanh, 1 thìa canh đường, ¼ thìa cà phê muối, khuấy tan.",
+    "minutes": 2,
+    "tip": null,
+    "action": "tron",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Rujak_Buah_%28Indonesian_Fruit_Salad%29.JPG/500px-Rujak_Buah_%28Indonesian_Fruit_Salad%29.JPG",
+    "imageCredit": {
+     "artist": "Sofiah Budiastuti",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Rujak_Buah_(Indonesian_Fruit_Salad).JPG"
+    }
+   },
+   {
+    "text": "Cho rau vào tô lớn, rưới sốt, trộn nhẹ tay.",
+    "minutes": 1,
+    "tip": null,
+    "action": "tron",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Tossed_salad_with_toppings.jpg/500px-Tossed_salad_with_toppings.jpg",
+    "imageCredit": {
+     "artist": "jeffreyw",
+     "license": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Tossed_salad_with_toppings.jpg"
+    }
+   },
+   {
+    "text": "Bày ra đĩa, dùng ngay để rau giòn.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/salad-dua-leo-ca-chua.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 1801,
+    "productId": 301,
+    "displayName": "Dưa leo",
+    "qtyPerServing": 100,
+    "baseUnit": "g",
+    "displayText": "1 quả nhỏ",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1802,
+    "productId": 259,
+    "displayName": "Cà chua bi",
+    "qtyPerServing": 80,
+    "baseUnit": "g",
+    "displayText": "6–8 quả",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1803,
+    "productId": 7,
+    "displayName": "Xà lách lolo xanh",
+    "qtyPerServing": 30,
+    "baseUnit": "g",
+    "displayText": "vài lá",
+    "role": "SIDE",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1804,
+    "productId": 476,
+    "displayName": "Chanh không hạt",
+    "qtyPerServing": 10,
+    "baseUnit": "g",
+    "displayText": "1/4 quả",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1805,
+    "productId": 958,
+    "displayName": "Đường mía Quê Nhà",
+    "qtyPerServing": 3,
+    "baseUnit": "g",
+    "displayText": "1/2 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1806,
+    "productId": 952,
+    "displayName": "Muối biển An Lạc",
+    "qtyPerServing": 1,
+    "baseUnit": "g",
+    "displayText": "1 chút",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/salad-dua-leo-ca-chua.webp"
+ },
+ {
+  "id": 19,
+  "slug": "goi-bap-cai-ca-rot",
+  "name": "Gỏi bắp cải cà rốt",
+  "description": "Chua ngọt, giòn, rắc đậu phộng rang.",
+  "dishType": "goi",
+  "isVegetarian": true,
+  "region": "Nam",
+  "cookMinutes": 30,
+  "difficulty": "Dễ",
+  "defaultServings": 4,
+  "tags": [
+   "chay"
+  ],
+  "tone": "#b9dd8a",
+  "steps": [
+   {
+    "text": "Bắp cải thái sợi mỏng, cà rốt bào sợi; ngâm nước đá 10 phút cho giòn rồi để ráo.",
+    "minutes": 15,
+    "tip": null,
+    "action": "thai",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Onion_and_a_group_of_vegetables_on_a_cutting_board.jpg/500px-Onion_and_a_group_of_vegetables_on_a_cutting_board.jpg",
+    "imageCredit": {
+     "artist": "Webvilla on Unsplash",
+     "license": "CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Onion_and_a_group_of_vegetables_on_a_cutting_board.jpg"
+    }
+   },
+   {
+    "text": "Rang đậu phộng ở lửa nhỏ 5–7 phút đến khi thơm, xát bỏ vỏ, giã dập.",
+    "minutes": 7,
+    "tip": null,
+    "action": "chien",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Fried_blini.jpg/500px-Fried_blini.jpg",
+    "imageCredit": {
+     "artist": "Andrevan",
+     "license": "CC BY-SA 2.5",
+     "source": "https://commons.wikimedia.org/wiki/File:Fried_blini.jpg"
+    }
+   },
+   {
+    "text": "Pha nước trộn: 2 thìa canh chanh, 1,5 thìa canh đường, 1 thìa canh xì dầu.",
+    "minutes": 2,
+    "tip": null,
+    "action": "tron",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Rujak_Buah_%28Indonesian_Fruit_Salad%29.JPG/500px-Rujak_Buah_%28Indonesian_Fruit_Salad%29.JPG",
+    "imageCredit": {
+     "artist": "Sofiah Budiastuti",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Rujak_Buah_(Indonesian_Fruit_Salad).JPG"
+    }
+   },
+   {
+    "text": "Trộn bắp cải, cà rốt với nước trộn, để ngấm 5 phút.",
+    "minutes": 5,
+    "tip": null,
+    "action": "tron",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Tossed_salad_with_toppings.jpg/500px-Tossed_salad_with_toppings.jpg",
+    "imageCredit": {
+     "artist": "jeffreyw",
+     "license": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Tossed_salad_with_toppings.jpg"
+    }
+   },
+   {
+    "text": "Bày ra đĩa, rắc đậu phộng và ngò om cắt nhỏ.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/goi-bap-cai-ca-rot.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 1901,
+    "productId": 67,
+    "displayName": "Bắp cải",
+    "qtyPerServing": 80,
+    "baseUnit": "g",
+    "displayText": "vài lá",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1902,
+    "productId": 205,
+    "displayName": "Cà rốt",
+    "qtyPerServing": 30,
+    "baseUnit": "g",
+    "displayText": "1/4 củ",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1903,
+    "productId": 806,
+    "displayName": "Đậu phộng (lạc) nhân Vườn Xanh",
+    "qtyPerServing": 10,
+    "baseUnit": "g",
+    "displayText": "1 thìa canh",
+    "role": "SIDE",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1904,
+    "productId": 118,
+    "displayName": "Ngò om (rau om)",
+    "qtyPerServing": 3,
+    "baseUnit": "g",
+    "displayText": "vài nhánh",
+    "role": "SIDE",
+    "isOptional": true,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1905,
+    "productId": 476,
+    "displayName": "Chanh không hạt",
+    "qtyPerServing": 10,
+    "baseUnit": "g",
+    "displayText": "1/4 quả",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1906,
+    "productId": 958,
+    "displayName": "Đường mía Quê Nhà",
+    "qtyPerServing": 5,
+    "baseUnit": "g",
+    "displayText": "1 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   },
+   {
+    "id": 1907,
+    "productId": 888,
+    "displayName": "Xì dầu (nước tương) Quê Nhà",
+    "qtyPerServing": 5,
+    "baseUnit": "ml",
+    "displayText": "1 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/goi-bap-cai-ca-rot.webp"
+ },
+ {
+  "id": 20,
+  "slug": "canh-chua-chay",
+  "name": "Canh chua chay",
+  "description": "Phiên bản chay của canh chua, dùng bộ canh chua sơ chế sẵn.",
+  "dishType": "canh",
+  "isVegetarian": true,
+  "region": "Nam",
+  "cookMinutes": 26,
+  "difficulty": "Dễ",
+  "defaultServings": 4,
+  "tags": [
+   "chay"
+  ],
+  "tone": "#f0a21f",
+  "steps": [
+   {
+    "text": "Dầm me với 100 ml nước ấm, lọc lấy nước.",
+    "minutes": 5,
+    "tip": null,
+    "action": "ngam",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Billa_kolakattai.jpg/500px-Billa_kolakattai.jpg",
+    "imageCredit": {
+     "artist": "Bhargavi.aravind",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Billa_kolakattai.jpg"
+    }
+   },
+   {
+    "text": "Đậu phụ cắt miếng, rau trong bộ canh chua rửa sạch, thơm và cà chua cắt lát.",
+    "minutes": 6,
+    "tip": null,
+    "action": "thai",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Onion_and_a_group_of_vegetables_on_a_cutting_board.jpg/500px-Onion_and_a_group_of_vegetables_on_a_cutting_board.jpg",
+    "imageCredit": {
+     "artist": "Webvilla on Unsplash",
+     "license": "CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Onion_and_a_group_of_vegetables_on_a_cutting_board.jpg"
+    }
+   },
+   {
+    "text": "Chiên đậu phụ vàng nhẹ các mặt để không bị nát khi nấu.",
+    "minutes": 6,
+    "tip": null,
+    "action": "chien",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Frying_latkes.jpg",
+    "imageCredit": {
+     "artist": "Mark Jason Dominus",
+     "license": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Frying_latkes.jpg"
+    }
+   },
+   {
+    "text": "Đun sôi 1 lít nước với nước me, thơm, cà chua 4 phút, cho đậu phụ và đậu bắp vào nấu thêm 3 phút.",
+    "minutes": 7,
+    "tip": null,
+    "action": "nau-canh",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Vegetable_soup_2.jpg/500px-Vegetable_soup_2.jpg",
+    "imageCredit": {
+     "artist": "Tiia Monto",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Vegetable_soup_2.jpg"
+    }
+   },
+   {
+    "text": "Nêm 1 thìa canh xì dầu, 1 thìa cà phê đường cho vị chua ngọt.",
+    "minutes": 1,
+    "tip": null,
+    "action": "nem",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Cac%C4%B1k_with_olive_oil.jpg/500px-Cac%C4%B1k_with_olive_oil.jpg",
+    "imageCredit": {
+     "artist": "E4024",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Cac%C4%B1k_with_olive_oil.jpg"
+    }
+   },
+   {
+    "text": "Cho giá và rau thơm, tắt bếp, múc ra tô.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/canh-chua-chay.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 2001,
+    "productId": 355,
+    "displayName": "Bộ canh chua",
+    "qtyPerServing": 60,
+    "baseUnit": "g",
+    "displayText": "1/4 khay",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 2002,
+    "productId": 648,
+    "displayName": "Đậu phụ trắng",
+    "qtyPerServing": 50,
+    "baseUnit": "g",
+    "displayText": "1/2 bìa",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": [
+     650
+    ]
+   },
+   {
+    "id": 2003,
+    "productId": 1003,
+    "displayName": "Me chua vắt Vườn Xanh",
+    "qtyPerServing": 8,
+    "baseUnit": "g",
+    "displayText": "1 viên nhỏ",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 2004,
+    "productId": 888,
+    "displayName": "Xì dầu (nước tương) Quê Nhà",
+    "qtyPerServing": 5,
+    "baseUnit": "ml",
+    "displayText": "1 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   },
+   {
+    "id": 2005,
+    "productId": 958,
+    "displayName": "Đường mía Quê Nhà",
+    "qtyPerServing": 3,
+    "baseUnit": "g",
+    "displayText": "1/2 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/canh-chua-chay.webp"
+ },
+ {
+  "id": 21,
+  "slug": "thit-kho-trung",
+  "name": "Thịt kho trứng vịt",
+  "description": "Món kho ngày Tết, nước dừa ngọt. Thịt mua ở quầy thịt.",
+  "dishType": "kho",
+  "isVegetarian": false,
+  "region": "Nam",
+  "cookMinutes": 92,
+  "difficulty": "Vừa",
+  "defaultServings": 4,
+  "tags": [
+   "mùa đông"
+  ],
+  "tone": "#a0522d",
+  "steps": [
+   {
+    "text": "Luộc trứng vịt 10 phút, ngâm nước lạnh rồi bóc vỏ.",
+    "minutes": 12,
+    "tip": null,
+    "action": "luoc",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Eumnamusun_%28Kalopanax_septemlobus%29_blanched_prickly_castor_oil_tree_shoots.jpg/500px-Eumnamusun_%28Kalopanax_septemlobus%29_blanched_prickly_castor_oil_tree_shoots.jpg",
+    "imageCredit": {
+     "artist": "경빈마마",
+     "license": "CC BY 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Eumnamusun_(Kalopanax_septemlobus)_blanched_prickly_castor_oil_tree_shoots.jpg"
+    }
+   },
+   {
+    "text": "Thịt ba chỉ rửa sạch, chần qua nước sôi, cắt miếng 4 cm; hành tím băm nhỏ.",
+    "minutes": 8,
+    "tip": null,
+    "action": "thai",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Chopping_Welsh_onion_%28Allium_fistulosum%29_on_a_wooden_cutting_board.jpg/500px-Chopping_Welsh_onion_%28Allium_fistulosum%29_on_a_wooden_cutting_board.jpg",
+    "imageCredit": {
+     "artist": "Sarah5252",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Chopping_Welsh_onion_(Allium_fistulosum)_on_a_wooden_cutting_board.jpg"
+    }
+   },
+   {
+    "text": "Ướp thịt với 2 thìa canh nước mắm, 1 thìa đường, hành tím trong 20 phút.",
+    "minutes": 20,
+    "tip": null,
+    "action": "tron",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Slacentrifuge.jpg/500px-Slacentrifuge.jpg",
+    "imageCredit": {
+     "artist": "Lymantria",
+     "license": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Slacentrifuge.jpg"
+    }
+   },
+   {
+    "text": "Thắng 1 thìa đường với chút dầu đến màu cánh gián, cho thịt vào đảo săn 3 phút.",
+    "minutes": 5,
+    "tip": "Thắng đường lửa nhỏ để không bị đắng.",
+    "action": "kho",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Cebu_Clay_pot_3.jpg/500px-Cebu_Clay_pot_3.jpg",
+    "imageCredit": {
+     "artist": "QueenCityCebu",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Cebu_Clay_pot_3.jpg"
+    }
+   },
+   {
+    "text": "Đổ nước dừa hoặc nước lọc ngập thịt, cho trứng vào, kho lửa nhỏ 45 phút.",
+    "minutes": 45,
+    "tip": null,
+    "action": "kho",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Cooking_pot_with_traces_of_burning_on_the_bottom%2C_baked_clay_-_Museo_Egizio_Turin_P_7813_p02.jpg/500px-Cooking_pot_with_traces_of_burning_on_the_bottom%2C_baked_clay_-_Museo_Egizio_Turin_P_7813_p02.jpg",
+    "imageCredit": {
+     "artist": "Wikimedia Commons",
+     "license": "CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Cooking_pot_with_traces_of_burning_on_the_bottom,_baked_clay_-_Museo_Egizio_Turin_P_7813_p02.jpg"
+    }
+   },
+   {
+    "text": "Nêm lại cho vừa, vớt bọt để nước kho trong.",
+    "minutes": 1,
+    "tip": null,
+    "action": "nem",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Soto_kemiri.jpg/500px-Soto_kemiri.jpg",
+    "imageCredit": {
+     "artist": "Wiwik P",
+     "license": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Soto_kemiri.jpg"
+    }
+   },
+   {
+    "text": "Múc ra tô, ăn cùng cơm và dưa cải.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/thit-kho-trung.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 2101,
+    "productId": null,
+    "displayName": "Thịt ba chỉ",
+    "qtyPerServing": 120,
+    "baseUnit": "g",
+    "displayText": "120 g",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 2102,
+    "productId": 640,
+    "displayName": "Trứng vịt",
+    "qtyPerServing": 1,
+    "baseUnit": "quả",
+    "displayText": "1 quả",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 2103,
+    "productId": 229,
+    "displayName": "Hành tím",
+    "qtyPerServing": 5,
+    "baseUnit": "g",
+    "displayText": "1 củ",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 2104,
+    "productId": 884,
+    "displayName": "Nước mắm chay Quê Nhà",
+    "qtyPerServing": 10,
+    "baseUnit": "ml",
+    "displayText": "2 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   },
+   {
+    "id": 2105,
+    "productId": 958,
+    "displayName": "Đường mía Quê Nhà",
+    "qtyPerServing": 5,
+    "baseUnit": "g",
+    "displayText": "1 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/thit-kho-trung.webp"
+ },
+ {
+  "id": 22,
+  "slug": "ga-xao-sa-ot",
+  "name": "Gà xào sả ớt",
+  "description": "Thơm sả, cay nhẹ. Thịt gà mua ở quầy thịt.",
+  "dishType": "xao",
+  "isVegetarian": false,
+  "region": "Nam",
+  "cookMinutes": 41,
+  "difficulty": "Vừa",
+  "defaultServings": 4,
+  "tags": [],
+  "tone": "#c5d77a",
+  "steps": [
+   {
+    "text": "Thịt gà chặt miếng vừa ăn; sả đập dập, băm nhỏ; ớt, tỏi băm.",
+    "minutes": 8,
+    "tip": null,
+    "action": "thai",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Onion_and_a_group_of_vegetables_on_a_cutting_board.jpg/500px-Onion_and_a_group_of_vegetables_on_a_cutting_board.jpg",
+    "imageCredit": {
+     "artist": "Webvilla on Unsplash",
+     "license": "CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Onion_and_a_group_of_vegetables_on_a_cutting_board.jpg"
+    }
+   },
+   {
+    "text": "Ướp gà với 1 thìa canh nước mắm, nửa phần sả và tỏi trong 15 phút.",
+    "minutes": 15,
+    "tip": null,
+    "action": "tron",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/SEILunchTossedSalad.jpg/500px-SEILunchTossedSalad.jpg",
+    "imageCredit": {
+     "artist": "DanielPenfield",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:SEILunchTossedSalad.jpg"
+    }
+   },
+   {
+    "text": "Phi thơm phần sả, tỏi còn lại với 2 thìa canh dầu.",
+    "minutes": 2,
+    "tip": null,
+    "action": "phi-toi",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/-2021-05-30_Pan_fried_sauteed_new_potatoes_in_butter_and_garlic%2C_Trimingham%2C_Norfolk.JPG/500px--2021-05-30_Pan_fried_sauteed_new_potatoes_in_butter_and_garlic%2C_Trimingham%2C_Norfolk.JPG",
+    "imageCredit": {
+     "artist": "Kolforn (Kolforn)\nI'd appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out of the Wik",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:-2021-05-30_Pan_fried_sauteed_new_potatoes_in_butter_and_garlic,_Trimingham,_Norfolk.JPG"
+    }
+   },
+   {
+    "text": "Cho gà vào xào lửa lớn 5 phút đến khi săn, hạ lửa vừa đậy vung 8 phút cho chín.",
+    "minutes": 13,
+    "tip": null,
+    "action": "xao",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Stir_Fry_Wok_-_Free_For_Commercial_Use_-_FFCU_%2827159057131%29.jpg/500px-Stir_Fry_Wok_-_Free_For_Commercial_Use_-_FFCU_%2827159057131%29.jpg",
+    "imageCredit": {
+     "artist": "Free for Commercial Use",
+     "license": "CC BY-SA 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Stir_Fry_Wok_-_Free_For_Commercial_Use_-_FFCU_(27159057131).jpg"
+    }
+   },
+   {
+    "text": "Thêm ớt, nêm lại cho vừa, đảo đến khi sả vàng giòn.",
+    "minutes": 2,
+    "tip": null,
+    "action": "nem",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Soto_kemiri.jpg/500px-Soto_kemiri.jpg",
+    "imageCredit": {
+     "artist": "Wiwik P",
+     "license": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Soto_kemiri.jpg"
+    }
+   },
+   {
+    "text": "Múc ra đĩa, ăn nóng.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/ga-xao-sa-ot.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 2201,
+    "productId": null,
+    "displayName": "Thịt gà",
+    "qtyPerServing": 150,
+    "baseUnit": "g",
+    "displayText": "150 g",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 2202,
+    "productId": 139,
+    "displayName": "Sả cây",
+    "qtyPerServing": 20,
+    "baseUnit": "g",
+    "displayText": "1 cây",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 2203,
+    "productId": 265,
+    "displayName": "Ớt hiểm",
+    "qtyPerServing": 3,
+    "baseUnit": "g",
+    "displayText": "1 quả",
+    "role": "SEASONING",
+    "isOptional": true,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 2204,
+    "productId": 232,
+    "displayName": "Tỏi Lý Sơn",
+    "qtyPerServing": 4,
+    "baseUnit": "g",
+    "displayText": "1 tép",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 2205,
+    "productId": 884,
+    "displayName": "Nước mắm chay Quê Nhà",
+    "qtyPerServing": 8,
+    "baseUnit": "ml",
+    "displayText": "1/2 thìa canh",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/ga-xao-sa-ot.webp"
+ },
+ {
+  "id": 23,
+  "slug": "canh-cu-cai-suon",
+  "name": "Canh củ cải sườn",
+  "description": "Nước dùng ngọt từ sườn, củ cải mềm. Sườn mua ở quầy thịt.",
+  "dishType": "canh",
+  "isVegetarian": false,
+  "region": "Bắc",
+  "cookMinutes": 57,
+  "difficulty": "Vừa",
+  "defaultServings": 4,
+  "tags": [
+   "mùa đông"
+  ],
+  "tone": "#f1efe6",
+  "steps": [
+   {
+    "text": "Sườn non chặt miếng, chần qua nước sôi 2 phút rồi rửa lại.",
+    "minutes": 5,
+    "tip": "Chần sườn giúp nước canh trong.",
+    "action": "luoc",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Eumnamusun_%28Kalopanax_septemlobus%29_blanched_prickly_castor_oil_tree_shoots.jpg/500px-Eumnamusun_%28Kalopanax_septemlobus%29_blanched_prickly_castor_oil_tree_shoots.jpg",
+    "imageCredit": {
+     "artist": "경빈마마",
+     "license": "CC BY 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Eumnamusun_(Kalopanax_septemlobus)_blanched_prickly_castor_oil_tree_shoots.jpg"
+    }
+   },
+   {
+    "text": "Cho sườn vào 1,2 lít nước, ninh lửa nhỏ 30 phút, vớt bọt.",
+    "minutes": 30,
+    "tip": null,
+    "action": "nau-canh",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Tomato_soup_in_an_individual_pot.jpg/500px-Tomato_soup_in_an_individual_pot.jpg",
+    "imageCredit": {
+     "artist": "E4024",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Tomato_soup_in_an_individual_pot.jpg"
+    }
+   },
+   {
+    "text": "Củ cải gọt vỏ, cắt miếng dày 1,5 cm; hành lá thái nhỏ.",
+    "minutes": 5,
+    "tip": null,
+    "action": "thai",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Chopping_Welsh_onion_%28Allium_fistulosum%29_on_a_wooden_cutting_board.jpg/500px-Chopping_Welsh_onion_%28Allium_fistulosum%29_on_a_wooden_cutting_board.jpg",
+    "imageCredit": {
+     "artist": "Sarah5252",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Chopping_Welsh_onion_(Allium_fistulosum)_on_a_wooden_cutting_board.jpg"
+    }
+   },
+   {
+    "text": "Cho củ cải vào nồi, nấu thêm 15 phút đến khi củ cải trong và mềm.",
+    "minutes": 15,
+    "tip": null,
+    "action": "nau-canh",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Pre%C5%BEgana_juha_z_jajcima.jpg/500px-Pre%C5%BEgana_juha_z_jajcima.jpg",
+    "imageCredit": {
+     "artist": "Silverije",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Pre%C5%BEgana_juha_z_jajcima.jpg"
+    }
+   },
+   {
+    "text": "Nêm muối, chút hạt nêm cho vừa.",
+    "minutes": 1,
+    "tip": null,
+    "action": "nem",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Cac%C4%B1k_%28wooden_spoon%29.jpg/500px-Cac%C4%B1k_%28wooden_spoon%29.jpg",
+    "imageCredit": {
+     "artist": "E4024",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Cac%C4%B1k_(wooden_spoon).jpg"
+    }
+   },
+   {
+    "text": "Rắc hành lá, múc ra tô.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/canh-cu-cai-suon.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 2301,
+    "productId": 208,
+    "displayName": "Củ cải trắng",
+    "qtyPerServing": 120,
+    "baseUnit": "g",
+    "displayText": "1/8 túi",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 2302,
+    "productId": null,
+    "displayName": "Sườn non",
+    "qtyPerServing": 100,
+    "baseUnit": "g",
+    "displayText": "100 g",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 2303,
+    "productId": 94,
+    "displayName": "Hành lá",
+    "qtyPerServing": 5,
+    "baseUnit": "g",
+    "displayText": "vài cọng",
+    "role": "SIDE",
+    "isOptional": true,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 2304,
+    "productId": 952,
+    "displayName": "Muối biển An Lạc",
+    "qtyPerServing": 2,
+    "baseUnit": "g",
+    "displayText": "1 chút",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/canh-cu-cai-suon.webp"
+ },
+ {
+  "id": 24,
+  "slug": "khoai-tay-chien",
+  "name": "Khoai tây chiên",
+  "description": "Chiên hai lần cho giòn ngoài, bở trong.",
+  "dishType": "khac",
+  "isVegetarian": true,
+  "region": "Khác",
+  "cookMinutes": 39,
+  "difficulty": "Dễ",
+  "defaultServings": 2,
+  "tags": [
+   "chay",
+   "trẻ em"
+  ],
+  "tone": "#d9b56b",
+  "steps": [
+   {
+    "text": "Khoai tây gọt vỏ, rửa sạch.",
+    "minutes": 3,
+    "tip": null,
+    "action": "rua-rau",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Washing_a_vegetable.jpg/500px-Washing_a_vegetable.jpg",
+    "imageCredit": {
+     "artist": "Anniwinner",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Washing_a_vegetable.jpg"
+    }
+   },
+   {
+    "text": "Cắt khoai thành thanh dài dày 1 cm, ngâm nước lạnh 20 phút cho bớt tinh bột rồi thấm thật khô.",
+    "minutes": 25,
+    "tip": "Khoai càng khô thì càng giòn.",
+    "action": "thai",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Chopping_Welsh_onion_%28Allium_fistulosum%29_on_a_wooden_cutting_board.jpg/500px-Chopping_Welsh_onion_%28Allium_fistulosum%29_on_a_wooden_cutting_board.jpg",
+    "imageCredit": {
+     "artist": "Sarah5252",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Chopping_Welsh_onion_(Allium_fistulosum)_on_a_wooden_cutting_board.jpg"
+    }
+   },
+   {
+    "text": "Chiên khoai lần 1 trong dầu nóng vừa (khoảng 150 °C) 5 phút, vớt ra để nguội.",
+    "minutes": 6,
+    "tip": null,
+    "action": "chien",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Fried_blini.jpg/500px-Fried_blini.jpg",
+    "imageCredit": {
+     "artist": "Andrevan",
+     "license": "CC BY-SA 2.5",
+     "source": "https://commons.wikimedia.org/wiki/File:Fried_blini.jpg"
+    }
+   },
+   {
+    "text": "Tăng lửa, chiên lần 2 ở 180 °C khoảng 2–3 phút đến khi vàng giòn.",
+    "minutes": 3,
+    "tip": null,
+    "action": "chien",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Frying_latkes.jpg",
+    "imageCredit": {
+     "artist": "Mark Jason Dominus",
+     "license": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Frying_latkes.jpg"
+    }
+   },
+   {
+    "text": "Vớt ra giấy thấm dầu, rắc muối khi còn nóng.",
+    "minutes": 1,
+    "tip": null,
+    "action": "nem",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Cac%C4%B1k_%28wooden_spoon%29.jpg/500px-Cac%C4%B1k_%28wooden_spoon%29.jpg",
+    "imageCredit": {
+     "artist": "E4024",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Cac%C4%B1k_(wooden_spoon).jpg"
+    }
+   },
+   {
+    "text": "Bày ra đĩa, chấm tương cà.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/khoai-tay-chien.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 2401,
+    "productId": 184,
+    "displayName": "Khoai tây Đà Lạt",
+    "qtyPerServing": 200,
+    "baseUnit": "g",
+    "displayText": "2 củ",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 2402,
+    "productId": 952,
+    "displayName": "Muối biển An Lạc",
+    "qtyPerServing": 1,
+    "baseUnit": "g",
+    "displayText": "1 chút",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   },
+   {
+    "id": 2403,
+    "productId": 912,
+    "displayName": "Dầu ăn đậu nành Quê Nhà",
+    "qtyPerServing": 100,
+    "baseUnit": "ml",
+    "displayText": "đủ ngập",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/khoai-tay-chien.webp"
+ },
+ {
+  "id": 25,
+  "slug": "canh-khoai-tay-ca-rot",
+  "name": "Canh khoai tây cà rốt",
+  "description": "Canh rau củ ngọt dịu, trẻ con thích.",
+  "dishType": "canh",
+  "isVegetarian": true,
+  "region": "Khác",
+  "cookMinutes": 30,
+  "difficulty": "Dễ",
+  "defaultServings": 4,
+  "tags": [
+   "chay",
+   "trẻ em"
+  ],
+  "tone": "#f2801f",
+  "steps": [
+   {
+    "text": "Khoai tây, cà rốt gọt vỏ, cắt miếng vuông 2 cm; hành lá thái nhỏ.",
+    "minutes": 6,
+    "tip": null,
+    "action": "thai",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Chopped_Veggies_on_Cutting_Board.jpg/500px-Chopped_Veggies_on_Cutting_Board.jpg",
+    "imageCredit": {
+     "artist": "Robert Loescher",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Chopped_Veggies_on_Cutting_Board.jpg"
+    }
+   },
+   {
+    "text": "Đun sôi 1 lít nước, cho cà rốt vào nấu 5 phút rồi thêm khoai tây.",
+    "minutes": 6,
+    "tip": null,
+    "action": "nau-canh",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Tomato_soup_in_an_individual_pot.jpg/500px-Tomato_soup_in_an_individual_pot.jpg",
+    "imageCredit": {
+     "artist": "E4024",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Tomato_soup_in_an_individual_pot.jpg"
+    }
+   },
+   {
+    "text": "Nấu thêm 10 phút đến khi khoai bở mềm.",
+    "minutes": 10,
+    "tip": null,
+    "action": "nau-canh",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Mercimek_or_Turkish_lentil_soup.jpg/500px-Mercimek_or_Turkish_lentil_soup.jpg",
+    "imageCredit": {
+     "artist": "E4024",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Mercimek_or_Turkish_lentil_soup.jpg"
+    }
+   },
+   {
+    "text": "Nêm 1 thìa cà phê hạt nêm.",
+    "minutes": 1,
+    "tip": null,
+    "action": "nem",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Cac%C4%B1k_%28wooden_spoon%29.jpg/500px-Cac%C4%B1k_%28wooden_spoon%29.jpg",
+    "imageCredit": {
+     "artist": "E4024",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Cac%C4%B1k_(wooden_spoon).jpg"
+    }
+   },
+   {
+    "text": "Rắc hành lá, múc ra tô.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/canh-khoai-tay-ca-rot.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 2501,
+    "productId": 184,
+    "displayName": "Khoai tây Đà Lạt",
+    "qtyPerServing": 80,
+    "baseUnit": "g",
+    "displayText": "1 củ nhỏ",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 2502,
+    "productId": 205,
+    "displayName": "Cà rốt",
+    "qtyPerServing": 50,
+    "baseUnit": "g",
+    "displayText": "1/2 củ",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 2503,
+    "productId": 94,
+    "displayName": "Hành lá",
+    "qtyPerServing": 5,
+    "baseUnit": "g",
+    "displayText": "vài cọng",
+    "role": "SIDE",
+    "isOptional": true,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 2504,
+    "productId": 967,
+    "displayName": "Hạt nêm rau củ Quê Nhà",
+    "qtyPerServing": 2,
+    "baseUnit": "g",
+    "displayText": "1/2 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/canh-khoai-tay-ca-rot.webp"
+ },
+ {
+  "id": 26,
+  "slug": "trung-chien-hanh-la",
+  "name": "Trứng chiên hành lá",
+  "description": "Món nhanh nhất cho bữa cơm vội.",
+  "dishType": "xao",
+  "isVegetarian": false,
+  "region": "Bắc",
+  "cookMinutes": 10,
+  "difficulty": "Dễ",
+  "defaultServings": 2,
+  "tags": [
+   "nhanh",
+   "rau-trứng",
+   "trẻ em"
+  ],
+  "tone": "#f2c27a",
+  "steps": [
+   {
+    "text": "Hành lá rửa sạch, thái nhỏ.",
+    "minutes": 2,
+    "tip": null,
+    "action": "thai",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Chopped_Veggies_on_Cutting_Board.jpg/500px-Chopped_Veggies_on_Cutting_Board.jpg",
+    "imageCredit": {
+     "artist": "Robert Loescher",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Chopped_Veggies_on_Cutting_Board.jpg"
+    }
+   },
+   {
+    "text": "Đánh tan 3 quả trứng với hành lá, ½ thìa cà phê nước mắm chay và chút tiêu.",
+    "minutes": 2,
+    "tip": null,
+    "action": "danh-trung",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Mixing_eggs_in_a_bowl_with_a_whisk_during_meal_preparation_in_a_kitchen_environment.jpg/500px-Mixing_eggs_in_a_bowl_with_a_whisk_during_meal_preparation_in_a_kitchen_environment.jpg",
+    "imageCredit": {
+     "artist": "Shixart1985",
+     "license": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Mixing_eggs_in_a_bowl_with_a_whisk_during_meal_preparation_in_a_kitchen_environment.jpg"
+    }
+   },
+   {
+    "text": "Đun nóng 1 thìa canh dầu ở lửa vừa, đổ trứng vào, láng đều mặt chảo.",
+    "minutes": 2,
+    "tip": null,
+    "action": "chien",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/HK_Pancake_cooking_Sept-2010_Step_008_%E6%98%93%E6%BD%94_%E5%B9%B3%E5%BA%95%E9%91%8A_Flying_pan.JPG/500px-HK_Pancake_cooking_Sept-2010_Step_008_%E6%98%93%E6%BD%94_%E5%B9%B3%E5%BA%95%E9%91%8A_Flying_pan.JPG",
+    "imageCredit": {
+     "artist": "Ocomejessian",
+     "license": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:HK_Pancake_cooking_Sept-2010_Step_008_%E6%98%93%E6%BD%94_%E5%B9%B3%E5%BA%95%E9%91%8A_Flying_pan.JPG"
+    }
+   },
+   {
+    "text": "Khi mặt dưới vàng, lật trứng, chiên thêm 1 phút.",
+    "minutes": 2,
+    "tip": "Lửa vừa để trứng chín đều không cháy.",
+    "action": "chien",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Egg_roll_frying_pan_from_Korea.jpg/500px-Egg_roll_frying_pan_from_Korea.jpg",
+    "imageCredit": {
+     "artist": "Teemeah",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Egg_roll_frying_pan_from_Korea.jpg"
+    }
+   },
+   {
+    "text": "Cắt miếng, bày ra đĩa.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/trung-chien-hanh-la.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 2601,
+    "productId": 632,
+    "displayName": "Trứng gà ta",
+    "qtyPerServing": 2,
+    "baseUnit": "quả",
+    "displayText": "2 quả",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": [
+     640
+    ]
+   },
+   {
+    "id": 2602,
+    "productId": 94,
+    "displayName": "Hành lá",
+    "qtyPerServing": 10,
+    "baseUnit": "g",
+    "displayText": "vài cọng",
+    "role": "SIDE",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 2603,
+    "productId": 884,
+    "displayName": "Nước mắm chay Quê Nhà",
+    "qtyPerServing": 3,
+    "baseUnit": "ml",
+    "displayText": "1/2 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   },
+   {
+    "id": 2604,
+    "productId": 912,
+    "displayName": "Dầu ăn đậu nành Quê Nhà",
+    "qtyPerServing": 10,
+    "baseUnit": "ml",
+    "displayText": "2 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/trung-chien-hanh-la.webp"
+ },
+ {
+  "id": 27,
+  "slug": "mien-xao-rau-cu",
+  "name": "Miến xào rau củ",
+  "description": "Miến dong dai, mộc nhĩ giòn, rau củ ngọt.",
+  "dishType": "xao",
+  "isVegetarian": true,
+  "region": "Bắc",
+  "cookMinutes": 25,
+  "difficulty": "Vừa",
+  "defaultServings": 4,
+  "tags": [
+   "chay"
+  ],
+  "tone": "#c9b9a0",
+  "steps": [
+   {
+    "text": "Ngâm miến trong nước ấm 10 phút cho mềm, cắt đôi; mộc nhĩ ngâm nở, thái sợi.",
+    "minutes": 10,
+    "tip": null,
+    "action": "ngam",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Billa_kolakattai.jpg/500px-Billa_kolakattai.jpg",
+    "imageCredit": {
+     "artist": "Bhargavi.aravind",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Billa_kolakattai.jpg"
+    }
+   },
+   {
+    "text": "Cà rốt thái sợi, hành lá cắt khúc, giá rửa sạch.",
+    "minutes": 5,
+    "tip": null,
+    "action": "thai",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/11._place_vegetables_on_cutting_board.jpg/500px-11._place_vegetables_on_cutting_board.jpg",
+    "imageCredit": {
+     "artist": "Datariumrex",
+     "license": "CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:11._place_vegetables_on_cutting_board.jpg"
+    }
+   },
+   {
+    "text": "Phi thơm hành với 1 thìa canh dầu, cho cà rốt, mộc nhĩ vào xào 2 phút.",
+    "minutes": 3,
+    "tip": null,
+    "action": "phi-toi",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/05764jfCuisine_Bread_Biscuits_of_the_Philippinesfvf_03.jpg/500px-05764jfCuisine_Bread_Biscuits_of_the_Philippinesfvf_03.jpg",
+    "imageCredit": {
+     "artist": "Judgefloro",
+     "license": "CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:05764jfCuisine_Bread_Biscuits_of_the_Philippinesfvf_03.jpg"
+    }
+   },
+   {
+    "text": "Cho miến vào, thêm 2 thìa canh xì dầu và 3 thìa canh nước, đảo đều 2–3 phút.",
+    "minutes": 3,
+    "tip": "Dùng đũa đảo để miến không bị nát.",
+    "action": "xao",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Stir_fried_mixed_vegetables.jpg/500px-Stir_fried_mixed_vegetables.jpg",
+    "imageCredit": {
+     "artist": "CNEcija12345",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Stir_fried_mixed_vegetables.jpg"
+    }
+   },
+   {
+    "text": "Thêm giá, đảo thêm 30 giây.",
+    "minutes": 1,
+    "tip": null,
+    "action": "xao",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Jamaican_stir_fry_veg.jpg/500px-Jamaican_stir_fry_veg.jpg",
+    "imageCredit": {
+     "artist": "Xaymacan",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Jamaican_stir_fry_veg.jpg"
+    }
+   },
+   {
+    "text": "Rắc hành lá, múc ra đĩa.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/mien-xao-rau-cu.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 2701,
+    "productId": 755,
+    "displayName": "Miến dong Vườn Xanh",
+    "qtyPerServing": 50,
+    "baseUnit": "g",
+    "displayText": "1 nắm",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 2702,
+    "productId": 410,
+    "displayName": "Mộc nhĩ (nấm mèo) Quê Nhà",
+    "qtyPerServing": 3,
+    "baseUnit": "g",
+    "displayText": "vài tai",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 2703,
+    "productId": 205,
+    "displayName": "Cà rốt",
+    "qtyPerServing": 30,
+    "baseUnit": "g",
+    "displayText": "1/4 củ",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 2704,
+    "productId": 160,
+    "displayName": "Giá đỗ",
+    "qtyPerServing": 30,
+    "baseUnit": "g",
+    "displayText": "1 nắm nhỏ",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 2705,
+    "productId": 94,
+    "displayName": "Hành lá",
+    "qtyPerServing": 5,
+    "baseUnit": "g",
+    "displayText": "vài cọng",
+    "role": "SIDE",
+    "isOptional": true,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 2706,
+    "productId": 888,
+    "displayName": "Xì dầu (nước tương) Quê Nhà",
+    "qtyPerServing": 8,
+    "baseUnit": "ml",
+    "displayText": "1/2 thìa canh",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   },
+   {
+    "id": 2707,
+    "productId": 912,
+    "displayName": "Dầu ăn đậu nành Quê Nhà",
+    "qtyPerServing": 10,
+    "baseUnit": "ml",
+    "displayText": "2 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/mien-xao-rau-cu.webp"
+ },
+ {
+  "id": 28,
+  "slug": "che-dau-den",
+  "name": "Chè đậu đen",
+  "description": "Chè đậu đen ninh nhừ, thêm đá ngày nóng.",
+  "dishType": "khac",
+  "isVegetarian": true,
+  "region": "Bắc",
+  "cookMinutes": 60,
+  "difficulty": "Dễ",
+  "defaultServings": 4,
+  "tags": [
+   "chay",
+   "mùa hè"
+  ],
+  "tone": "#2b2b35",
+  "steps": [
+   {
+    "text": "Vo sạch đậu đen, ngâm nước 4 tiếng.",
+    "minutes": 240,
+    "tip": null,
+    "action": "ngam",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/A_bowel_of_soaked_beans.jpg/500px-A_bowel_of_soaked_beans.jpg",
+    "imageCredit": {
+     "artist": "NiferO",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:A_bowel_of_soaked_beans.jpg"
+    }
+   },
+   {
+    "text": "Cho đậu vào 1,2 lít nước, đun sôi rồi hạ lửa nhỏ ninh 40 phút đến khi đậu mềm.",
+    "minutes": 40,
+    "tip": "Không cho đường sớm vì đậu sẽ khó mềm.",
+    "action": "nau-canh",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/HK_Sweet_Fruit_%E7%BE%85%E6%BC%A2%E6%9E%9C_Luo_Han_Guo_%E7%85%B2%E6%B0%B4_cooking_water_Fructus_Momordicae_001.JPG/500px-HK_Sweet_Fruit_%E7%BE%85%E6%BC%A2%E6%9E%9C_Luo_Han_Guo_%E7%85%B2%E6%B0%B4_cooking_water_Fructus_Momordicae_001.JPG",
+    "imageCredit": {
+     "artist": "LawHONGUOshui",
+     "license": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:HK_Sweet_Fruit_%E7%BE%85%E6%BC%A2%E6%9E%9C_Luo_Han_Guo_%E7%85%B2%E6%B0%B4_cooking_water_Fructus_Momordicae_001.JPG"
+    }
+   },
+   {
+    "text": "Cho 4 thìa canh đường, khuấy tan, nấu thêm 5 phút.",
+    "minutes": 5,
+    "tip": null,
+    "action": "nem",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Soto_kemiri.jpg/500px-Soto_kemiri.jpg",
+    "imageCredit": {
+     "artist": "Wiwik P",
+     "license": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Soto_kemiri.jpg"
+    }
+   },
+   {
+    "text": "Múc ra bát, ăn nóng hoặc thêm đá.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/che-dau-den.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 2801,
+    "productId": 791,
+    "displayName": "Đậu đen xanh lòng Quê Nhà",
+    "qtyPerServing": 30,
+    "baseUnit": "g",
+    "displayText": "2 thìa canh",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 2802,
+    "productId": 958,
+    "displayName": "Đường mía Quê Nhà",
+    "qtyPerServing": 20,
+    "baseUnit": "g",
+    "displayText": "1,5 thìa canh",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/che-dau-den.webp"
+ },
+ {
+  "id": 29,
+  "slug": "cai-thao-xao-nam-huong",
+  "name": "Cải thảo xào nấm hương",
+  "description": "Nấm hương thơm đậm, cải thảo ngọt.",
+  "dishType": "xao",
+  "isVegetarian": true,
+  "region": "Bắc",
+  "cookMinutes": 32,
+  "difficulty": "Dễ",
+  "defaultServings": 2,
+  "tags": [
+   "chay"
+  ],
+  "tone": "#d7e8a4",
+  "steps": [
+   {
+    "text": "Nấm hương ngâm nước ấm 20 phút, cắt bỏ chân, thái lát.",
+    "minutes": 20,
+    "tip": null,
+    "action": "ngam",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Billa_kolakattai.jpg/500px-Billa_kolakattai.jpg",
+    "imageCredit": {
+     "artist": "Bhargavi.aravind",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Billa_kolakattai.jpg"
+    }
+   },
+   {
+    "text": "Cải thảo rửa sạch, cắt miếng 4 cm.",
+    "minutes": 4,
+    "tip": null,
+    "action": "rua-rau",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Washed_pots_and_pans.jpg/500px-Washed_pots_and_pans.jpg",
+    "imageCredit": {
+     "artist": "NatalieMaynor",
+     "license": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Washed_pots_and_pans.jpg"
+    }
+   },
+   {
+    "text": "Phi tỏi băm với 1 thìa canh dầu.",
+    "minutes": 1,
+    "tip": null,
+    "action": "phi-toi",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Garlic_Mushroom_with_chorizo_and_peppers_-_Flickr_-_rovingI.jpg/500px-Garlic_Mushroom_with_chorizo_and_peppers_-_Flickr_-_rovingI.jpg",
+    "imageCredit": {
+     "artist": "rovingI",
+     "license": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Garlic_Mushroom_with_chorizo_and_peppers_-_Flickr_-_rovingI.jpg"
+    }
+   },
+   {
+    "text": "Xào nấm hương 2 phút cho thơm, thêm cải thảo xào lửa lớn 3 phút.",
+    "minutes": 5,
+    "tip": null,
+    "action": "xao",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Stir_Fry_Vegetables_in_Pan.jpg/500px-Stir_Fry_Vegetables_in_Pan.jpg",
+    "imageCredit": {
+     "artist": "Alabama Extension",
+     "license": "CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Stir_Fry_Vegetables_in_Pan.jpg"
+    }
+   },
+   {
+    "text": "Nêm ½ thìa cà phê hạt nêm.",
+    "minutes": 1,
+    "tip": null,
+    "action": "nem",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Cac%C4%B1k_with_olive_oil.jpg/500px-Cac%C4%B1k_with_olive_oil.jpg",
+    "imageCredit": {
+     "artist": "E4024",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Cac%C4%B1k_with_olive_oil.jpg"
+    }
+   },
+   {
+    "text": "Múc ra đĩa.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/cai-thao-xao-nam-huong.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 2901,
+    "productId": 64,
+    "displayName": "Cải thảo",
+    "qtyPerServing": 200,
+    "baseUnit": "g",
+    "displayText": "1/5 cây",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 2902,
+    "productId": 407,
+    "displayName": "Nấm hương khô Đất Việt",
+    "qtyPerServing": 5,
+    "baseUnit": "g",
+    "displayText": "3 tai",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 2903,
+    "productId": 232,
+    "displayName": "Tỏi Lý Sơn",
+    "qtyPerServing": 4,
+    "baseUnit": "g",
+    "displayText": "1 tép",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 2904,
+    "productId": 967,
+    "displayName": "Hạt nêm rau củ Quê Nhà",
+    "qtyPerServing": 2,
+    "baseUnit": "g",
+    "displayText": "1/2 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   },
+   {
+    "id": 2905,
+    "productId": 912,
+    "displayName": "Dầu ăn đậu nành Quê Nhà",
+    "qtyPerServing": 10,
+    "baseUnit": "ml",
+    "displayText": "2 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/cai-thao-xao-nam-huong.webp"
+ },
+ {
+  "id": 30,
+  "slug": "sup-bi-do",
+  "name": "Súp bí đỏ",
+  "description": "Bí đỏ xay mịn, béo nhẹ.",
+  "dishType": "canh",
+  "isVegetarian": true,
+  "region": "Khác",
+  "cookMinutes": 30,
+  "difficulty": "Dễ",
+  "defaultServings": 2,
+  "tags": [
+   "chay",
+   "trẻ em",
+   "mùa đông"
+  ],
+  "tone": "#f39a26",
+  "steps": [
+   {
+    "text": "Bí đỏ, khoai tây cắt miếng nhỏ; hành tím băm.",
+    "minutes": 5,
+    "tip": null,
+    "action": "thai",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Chopping_Welsh_onion_%28Allium_fistulosum%29_on_a_wooden_cutting_board.jpg/500px-Chopping_Welsh_onion_%28Allium_fistulosum%29_on_a_wooden_cutting_board.jpg",
+    "imageCredit": {
+     "artist": "Sarah5252",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Chopping_Welsh_onion_(Allium_fistulosum)_on_a_wooden_cutting_board.jpg"
+    }
+   },
+   {
+    "text": "Phi hành tím với 1 thìa dầu, cho bí đỏ và khoai tây vào đảo 2 phút.",
+    "minutes": 3,
+    "tip": null,
+    "action": "phi-toi",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/%EB%A7%A4%EB%93%9C%ED%8F%AC%EA%B0%88%EB%A6%AD_%EA%B0%88%EB%A6%AD_%EC%8B%9C%EC%A6%90%EB%A7%81_%EB%9D%BC%EC%9D%B4%EC%8A%A4_2.jpg/500px-%EB%A7%A4%EB%93%9C%ED%8F%AC%EA%B0%88%EB%A6%AD_%EA%B0%88%EB%A6%AD_%EC%8B%9C%EC%A6%90%EB%A7%81_%EB%9D%BC%EC%9D%B4%EC%8A%A4_2.jpg",
+    "imageCredit": {
+     "artist": "울타리야",
+     "license": "CC BY 2.0 kr",
+     "source": "https://commons.wikimedia.org/wiki/File:%EB%A7%A4%EB%93%9C%ED%8F%AC%EA%B0%88%EB%A6%AD_%EA%B0%88%EB%A6%AD_%EC%8B%9C%EC%A6%90%EB%A7%81_%EB%9D%BC%EC%9D%B4%EC%8A%A4_2.jpg"
+    }
+   },
+   {
+    "text": "Đổ 600 ml nước, nấu 15 phút đến khi bí và khoai mềm nhừ.",
+    "minutes": 15,
+    "tip": null,
+    "action": "nau-canh",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Pre%C5%BEgana_juha_z_jajcima.jpg/500px-Pre%C5%BEgana_juha_z_jajcima.jpg",
+    "imageCredit": {
+     "artist": "Silverije",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Pre%C5%BEgana_juha_z_jajcima.jpg"
+    }
+   },
+   {
+    "text": "Để nguội bớt rồi xay nhuyễn, đổ lại vào nồi đun sôi.",
+    "minutes": 5,
+    "tip": "Thêm sữa tươi không đường để súp béo hơn.",
+    "action": "xay",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Blender_%28immersion%29.png/500px-Blender_%28immersion%29.png",
+    "imageCredit": {
+     "artist": "Fluous",
+     "license": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Blender_(immersion).png"
+    }
+   },
+   {
+    "text": "Nêm muối, tiêu cho vừa.",
+    "minutes": 1,
+    "tip": null,
+    "action": "nem",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Cac%C4%B1k_%28wooden_spoon%29.jpg/500px-Cac%C4%B1k_%28wooden_spoon%29.jpg",
+    "imageCredit": {
+     "artist": "E4024",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Cac%C4%B1k_(wooden_spoon).jpg"
+    }
+   },
+   {
+    "text": "Múc ra bát, rắc tiêu.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/sup-bi-do.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 3001,
+    "productId": 358,
+    "displayName": "Bí đỏ cắt miếng",
+    "qtyPerServing": 150,
+    "baseUnit": "g",
+    "displayText": "1/3 khay",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 3002,
+    "productId": 184,
+    "displayName": "Khoai tây Đà Lạt",
+    "qtyPerServing": 50,
+    "baseUnit": "g",
+    "displayText": "1/2 củ",
+    "role": "SIDE",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 3003,
+    "productId": 229,
+    "displayName": "Hành tím",
+    "qtyPerServing": 5,
+    "baseUnit": "g",
+    "displayText": "1 củ",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 3004,
+    "productId": 952,
+    "displayName": "Muối biển An Lạc",
+    "qtyPerServing": 1,
+    "baseUnit": "g",
+    "displayText": "1 chút",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   },
+   {
+    "id": 3005,
+    "productId": 946,
+    "displayName": "Tiêu đen hạt Mộc Sơn",
+    "qtyPerServing": 1,
+    "baseUnit": "g",
+    "displayText": "1 chút",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/sup-bi-do.webp"
+ },
+ {
+  "id": 31,
+  "slug": "muop-xao-trung",
+  "name": "Mướp xào trứng",
+  "description": "Mướp hương ngọt mềm, trứng béo.",
+  "dishType": "xao",
+  "isVegetarian": false,
+  "region": "Bắc",
+  "cookMinutes": 12,
+  "difficulty": "Dễ",
+  "defaultServings": 2,
+  "tags": [
+   "rau-trứng",
+   "nhanh"
+  ],
+  "tone": "#88b84a",
+  "steps": [
+   {
+    "text": "Mướp gọt vỏ, cắt khúc rồi chẻ dọc thành miếng vừa ăn.",
+    "minutes": 4,
+    "tip": null,
+    "action": "thai",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Chopping_board.jpg/500px-Chopping_board.jpg",
+    "imageCredit": {
+     "artist": "Timothy Takemoto from Yamaguchi, Japan",
+     "license": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Chopping_board.jpg"
+    }
+   },
+   {
+    "text": "Đánh tan trứng với chút nước mắm chay.",
+    "minutes": 2,
+    "tip": null,
+    "action": "danh-trung",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Making_meringue_-_whisking.jpg/500px-Making_meringue_-_whisking.jpg",
+    "imageCredit": {
+     "artist": "Annie Mole",
+     "license": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Making_meringue_-_whisking.jpg"
+    }
+   },
+   {
+    "text": "Xào mướp với 1 thìa canh dầu lửa lớn 2 phút đến khi mềm.",
+    "minutes": 2,
+    "tip": null,
+    "action": "xao",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Stir_fried_mixed_vegetables.jpg/500px-Stir_fried_mixed_vegetables.jpg",
+    "imageCredit": {
+     "artist": "CNEcija12345",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Stir_fried_mixed_vegetables.jpg"
+    }
+   },
+   {
+    "text": "Đổ trứng vào, đảo nhẹ đến khi trứng chín.",
+    "minutes": 2,
+    "tip": null,
+    "action": "xao",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Stir_Fry_Vegetables_in_Pan.jpg/500px-Stir_Fry_Vegetables_in_Pan.jpg",
+    "imageCredit": {
+     "artist": "Alabama Extension",
+     "license": "CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Stir_Fry_Vegetables_in_Pan.jpg"
+    }
+   },
+   {
+    "text": "Nêm lại, múc ra đĩa.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/muop-xao-trung.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 3101,
+    "productId": 295,
+    "displayName": "Mướp hương",
+    "qtyPerServing": 150,
+    "baseUnit": "g",
+    "displayText": "1/2 quả",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 3102,
+    "productId": 632,
+    "displayName": "Trứng gà ta",
+    "qtyPerServing": 1,
+    "baseUnit": "quả",
+    "displayText": "1 quả",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": [
+     640
+    ]
+   },
+   {
+    "id": 3103,
+    "productId": 884,
+    "displayName": "Nước mắm chay Quê Nhà",
+    "qtyPerServing": 3,
+    "baseUnit": "ml",
+    "displayText": "1/2 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   },
+   {
+    "id": 3104,
+    "productId": 912,
+    "displayName": "Dầu ăn đậu nành Quê Nhà",
+    "qtyPerServing": 10,
+    "baseUnit": "ml",
+    "displayText": "2 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/muop-xao-trung.webp"
+ },
+ {
+  "id": 32,
+  "slug": "dau-phu-chien-sa-ot",
+  "name": "Đậu phụ chiên sả ớt",
+  "description": "Đậu vàng giòn, sả ớt phi thơm.",
+  "dishType": "xao",
+  "isVegetarian": true,
+  "region": "Nam",
+  "cookMinutes": 20,
+  "difficulty": "Dễ",
+  "defaultServings": 2,
+  "tags": [
+   "chay"
+  ],
+  "tone": "#c5d77a",
+  "steps": [
+   {
+    "text": "Đậu phụ cắt miếng vuông, thấm khô; sả, ớt băm nhỏ.",
+    "minutes": 6,
+    "tip": null,
+    "action": "thai",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Chopped_Veggies_on_Cutting_Board.jpg/500px-Chopped_Veggies_on_Cutting_Board.jpg",
+    "imageCredit": {
+     "artist": "Robert Loescher",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Chopped_Veggies_on_Cutting_Board.jpg"
+    }
+   },
+   {
+    "text": "Chiên đậu phụ vàng giòn các mặt, gắp ra.",
+    "minutes": 8,
+    "tip": null,
+    "action": "chien",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Egg_roll_frying_pan_from_Korea.jpg/500px-Egg_roll_frying_pan_from_Korea.jpg",
+    "imageCredit": {
+     "artist": "Teemeah",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Egg_roll_frying_pan_from_Korea.jpg"
+    }
+   },
+   {
+    "text": "Phi sả băm với 1 thìa canh dầu lửa vừa đến khi vàng thơm.",
+    "minutes": 3,
+    "tip": "Sả vàng là đủ — để lâu sẽ đắng.",
+    "action": "phi-toi",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Garlic_Mushroom_with_chorizo_and_peppers_-_Flickr_-_rovingI.jpg/500px-Garlic_Mushroom_with_chorizo_and_peppers_-_Flickr_-_rovingI.jpg",
+    "imageCredit": {
+     "artist": "rovingI",
+     "license": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Garlic_Mushroom_with_chorizo_and_peppers_-_Flickr_-_rovingI.jpg"
+    }
+   },
+   {
+    "text": "Cho đậu vào đảo cùng sả, ớt, nêm chút muối.",
+    "minutes": 2,
+    "tip": null,
+    "action": "xao",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Veggie_Stirfry_in_the_pan.jpg/500px-Veggie_Stirfry_in_the_pan.jpg",
+    "imageCredit": {
+     "artist": "Robert Loescher",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Veggie_Stirfry_in_the_pan.jpg"
+    }
+   },
+   {
+    "text": "Múc ra đĩa ăn nóng.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/dau-phu-chien-sa-ot.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 3201,
+    "productId": 648,
+    "displayName": "Đậu phụ trắng",
+    "qtyPerServing": 200,
+    "baseUnit": "g",
+    "displayText": "2 bìa",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": [
+     650
+    ]
+   },
+   {
+    "id": 3202,
+    "productId": 139,
+    "displayName": "Sả cây",
+    "qtyPerServing": 15,
+    "baseUnit": "g",
+    "displayText": "1 cây",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 3203,
+    "productId": 265,
+    "displayName": "Ớt hiểm",
+    "qtyPerServing": 2,
+    "baseUnit": "g",
+    "displayText": "1/2 quả",
+    "role": "SEASONING",
+    "isOptional": true,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 3204,
+    "productId": 952,
+    "displayName": "Muối biển An Lạc",
+    "qtyPerServing": 1,
+    "baseUnit": "g",
+    "displayText": "1 chút",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   },
+   {
+    "id": 3205,
+    "productId": 912,
+    "displayName": "Dầu ăn đậu nành Quê Nhà",
+    "qtyPerServing": 30,
+    "baseUnit": "ml",
+    "displayText": "2 thìa canh",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/dau-phu-chien-sa-ot.webp"
+ },
+ {
+  "id": 33,
+  "slug": "bo-xao-ca-chua",
+  "name": "Bò xào cà chua",
+  "description": "Thịt bò mềm, sốt cà chua. Thịt bò mua ở quầy thịt.",
+  "dishType": "xao",
+  "isVegetarian": false,
+  "region": "Bắc",
+  "cookMinutes": 22,
+  "difficulty": "Vừa",
+  "defaultServings": 2,
+  "tags": [],
+  "tone": "#e9432a",
+  "steps": [
+   {
+    "text": "Thịt bò thái lát mỏng ngang thớ; cà chua bổ múi; tỏi băm.",
+    "minutes": 6,
+    "tip": "Thái ngang thớ để thịt mềm.",
+    "action": "thai",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Chopped_Veggies_on_Cutting_Board.jpg/500px-Chopped_Veggies_on_Cutting_Board.jpg",
+    "imageCredit": {
+     "artist": "Robert Loescher",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Chopped_Veggies_on_Cutting_Board.jpg"
+    }
+   },
+   {
+    "text": "Ướp bò với 1 thìa canh dầu hào, tỏi và chút tiêu 10 phút.",
+    "minutes": 10,
+    "tip": null,
+    "action": "tron",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Rujak_Buah_%28Indonesian_Fruit_Salad%29.JPG/500px-Rujak_Buah_%28Indonesian_Fruit_Salad%29.JPG",
+    "imageCredit": {
+     "artist": "Sofiah Budiastuti",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Rujak_Buah_(Indonesian_Fruit_Salad).JPG"
+    }
+   },
+   {
+    "text": "Xào bò lửa thật lớn 1 phút đến khi tái, gắp ra.",
+    "minutes": 1,
+    "tip": null,
+    "action": "xao",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Stir_Fry_Wok_-_Free_For_Commercial_Use_-_FFCU_%2827159057131%29.jpg/500px-Stir_Fry_Wok_-_Free_For_Commercial_Use_-_FFCU_%2827159057131%29.jpg",
+    "imageCredit": {
+     "artist": "Free for Commercial Use",
+     "license": "CC BY-SA 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Stir_Fry_Wok_-_Free_For_Commercial_Use_-_FFCU_(27159057131).jpg"
+    }
+   },
+   {
+    "text": "Xào cà chua 3 phút đến khi mềm, cho bò vào đảo nhanh 30 giây.",
+    "minutes": 4,
+    "tip": null,
+    "action": "xao",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Veggie_Stirfry_in_the_pan.jpg/500px-Veggie_Stirfry_in_the_pan.jpg",
+    "imageCredit": {
+     "artist": "Robert Loescher",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Veggie_Stirfry_in_the_pan.jpg"
+    }
+   },
+   {
+    "text": "Rắc hành lá, múc ra đĩa.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/bo-xao-ca-chua.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 3301,
+    "productId": null,
+    "displayName": "Thịt bò",
+    "qtyPerServing": 100,
+    "baseUnit": "g",
+    "displayText": "100 g",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 3302,
+    "productId": 256,
+    "displayName": "Cà chua Đà Lạt",
+    "qtyPerServing": 120,
+    "baseUnit": "g",
+    "displayText": "1 quả to",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": [
+     259
+    ]
+   },
+   {
+    "id": 3303,
+    "productId": 232,
+    "displayName": "Tỏi Lý Sơn",
+    "qtyPerServing": 4,
+    "baseUnit": "g",
+    "displayText": "1 tép",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 3304,
+    "productId": 94,
+    "displayName": "Hành lá",
+    "qtyPerServing": 5,
+    "baseUnit": "g",
+    "displayText": "vài cọng",
+    "role": "SIDE",
+    "isOptional": true,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 3305,
+    "productId": 896,
+    "displayName": "Dầu hào chay Mộc Sơn",
+    "qtyPerServing": 5,
+    "baseUnit": "ml",
+    "displayText": "1 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/bo-xao-ca-chua.webp"
+ },
+ {
+  "id": 34,
+  "slug": "trung-cut-kho",
+  "name": "Trứng cút kho nước mắm",
+  "description": "Trứng cút bóc vỏ kho mặn ngọt.",
+  "dishType": "kho",
+  "isVegetarian": false,
+  "region": "Nam",
+  "cookMinutes": 30,
+  "difficulty": "Dễ",
+  "defaultServings": 4,
+  "tags": [
+   "trẻ em"
+  ],
+  "tone": "#d9c7a6",
+  "steps": [
+   {
+    "text": "Luộc trứng cút 5 phút, ngâm nước lạnh rồi bóc vỏ.",
+    "minutes": 8,
+    "tip": null,
+    "action": "luoc",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Blanched_dureup.jpg/500px-Blanched_dureup.jpg",
+    "imageCredit": {
+     "artist": "im akatsu",
+     "license": "CC BY 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Blanched_dureup.jpg"
+    }
+   },
+   {
+    "text": "Hành tím băm nhỏ.",
+    "minutes": 2,
+    "tip": null,
+    "action": "thai",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Onion_and_a_group_of_vegetables_on_a_cutting_board.jpg/500px-Onion_and_a_group_of_vegetables_on_a_cutting_board.jpg",
+    "imageCredit": {
+     "artist": "Webvilla on Unsplash",
+     "license": "CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Onion_and_a_group_of_vegetables_on_a_cutting_board.jpg"
+    }
+   },
+   {
+    "text": "Phi hành tím, cho trứng vào đảo cùng 2 thìa canh nước mắm chay, 1 thìa đường.",
+    "minutes": 3,
+    "tip": null,
+    "action": "kho",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Cooking_pot_with_traces_of_burning_on_the_bottom%2C_baked_clay_-_Museo_Egizio_Turin_P_7813_p02.jpg/500px-Cooking_pot_with_traces_of_burning_on_the_bottom%2C_baked_clay_-_Museo_Egizio_Turin_P_7813_p02.jpg",
+    "imageCredit": {
+     "artist": "Wikimedia Commons",
+     "license": "CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Cooking_pot_with_traces_of_burning_on_the_bottom,_baked_clay_-_Museo_Egizio_Turin_P_7813_p02.jpg"
+    }
+   },
+   {
+    "text": "Thêm 100 ml nước, kho lửa nhỏ 15 phút đến khi nước sệt lại.",
+    "minutes": 15,
+    "tip": null,
+    "action": "kho",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Mexican_ingredients_in_clay_pots.jpg/500px-Mexican_ingredients_in_clay_pots.jpg",
+    "imageCredit": {
+     "artist": "ROberto Carlos Román Don",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Mexican_ingredients_in_clay_pots.jpg"
+    }
+   },
+   {
+    "text": "Rắc tiêu, múc ra đĩa.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/trung-cut-kho.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 3401,
+    "productId": 644,
+    "displayName": "Trứng cút",
+    "qtyPerServing": 8,
+    "baseUnit": "quả",
+    "displayText": "8 quả",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 3402,
+    "productId": 229,
+    "displayName": "Hành tím",
+    "qtyPerServing": 5,
+    "baseUnit": "g",
+    "displayText": "1 củ",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 3403,
+    "productId": 884,
+    "displayName": "Nước mắm chay Quê Nhà",
+    "qtyPerServing": 10,
+    "baseUnit": "ml",
+    "displayText": "2 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   },
+   {
+    "id": 3404,
+    "productId": 958,
+    "displayName": "Đường mía Quê Nhà",
+    "qtyPerServing": 5,
+    "baseUnit": "g",
+    "displayText": "1 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   },
+   {
+    "id": 3405,
+    "productId": 946,
+    "displayName": "Tiêu đen hạt Mộc Sơn",
+    "qtyPerServing": 1,
+    "baseUnit": "g",
+    "displayText": "1 chút",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/trung-cut-kho.webp"
+ },
+ {
+  "id": 35,
+  "slug": "rau-cu-xao-thap-cam",
+  "name": "Rau củ xào thập cẩm",
+  "description": "Dùng khay rau củ cắt sẵn — 10 phút có món.",
+  "dishType": "xao",
+  "isVegetarian": true,
+  "region": "Khác",
+  "cookMinutes": 11,
+  "difficulty": "Dễ",
+  "defaultServings": 2,
+  "tags": [
+   "chay",
+   "nhanh"
+  ],
+  "tone": "#e3893a",
+  "steps": [
+   {
+    "text": "Rau củ trong khay đã cắt sẵn, rửa nhanh, để ráo.",
+    "minutes": 3,
+    "tip": null,
+    "action": "rua-rau",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Washed_pots_and_pans.jpg/500px-Washed_pots_and_pans.jpg",
+    "imageCredit": {
+     "artist": "NatalieMaynor",
+     "license": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Washed_pots_and_pans.jpg"
+    }
+   },
+   {
+    "text": "Băm nhỏ 2 tép tỏi.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bam-toi",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Garlic_on_sale_at_the_Monday_Market_in_Kakuri%2C_Kaduna_04.jpg/500px-Garlic_on_sale_at_the_Monday_Market_in_Kakuri%2C_Kaduna_04.jpg",
+    "imageCredit": {
+     "artist": "Kambai Akau",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Garlic_on_sale_at_the_Monday_Market_in_Kakuri,_Kaduna_04.jpg"
+    }
+   },
+   {
+    "text": "Phi tỏi với 1 thìa canh dầu.",
+    "minutes": 1,
+    "tip": null,
+    "action": "phi-toi",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Onion_garlic_butter.jpg/500px-Onion_garlic_butter.jpg",
+    "imageCredit": {
+     "artist": "gran",
+     "license": "CC BY 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Onion_garlic_butter.jpg"
+    }
+   },
+   {
+    "text": "Cho phần cứng (cà rốt, súp lơ) vào xào trước 2 phút, sau đó thêm phần mềm (đậu, nấm) xào 2 phút.",
+    "minutes": 4,
+    "tip": null,
+    "action": "xao",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Veggie_Stirfry_in_the_pan.jpg/500px-Veggie_Stirfry_in_the_pan.jpg",
+    "imageCredit": {
+     "artist": "Robert Loescher",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Veggie_Stirfry_in_the_pan.jpg"
+    }
+   },
+   {
+    "text": "Nêm 1 thìa canh dầu hào chay.",
+    "minutes": 1,
+    "tip": null,
+    "action": "nem",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Cac%C4%B1k_with_olive_oil.jpg/500px-Cac%C4%B1k_with_olive_oil.jpg",
+    "imageCredit": {
+     "artist": "E4024",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Cac%C4%B1k_with_olive_oil.jpg"
+    }
+   },
+   {
+    "text": "Múc ra đĩa.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/rau-cu-xao-thap-cam.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 3501,
+    "productId": 357,
+    "displayName": "Rau củ xào thập cẩm",
+    "qtyPerServing": 200,
+    "baseUnit": "g",
+    "displayText": "1/2 khay",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 3502,
+    "productId": 232,
+    "displayName": "Tỏi Lý Sơn",
+    "qtyPerServing": 4,
+    "baseUnit": "g",
+    "displayText": "1 tép",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 3503,
+    "productId": 896,
+    "displayName": "Dầu hào chay Mộc Sơn",
+    "qtyPerServing": 5,
+    "baseUnit": "ml",
+    "displayText": "1 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 3504,
+    "productId": 912,
+    "displayName": "Dầu ăn đậu nành Quê Nhà",
+    "qtyPerServing": 10,
+    "baseUnit": "ml",
+    "displayText": "2 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/rau-cu-xao-thap-cam.webp"
+ },
+ {
+  "id": 36,
+  "slug": "nuoc-cam-chanh",
+  "name": "Nước cam chanh mật đường",
+  "description": "Cam sành vắt, thêm chanh cho tươi.",
+  "dishType": "khac",
+  "isVegetarian": true,
+  "region": "Khác",
+  "cookMinutes": 10,
+  "difficulty": "Dễ",
+  "defaultServings": 2,
+  "tags": [
+   "chay",
+   "nhanh",
+   "mùa hè"
+  ],
+  "tone": "#ff9a12",
+  "steps": [
+   {
+    "text": "Rửa sạch cam và chanh, lăn nhẹ trên mặt bàn cho ra nhiều nước.",
+    "minutes": 2,
+    "tip": null,
+    "action": "rua-rau",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Washing_waterleave.jpg/500px-Washing_waterleave.jpg",
+    "imageCredit": {
+     "artist": "Daniel Paullll",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Washing_waterleave.jpg"
+    }
+   },
+   {
+    "text": "Cắt đôi, vắt lấy nước cam và nước chanh, lọc bỏ hạt.",
+    "minutes": 5,
+    "tip": null,
+    "action": "vat",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Orange_juice_machine_in_a_supermarket.jpg/500px-Orange_juice_machine_in_a_supermarket.jpg",
+    "imageCredit": {
+     "artist": "Grendelkhan",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Orange_juice_machine_in_a_supermarket.jpg"
+    }
+   },
+   {
+    "text": "Pha 2 thìa canh đường với chút nước ấm cho tan, trộn với nước cam chanh.",
+    "minutes": 2,
+    "tip": null,
+    "action": "tron",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Tossed_salad_with_toppings.jpg/500px-Tossed_salad_with_toppings.jpg",
+    "imageCredit": {
+     "artist": "jeffreyw",
+     "license": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Tossed_salad_with_toppings.jpg"
+    }
+   },
+   {
+    "text": "Rót ra ly có đá, dùng ngay.",
+    "minutes": 1,
+    "tip": null,
+    "action": "bay",
+    "imageUrl": "/images/recipe/nuoc-cam-chanh.webp",
+    "imageCredit": null
+   }
+  ],
+  "ingredients": [
+   {
+    "id": 3601,
+    "productId": 428,
+    "displayName": "Cam sành",
+    "qtyPerServing": 250,
+    "baseUnit": "g",
+    "displayText": "2 quả",
+    "role": "MAIN",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 3602,
+    "productId": 476,
+    "displayName": "Chanh không hạt",
+    "qtyPerServing": 10,
+    "baseUnit": "g",
+    "displayText": "1/4 quả",
+    "role": "SIDE",
+    "isOptional": false,
+    "isPantry": false,
+    "substituteProductIds": []
+   },
+   {
+    "id": 3603,
+    "productId": 958,
+    "displayName": "Đường mía Quê Nhà",
+    "qtyPerServing": 8,
+    "baseUnit": "g",
+    "displayText": "2 thìa cà phê",
+    "role": "SEASONING",
+    "isOptional": false,
+    "isPantry": true,
+    "substituteProductIds": []
+   }
+  ],
+  "status": "PUBLISHED",
+  "sourceNote": "Nhóm tự viết các bước (không chép nguyên văn)",
+  "imageUrl": "/images/recipe/nuoc-cam-chanh.webp"
+ }
+]

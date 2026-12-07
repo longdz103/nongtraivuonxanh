@@ -1,0 +1,18 @@
+meta {
+  name: TC-NAV-04 Kho vào Tiền → 403
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/admin/finance/accounts
+}
+
+headers {
+  Authorization: Bearer {{warehouseToken}}
+}
+
+assert {
+  res.status: eq 403
+  res.body.code: eq FORBIDDEN
+}

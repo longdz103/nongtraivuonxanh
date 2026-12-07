@@ -1,0 +1,10 @@
+# Đánh thức Render free trước giờ demo/học (Render ngủ sau 15 phút không có request). UptimeRobot là phương án chính.
+name: Keep API warm
+on:
+  schedule: [{ cron: "*/14 0-15 * * *" }]   # 07:00–22:59 giờ VN
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - run: curl -fsS --max-time 60 "${{ vars.API_HEALTH_URL }}" || true

@@ -1,0 +1,30 @@
+[
+ {
+  "id": 1,
+  "email": "admin@demo",
+  "fullName": "Quản trị viên Demo",
+  "role": "admin",
+  "status": "active"
+ },
+ {
+  "id": 2,
+  "email": "banhang@demo",
+  "fullName": "Nhân viên Bán hàng Demo",
+  "role": "sales",
+  "status": "active"
+ },
+ {
+  "id": 3,
+  "email": "kho@demo",
+  "fullName": "Nhân viên Kho Demo",
+  "role": "warehouse",
+  "status": "active"
+ },
+ {
+  "id": 4,
+  "email": "banhang2@demo",
+  "fullName": "Nhân viên Bán hàng 2",
+  "role": "sales",
+  "status": "active"
+ }
+]

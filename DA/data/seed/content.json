@@ -1,0 +1,95 @@
+{
+ "pages": {
+  "bao-mat": {
+   "slug": "bao-mat",
+   "title": "Chính sách bảo mật dữ liệu cá nhân",
+   "markdown": "Cập nhật: 18/10/2026 · Căn cứ Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 và Nghị định 356/2025/NĐ-CP (cần kiểm tra hiệu lực khi vận hành thật).\n\n## 1. Dữ liệu chúng tôi thu thập\n\n| Dữ liệu | Nguồn | Mục đích |\n|---|---|---|\n| Họ tên, tên tài khoản, số điện thoại, email (nếu có) | Bạn nhập khi đăng ký, hoặc từ Google khi bạn chọn đăng nhập Google | Tạo tài khoản, gửi xác nhận đơn |\n| Tên người nhận, số điện thoại, địa chỉ | Bạn nhập ở bước đặt hàng | Giao hàng, liên hệ khi cần |\n| Lịch sử đơn, đánh giá | Hệ thống ghi khi bạn mua | Tra cứu, đổi trả, mua lại |\n| Sự kiện xem/thêm giỏ (ẩn danh) | Chỉ khi bạn đồng ý cookie phân tích | Cải thiện cửa hàng |\n\nMật khẩu được lưu dạng băm (bcrypt), chúng tôi **không** lưu mật khẩu Google, **không** lưu dữ liệu thẻ thanh toán và **không** xác thực số điện thoại bằng OTP.\n\n## 2. Câu hỏi gửi trợ lý gợi ý món (AI)\n\nKhi bạn dùng \"Hôm nay ăn gì\", hệ thống chỉ gửi **nội dung câu hỏi** và danh sách món tới Gemini; số điện thoại hoặc email trong câu hỏi bị lọc trước khi gửi. Không gửi tên, địa chỉ hay lịch sử đơn.\n\n## 3. Bên nhận dữ liệu\n\n- Đơn vị vận chuyển: tên người nhận, số điện thoại, địa chỉ của đơn cần giao.\n- Không bán hoặc chia sẻ dữ liệu cho mục đích quảng cáo.\n\n## 4. Thời gian lưu\n\n- Đơn hàng và chứng từ: tối thiểu 3 năm theo nghĩa vụ lưu dữ liệu giao dịch.\n- Nhật ký hệ thống: 90 ngày, không chứa số điện thoại đầy đủ hay token.\n- Dữ liệu demo được xóa sau khi kết thúc môn học.\n\n## 5. Quyền của bạn\n\n- Xem và sửa hồ sơ, sổ địa chỉ trong mục **Tài khoản**.\n- **Tải dữ liệu cá nhân** (tệp JSON) và **yêu cầu xóa tài khoản** trong mục *Dữ liệu cá nhân*. Yêu cầu xóa được xử lý trong 72 giờ (bản demo).\n- Rút lại sự đồng ý cookie phân tích bất cứ lúc nào.\n\n## 6. Biện pháp bảo vệ\n\nHTTPS; phân quyền ở máy chủ cho mọi API; che số điện thoại khi hiển thị (09xx xxx 123); mỗi lần nhân viên xem số đầy đủ hoặc xuất dữ liệu đều ghi nhật ký.\n\n## 7. Liên hệ\n\nEmail: hotro@vuonxanh.vn · Hotline 0900 000 000 (số demo).",
+   "status": "PUBLISHED",
+   "updatedAt": "2026-10-18T07:00:00+07:00"
+  },
+  "dieu-khoan": {
+   "slug": "dieu-khoan",
+   "title": "Điều khoản sử dụng",
+   "markdown": "Cập nhật: 18/10/2026 · Áp dụng cho bản demo của website Vườn Xanh.\n\n## 1. Phạm vi dịch vụ\n\nVườn Xanh cung cấp nền tảng để khách xem thông tin, đặt mua nông sản đóng gói và theo dõi đơn hàng. Đây là **bản demo học tập**: đơn hàng không được giao thật và không có giao dịch tiền thật.\n\n## 2. Tài khoản\n\n- Khách có thể đặt đơn thanh toán khi nhận hàng (COD) mà không cần tài khoản.\n- Đăng ký tài khoản (tên tài khoản + số điện thoại + mật khẩu) hoặc đăng nhập Google để lưu lịch sử đơn, sổ địa chỉ, mua lại và đánh giá.\n- Tài khoản nhân viên chỉ do quản trị viên tạo; không có chức năng tự đăng ký nhân viên.\n\n## 3. Giá và thông tin hàng hóa\n\n- Giá hiển thị đã gồm thuế (nếu có) và tính theo **đơn vị bán** (túi, bó, khay, vỉ, chai…).\n- Giá khuyến mãi chỉ áp dụng trong giờ phiên chợ (flash sale). Tổng tiền cuối cùng do hệ thống tính lại khi đặt hàng.\n- Hình ảnh và giá là **dữ liệu tham khảo**.\n\n## 4. Giao kết hợp đồng\n\nHợp đồng mua bán được giao kết khi hệ thống gửi mã đơn và trang xác nhận đơn. Bản xác nhận đơn (giá, thuế, phí giao tại thời điểm đặt) được lưu và không chỉnh sửa được.\n\n## 5. Trách nhiệm của các bên\n\n- Khách cung cấp thông tin người nhận, số điện thoại và địa chỉ chính xác.\n- Cửa hàng giao đúng hàng, đúng khung giờ đã chọn; khi hết hàng lúc đóng gói, xử lý theo tùy chọn khách đã chọn khi đặt.\n\n## 6. Luật áp dụng\n\nĐiều khoản tuân theo pháp luật Việt Nam, gồm Luật Thương mại điện tử 2025, Luật Bảo vệ quyền lợi người tiêu dùng 2023 và Luật Bảo vệ dữ liệu cá nhân 2025 (cần kiểm tra hiệu lực khi vận hành thật).\n\n## 7. Thay đổi điều khoản\n\nMọi thay đổi được đăng trên trang này kèm ngày cập nhật; thay đổi không áp dụng hồi tố cho đơn đã đặt.",
+   "status": "PUBLISHED",
+   "updatedAt": "2026-10-18T07:00:00+07:00"
+  },
+  "doi-tra": {
+   "slug": "doi-tra",
+   "title": "Đổi trả và hoàn tiền",
+   "markdown": "## Hàng tươi (rau, củ, quả, trứng, đậu phụ)\n\n- Báo trong **24 giờ** kể từ khi đơn ở trạng thái *Đã giao*.\n- Chọn lý do: dập, héo, thiếu hàng, sai hàng, khác — **bắt buộc kèm ảnh**.\n- Chọn **đổi hàng mới** (giao kèm đơn sau hoặc giao riêng) hoặc **hoàn tiền**.\n\n## Hàng khô, gia vị\n\nĐổi trả khi sai hàng, hư hỏng hoặc hết hạn sử dụng lúc nhận; báo trong 24 giờ, kèm ảnh.\n\n## Không áp dụng đổi trả\n\n- Rau củ **đã sơ chế**, combo nấu ăn đã mở bao bì (trừ khi sai hàng hoặc hỏng lúc nhận).\n- Báo sau 24 giờ kể từ khi giao.\n\n## Hoàn tiền\n\n- Hoàn trong **3 ngày làm việc** theo phương thức đã trả (MockPay, chuyển khoản). Đơn COD hoàn bằng chuyển khoản.\n- Trang đơn hàng hiển thị trạng thái yêu cầu: *Đã gửi → Đã duyệt / Từ chối*.\n\n> Bản demo: không có tiền thật được hoàn.",
+   "status": "PUBLISHED",
+   "updatedAt": "2026-10-18T07:00:00+07:00"
+  },
+  "gioi-thieu": {
+   "slug": "gioi-thieu",
+   "title": "Giới thiệu và thông tin chủ sở hữu",
+   "markdown": "**Vườn Xanh** là siêu thị nông sản trực tuyến (bản demo phục vụ học tập — môn Công nghệ phần mềm, Nhóm 14). Cửa hàng nhập rau, củ, quả, gạo, đồ khô, gia vị, trứng và đậu phụ từ nhiều nhà cung cấp, đóng gói định lượng sẵn và giao trong ngày cho người nấu ăn tại nhà.\n\n> Website demo — không bán hàng thật, không nhận tiền thật. Mọi tên người, số điện thoại, tài khoản ngân hàng và chứng nhận trên trang là dữ liệu giả lập.\n\n## Thông tin chủ sở hữu (giả lập)\n\n- Tên đơn vị: Hộ kinh doanh Vườn Xanh (demo)\n- Địa chỉ cửa hàng: 12 Trần Thái Tông, phường Cầu Giấy, Hà Nội (địa chỉ ví dụ)\n- Hotline: 0900 000 000 (số demo) — hỗ trợ 7:00–21:00 hằng ngày\n- Email hỗ trợ: hotro@vuonxanh.vn\n- Mã số hộ kinh doanh: DEMO-0000000\n\n## Chúng tôi bán gì\n\n| Ngành hàng | Quầy |\n|---|---|\n| Rau củ | Rau lá, rau thơm · Củ quả · Rau củ sơ chế, combo nấu ăn |\n| Trái cây | Trong nước · Nhập khẩu |\n| Thực phẩm khô | Gạo, ngũ cốc · Hạt, đậu, đồ khô · Gia vị, nước chấm |\n| Trứng & đậu | Trứng, đậu phụ |\n\nCửa hàng **không bán** thịt, cá, hải sản tươi, rượu bia, thuốc lá và thực phẩm chức năng. Công thức nấu ăn trên website vẫn có thể nhắc tới thịt, cá — các nguyên liệu này được ghi rõ \"Cửa hàng không bán\".",
+   "status": "PUBLISHED",
+   "updatedAt": "2026-10-18T07:00:00+07:00"
+  },
+  "khieu-nai": {
+   "slug": "khieu-nai",
+   "title": "Giải quyết khiếu nại",
+   "markdown": "## Kênh tiếp nhận\n\n- Hotline 0900 000 000 (7:00–21:00), Zalo OA, Messenger, email hotro@vuonxanh.vn\n- Biểu mẫu **Liên hệ** trên website — mỗi khiếu nại có **mã theo dõi** (ví dụ KN-20261018-0001).\n\n## Thời hạn\n\n| Bước | Thời hạn |\n|---|---|\n| Xác nhận đã nhận khiếu nại | Trong 24 giờ |\n| Phản hồi phương án xử lý | Trong 3 ngày làm việc |\n| Hoàn tất hoàn tiền (nếu có) | Trong 3 ngày làm việc kể từ khi duyệt |\n\n## Quy trình\n\n1. Khách gửi khiếu nại kèm mã đơn, mô tả, ảnh (nếu có).\n2. Nhân viên kiểm tra đơn, phiếu bán hàng, lịch sử trạng thái.\n3. Đề xuất phương án: đổi hàng, hoàn tiền một phần/toàn bộ, hoặc giải thích.\n4. Khách đồng ý → thực hiện và đóng khiếu nại; chưa đồng ý → chuyển quản trị viên xem xét lại.",
+   "status": "PUBLISHED",
+   "updatedAt": "2026-10-18T07:00:00+07:00"
+  },
+  "thanh-toan": {
+   "slug": "thanh-toan",
+   "title": "Phương thức thanh toán",
+   "markdown": "| Phương thức | Cách hoạt động |\n|---|---|\n| **Thanh toán khi nhận hàng (COD)** | Trả tiền mặt cho người giao. Đơn COD đặt được không cần tài khoản. |\n| **MockPay** (cổng **giả lập**) | Trang thanh toán thử nghiệm do nhóm tự xây; không trừ tiền thật. Trạng thái đơn chỉ đổi khi máy chủ nhận webhook có chữ ký hợp lệ. Phiên thanh toán hết hạn sau 15 phút. |\n| **Chuyển khoản VietQR** | Quét mã QR với nội dung là mã đơn. Số tài khoản là tài khoản demo — **KHÔNG CHUYỂN TIỀN**. Nhân viên xác nhận thủ công. |\n\nKhông có ô nhập mã giảm giá. Khuyến mãi duy nhất là **flash sale theo phiên chợ** (sáng, chiều, tối muộn) và ngưỡng miễn phí giao.",
+   "status": "PUBLISHED",
+   "updatedAt": "2026-10-18T07:00:00+07:00"
+  },
+  "van-chuyen": {
+   "slug": "van-chuyen",
+   "title": "Chính sách vận chuyển",
+   "markdown": "## Vùng phục vụ\n\nCác phường nội thành Hà Nội gần cửa hàng (danh sách hiện khi bạn chọn khu vực giao). Địa chỉ dùng **2 cấp** theo địa giới hành chính áp dụng từ 01/07/2025: tỉnh/thành → phường/xã.\n\n## Kiểu giao và phí (cấu hình, ví dụ demo)\n\n| Kiểu giao | Phí | Điều kiện |\n|---|---|---|\n| Giao theo khung giờ (8–10h, 10–12h, 16–17h, 17–18h, 18–19h, 19–20h) | 20.000 đ; **miễn phí từ 200.000 đ** | Mỗi khung có sức chứa; khung đầy sẽ ẩn. Đặt trước 15:00 giao chiều nay, sau 15:00 chuyển sang ngày mai |\n| Nhận tại cửa hàng | 0 đ | Đơn sẵn sàng sau khi đóng gói; giữ 24 giờ |\n| Giao nhanh 2 giờ | 35.000 đ | Trong giờ mở cửa, khu vực gần cửa hàng, còn sức chứa |\n\nNgưỡng miễn phí giao tính trên **giá thực bán** (đã áp dụng giá phiên chợ).\n\n## Khi một món hết lúc đóng gói\n\nBạn chọn khi đặt hàng: *Thay sản phẩm tương đương* (mặc định, giá không quá giá cũ + 10%), *Gọi cho tôi trước* (chờ tối đa 30 phút) hoặc *Bỏ món đó*.",
+   "status": "PUBLISHED",
+   "updatedAt": "2026-10-18T07:00:00+07:00"
+  }
+ },
+ "faq": [
+  {
+   "id": 1,
+   "question": "Tôi có cần tạo tài khoản để đặt hàng không?",
+   "answer": "Không. Đơn thanh toán khi nhận hàng (COD) đặt được ngay với tên, số điện thoại và địa chỉ. Đăng nhập Google giúp lưu lịch sử đơn và sổ địa chỉ."
+  },
+  {
+   "id": 2,
+   "question": "Đặt lúc mấy giờ thì giao trong chiều nay?",
+   "answer": "Đặt trước 15:00 bạn chọn được khung 16–17h đến 19–20h hôm nay. Sau 15:00, khung sớm nhất là sáng mai."
+  },
+  {
+   "id": 3,
+   "question": "Phiên chợ là gì?",
+   "answer": "Ba đợt giảm giá mỗi ngày: chợ sáng 06:00–09:00 (rau, củ mới nhập), chợ chiều 15:00–18:00 (nguyên liệu bữa tối), chợ tối muộn 20:00–22:00 (hàng cận hạn, combo kèm công thức). Mỗi món có số suất và giới hạn mỗi khách."
+  },
+  {
+   "id": 4,
+   "question": "Vì sao không có ô nhập mã giảm giá?",
+   "answer": "Cửa hàng chỉ dùng flash sale theo phiên chợ và miễn phí giao từ 200.000 đ để giá luôn minh bạch, không cộng dồn."
+  },
+  {
+   "id": 5,
+   "question": "Tôi tra cứu đơn thế nào khi không đăng nhập?",
+   "answer": "Vào **Tra cứu đơn**, nhập mã đơn (ví dụ DH0001) và số điện thoại đặt hàng."
+  },
+  {
+   "id": 6,
+   "question": "Hàng bị dập thì làm sao?",
+   "answer": "Trong 24 giờ sau khi giao, mở đơn → **Trả hàng**, chọn lý do và tải ảnh. Bạn chọn đổi hàng mới hoặc hoàn tiền."
+  },
+  {
+   "id": 7,
+   "question": "MockPay có trừ tiền thật không?",
+   "answer": "Không. MockPay là cổng thanh toán giả lập của bản demo để kiểm thử các tình huống thành công, thất bại, webhook trễ."
+  },
+  {
+   "id": 8,
+   "question": "Gợi ý món hoạt động thế nào?",
+   "answer": "Hệ thống chọn món theo nguyên liệu đang bán và còn hàng; AI chỉ giúp hiểu câu hỏi tự do và viết lời giới thiệu. Nguyên liệu cửa hàng không bán (thịt, cá) được ghi rõ và không thêm vào giỏ."
+  }
+ ]
+}

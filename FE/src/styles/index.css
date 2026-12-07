@@ -1,0 +1,383 @@
+@import 'tailwindcss';
+
+/*
+ * Design tokens Vườn Xanh. Giá trị gốc nằm trong src/styles/tokens.ts và được đặt lên :root lúc khởi động;
+ * khối :root dưới đây là bản dự phòng để trang không "nháy" màu trước khi JS chạy.
+ */
+:root {
+  --day: #f5f5f5;
+  --ink: #1f2937;
+  --ink-2: #4b5563;
+  --accent: #16a34a;
+  --accent-dark: #15803d;
+  --on-accent: #fff;
+  --hot: #ee4d2d;
+  --on-hot: #fff;
+  --meter: #f59e0b;
+  --rule: #e5e7eb;
+  --chip-bg: #fff;
+  --chip-on: #16a34a;
+  --on-chip-on: #fff;
+  --sw-radius: 8px;
+  --tabbar-h: 0px;
+  --header-h: 112px;
+  color-scheme: light;
+}
+
+@theme inline {
+  --color-day: var(--day);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-accent: var(--accent);
+  --color-accent-dark: var(--accent-dark);
+  --color-on-accent: var(--on-accent);
+  --color-hot: var(--hot);
+  --color-on-hot: var(--on-hot);
+  --color-meter: var(--meter);
+  --color-rule: var(--rule);
+  --color-chip: var(--chip-bg);
+  --color-chip-on: var(--chip-on);
+
+  --font-sans: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-heading: 'Phudu', 'Be Vietnam Pro', system-ui, sans-serif;
+
+  /* Thang chữ 26.9 — khai báo rem để người dùng phóng to được */
+  --text-xs: 0.75rem;
+  --text-xs--line-height: 1.5;
+  --text-sm: 0.875rem;
+  --text-sm--line-height: 1.5;
+  --text-base: 1rem;
+  --text-base--line-height: 1.6;
+  --text-lg: 1.125rem;
+  --text-lg--line-height: 1.5;
+  --text-xl: 1.25rem;
+  --text-xl--line-height: 1.4;
+  --text-2xl: 1.5rem;
+  --text-2xl--line-height: 1.3;
+  --text-3xl: 2rem;
+  --text-3xl--line-height: 1.2;
+  --text-5xl: 3rem;
+  --text-5xl--line-height: 1.1;
+
+  --breakpoint-sm: 375px;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: 96px;
+  }
+  body {
+    @apply bg-day font-sans text-base text-ink antialiased;
+    overflow-x: hidden;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+    line-height: 1.2;
+  }
+  /* Tiêu đề viết hoa có dấu chồng (Ữ, Ặ, Ỗ) không bị cắt (TC-TYPO-02) */
+  .font-heading {
+    line-height: 1.15;
+  }
+  /* Ô nhập ≥ 16 px để iPhone không tự phóng to (TC-TYPO-03) */
+  input,
+  select,
+  textarea {
+    font-size: 1rem;
+  }
+  /* Viền focus rõ ở mọi điều khiển (TC-UI-06) */
+  :focus-visible {
+    outline: 3px solid var(--hot);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+  button:not(:disabled),
+  [role='button'] {
+    cursor: pointer;
+  }
+}
+
+@layer utilities {
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+  .prose-vn {
+    max-width: 68ch;
+  }
+  .safe-bottom {
+    padding-bottom: max(12px, env(safe-area-inset-bottom));
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+}
+
+/* ------------------------------------------------------------------ hiệu ứng nhỏ */
+@keyframes shimmer {
+  to {
+    background-position: -200% 0;
+  }
+}
+.skeleton {
+  background: linear-gradient(90deg, rgba(18, 34, 25, 0.06), rgba(18, 34, 25, 0.12), rgba(18, 34, 25, 0.06));
+  background-size: 200% 100%;
+  animation: shimmer 1.4s linear infinite;
+  border-radius: 10px;
+}
+@keyframes sheet-in {
+  from {
+    transform: translateY(100%);
+  }
+}
+@keyframes drawer-in {
+  from {
+    transform: translateX(-100%);
+  }
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+.anim-sheet {
+  animation: sheet-in 0.24s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.anim-drawer {
+  animation: drawer-in 0.22s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.anim-fade {
+  animation: fade-in 0.18s ease-out;
+}
+/* ------------------------------------------------------------------ tương tác chuột */
+@layer base {
+  /* Tailwind v4 bỏ con trỏ bàn tay mặc định của <button> → trả lại cho mọi thứ bấm được */
+  button:not(:disabled),
+  [role='button'],
+  a[href],
+  summary,
+  select,
+  label[for],
+  label:has(> input[type='checkbox']),
+  label:has(> input[type='radio']) {
+    cursor: pointer;
+  }
+  a[href],
+  button {
+    transition-property: color, background-color, border-color, box-shadow, transform, translate, scale, filter, opacity;
+    transition-duration: 160ms;
+    transition-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  /* lún xuống khi bấm */
+  button:not(:disabled):active,
+  a[href]:active {
+    transform: scale(0.97);
+  }
+  input:not([type='checkbox']):not([type='radio']):hover,
+  select:hover,
+  textarea:hover {
+    border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+  }
+}
+
+/* ------------------------------------------------------------------ lớp hiệu ứng src/lib/fx.ts */
+/* con trỏ hình lá rau; chỗ bấm được → củ cà rốt */
+.fx-on,
+.fx-on body {
+  cursor: url('/images/cursors/leaf.svg') 2 2, auto;
+}
+.fx-on :is(a[href], button:not(:disabled), [role='button'], summary, select, label[for], .cursor-pointer, label:has(> input[type='checkbox']), label:has(> input[type='radio'])) {
+  cursor: url('/images/cursors/carrot.svg') 2 2, pointer;
+}
+.fx-on :is(input:not([type='checkbox']):not([type='radio']):not([type='range']), textarea, [contenteditable='true']) {
+  cursor: url('/images/cursors/leaf-yellow.svg') 2 2, text;
+}
+
+/* bung lá khi bấm */
+.fx-leaf {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 9999;
+  font-size: var(--s, 16px);
+  line-height: 1;
+  pointer-events: none;
+  animation: fx-burst 0.85s cubic-bezier(0.15, 0.7, 0.3, 1) forwards;
+}
+@keyframes fx-burst {
+  0% {
+    transform: translate(var(--x), var(--y)) translate(-50%, -50%) scale(0.2) rotate(0);
+    opacity: 1;
+  }
+  70% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate(calc(var(--x) + var(--dx)), calc(var(--y) + var(--dy) + 26px)) translate(-50%, -50%) scale(1) rotate(var(--r));
+    opacity: 0;
+  }
+}
+
+/* bay vào giỏ: lớp ngoài đi ngang đều, lớp trong rơi nhanh dần → đường cong */
+.fx-fly {
+  position: fixed;
+  z-index: 9998;
+  width: 52px;
+  height: 52px;
+  pointer-events: none;
+  transition: transform 0.72s linear;
+}
+.fx-fly-inner {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 9999px;
+  background: #fff;
+  font-size: 28px;
+  box-shadow: 0 8px 24px -6px rgb(0 0 0 / 0.35), 0 0 0 3px var(--accent);
+  transition: transform 0.72s cubic-bezier(0.55, -0.35, 0.8, 0.6);
+}
+.fx-fly-inner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.fx-bump {
+  animation: fx-bump 0.5s cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+@keyframes fx-bump {
+  0% {
+    transform: scale(1);
+  }
+  35% {
+    transform: scale(1.35) rotate(-8deg);
+  }
+  65% {
+    transform: scale(0.92) rotate(4deg);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* trượt lên khi cuộn tới */
+.fx-reveal {
+  opacity: 0;
+  translate: 0 28px;
+  transition: opacity 0.6s ease, translate 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) !important;
+  transition-delay: var(--d, 0ms) !important;
+}
+.fx-reveal.fx-in {
+  opacity: 1;
+  translate: 0 0;
+}
+
+/* thẻ nghiêng 3D + vệt sáng theo chuột */
+[data-tilt] {
+  position: relative;
+  transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+}
+[data-tilt]::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  border-radius: inherit;
+  background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), rgb(255 255 255 / 0.4), transparent 45%);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s;
+}
+@media (hover: hover) {
+  [data-tilt]:hover::after {
+    opacity: 1;
+  }
+}
+
+/* nút chính: vệt sáng lướt qua khi rê chuột */
+.fx-shine {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.fx-shine::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  bottom: -2px;
+  left: -60%;
+  z-index: -1;
+  width: 45%;
+  background: linear-gradient(100deg, transparent, rgb(255 255 255 / 0.45), transparent);
+  transform: skewX(-20deg);
+  transition: left 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+  pointer-events: none;
+}
+.fx-shine:hover::before {
+  left: 120%;
+}
+
+/* VFX banner: ảnh trôi ngược hướng chuột (parallax), biến --px/--py do LeafField đặt */
+.fx-parallax {
+  transform: scale(1.08) translate(calc(var(--px, 0) * -14px), calc(var(--py, 0) * -9px));
+  transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* chuyển trang: mờ dần vào (chỉ opacity để không phá phần tử position: fixed bên trong) */
+.fx-page {
+  animation: fx-page 0.4s ease-out;
+}
+@keyframes fx-page {
+  from {
+    opacity: 0;
+  }
+}
+
+/* bảng: hàng sáng lên khi rê chuột */
+tbody tr {
+  transition: background-color 0.15s;
+}
+tbody tr:hover {
+  background-color: rgb(22 163 74 / 0.06);
+}
+
+/* Giảm chuyển động: tắt hoạt ảnh chạy tự động, vẫn giữ phản hồi hover ngắn */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
+/* ------------------------------------------------------------------ in phiếu bán hàng (18.14) */
+@media print {
+  @page {
+    size: A5;
+    margin: 8mm;
+  }
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #fff !important;
+  }
+  .print-sheet {
+    box-shadow: none !important;
+    border: 0 !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .print-80mm .print-sheet {
+    width: 72mm !important;
+    font-size: 11px;
+  }
+}

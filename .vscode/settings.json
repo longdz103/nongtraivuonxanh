@@ -1,0 +1,26 @@
+{
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": { "source.fixAll.eslint": "explicit" },
+  "[typescript]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "[typescriptreact]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "[json]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "[python]": {
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    "editor.codeActionsOnSave": { "source.organizeImports.ruff": "explicit" }
+  },
+  "eslint.workingDirectories": ["FE"],
+  "python.defaultInterpreterPath": "BE/.venv/bin/python",
+  "python.testing.pytestEnabled": true,
+  "python.testing.cwd": "${workspaceFolder}/BE",
+  "python.testing.pytestArgs": ["tests"],
+  "tailwindCSS.experimental.configFile": "FE/src/styles/index.css",
+  "files.eol": "\n",
+  "files.exclude": { "**/__pycache__": true, "**/.pytest_cache": true, "**/.ruff_cache": true },
+  "search.exclude": {
+    "**/node_modules": true,
+    "FE/dist": true,
+    "FE/src/services/mock/data": true,
+    "BA/tai-lieu": true
+  },
+  "python.terminal.useEnvFile": true
+}

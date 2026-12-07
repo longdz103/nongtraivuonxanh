@@ -1,0 +1,31 @@
+meta {
+  name: TC-PAY-02 Webhook đúng chữ ký (ký HMAC raw body trong script)
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/payments/mockpay/webhook
+  body: text
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:text {
+  {{webhookBody}}
+}
+
+script:pre-request {
+  const crypto = require("crypto");
+  const body = JSON.stringify({ paymentRef: "MP-TEST", orderCode: "DH0001", amount: 100000, status: "SUCCEEDED", timestamp: new Date().toISOString(), nonce: crypto.randomUUID() });
+  bru.setVar("webhookBody", body);
+  req.setHeader("X-MockPay-Signature", crypto.createHmac("sha256", bru.getEnvVar("mockpaySecret")).update(body).digest("hex"));
+}
+
+tests {
+  test("qua kiểm chữ ký (không phải 401)", function () {
+    expect(res.status).to.not.equal(401);
+  });
+}

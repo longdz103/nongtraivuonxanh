@@ -1,0 +1,76 @@
+# CI: lint + typecheck + unit FE, lint + pytest BE, E2E Playwright trên FE mock (không cần BE/DB)
+name: CI
+on:
+  push: { branches: [main, develop] }
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  fe:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: FE } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version-file: FE/.nvmrc, cache: npm, cache-dependency-path: FE/package-lock.json }
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+        env: { VITE_USE_MOCK: "true" }
+      - uses: actions/upload-artifact@v4
+        with: { name: fe-dist, path: FE/dist, retention-days: 3 }
+
+  be:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: BE } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13", cache: pip, cache-dependency-path: BE/requirements-dev.txt }
+      - run: pip install -r requirements-dev.txt
+      - run: ruff check . && ruff format --check .
+      - run: pytest
+        env: { DATABASE_URL: "mysql+pymysql://x:x@127.0.0.1:1/x" }
+
+  be-mysql:
+    # migration + seed trên MySQL 8 thật
+    runs-on: ubuntu-latest
+    needs: be
+    services:
+      mysql:
+        image: mysql:8.4
+        env: { MYSQL_ROOT_PASSWORD: root, MYSQL_DATABASE: chosom, MYSQL_USER: chosom, MYSQL_PASSWORD: chosom }
+        ports: ["3306:3306"]
+        options: --health-cmd="mysqladmin ping -h 127.0.0.1 -proot" --health-interval=5s --health-retries=20
+    defaults: { run: { working-directory: BE } }
+    env: { DATABASE_URL: "mysql+pymysql://chosom:chosom@127.0.0.1:3306/chosom?charset=utf8mb4" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13", cache: pip, cache-dependency-path: BE/requirements.txt }
+      - run: pip install -r requirements.txt
+      - run: alembic upgrade head
+      - run: python -m scripts.seed
+
+  e2e:
+    runs-on: ubuntu-latest
+    needs: fe
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version-file: FE/.nvmrc, cache: npm, cache-dependency-path: "**/package-lock.json" }
+      - run: npm ci
+        working-directory: FE
+      - run: npm ci && npx playwright install --with-deps chromium
+        working-directory: Test
+      - run: npm run e2e
+        working-directory: Test
+        env: { CI: "true" }
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with: { name: playwright-report, path: Test/playwright-report, retention-days: 7 }

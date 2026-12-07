@@ -1,0 +1,23 @@
+# chung
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+!.env.example
+# node
+node_modules/
+FE/dist/
+Test/test-results/
+Test/playwright-report/
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.db
+# backup
+backups/
+ca.pem
+.superpowers/

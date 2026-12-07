@@ -1,0 +1,13 @@
+meta {
+  name: Admin không token → 401
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/admin/orders
+}
+
+assert {
+  res.status: eq 401
+}

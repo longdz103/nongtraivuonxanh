@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.sh text eol=lf
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+*.docx binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.woff2 binary
+FE/src/services/mock/data/*.json linguist-generated
+DA/sql/schema.sql linguist-generated
+BE/docs/API_CONTRACT.md linguist-generated

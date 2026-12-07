@@ -1,0 +1,15 @@
+{
+  "folders": [
+    { "name": "🏠 gốc", "path": "." },
+    { "name": "FE — React", "path": "FE" },
+    { "name": "BE — FastAPI", "path": "BE" },
+    { "name": "Test", "path": "Test" },
+    { "name": "DA", "path": "DA" },
+    { "name": "BA", "path": "BA" },
+    { "name": "QA", "path": "QA" },
+    { "name": "DevOps", "path": "DevOps" }
+  ],
+  "settings": {
+    "files.exclude": { "FE": true, "BE": true, "Test": true, "DA": true, "BA": true, "QA": true, "DevOps": true }
+  }
+}

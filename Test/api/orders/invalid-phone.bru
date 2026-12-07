@@ -1,0 +1,28 @@
+meta {
+  name: TC-ADDR-02 SĐT sai → 422 fieldErrors.phone
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/orders
+  body: json
+}
+
+headers {
+  Idempotency-Key: invalid-phone-1
+}
+
+body:json {
+  {
+    "receiverName": "Nguyễn Kiểm Thử", "phone": "12345", "provinceCode": "HN", "wardCode": "cau-giay",
+    "deliveryType": "SLOT", "paymentMethod": "COD", "items": [{ "productId": 1, "qty": 1 }],
+    "consent": true, "turnstileToken": "demo"
+  }
+}
+
+assert {
+  res.status: eq 422
+  res.body.code: eq VALIDATION_ERROR
+  res.body.fieldErrors.phone: isDefined
+}
